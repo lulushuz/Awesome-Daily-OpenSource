@@ -14,49 +14,46 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-11-28)
+## Today's Top 15 Repositories (2026-11-29)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
-- [**qianyiai/KuroCat**](https://github.com/qianyiai/KuroCat) — KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣
-  `TypeScript` · `1.8k stars` · `256 forks` · `MIT` · *#3d #ai-companion #android*
+- [**qianyiai/KuroCat**](https://github.com/qianyiai/KuroCat) — KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫
+  `TypeScript` · `2k stars` · `279 forks` · `MIT` · *#3d #ai-companion #android*
 
 - [**livliv-dev/player**](https://github.com/livliv-dev/player) — A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.
-  `TypeScript` · `1.6k stars` · `169 forks` · `Apache 2.0` · *#avatar #character #face-tracking*
+  `TypeScript` · `1.6k stars` · `172 forks` · `Apache 2.0` · *#avatar #character #face-tracking*
 
 - [**DEEIX-AI/Winc**](https://github.com/DEEIX-AI/Winc) — Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
-  `Rust` · `1.5k stars` · `170 forks` · `Apache 2.0` · *#editor #git #ide*
+  `Rust` · `1.5k stars` · `174 forks` · `GNU General Public v3.0` · *#editor #git #ide*
 
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
-- [**simpsoka/zigzag**](https://github.com/simpsoka/zigzag) — Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.
-  `Rust` · `1.2k stars` · `95 forks` · `Apache 2.0` · *#brother-skitch #embroidery #embroidery-digitizing*
-
-- [**haziqahmedqasmi/PeakCut**](https://github.com/haziqahmedqasmi/PeakCut) — AI clipping for long videos and live streams. Self-hosted, bring your own AI key.
-  `Python` · `2k stars` · `602 forks` · `MIT`
-
-- [**RunanywhereAI/trnrt**](https://github.com/RunanywhereAI/trnrt) — The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.
-  `Python` · `1.7k stars` · `29 forks` · `Apache 2.0` · *#aws #glm #inference*
+- [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+  `JavaScript` · `1.9k stars` · `257 forks` · `MIT` · *#agent-skills #ai-agents #claude-code*
 
 - [**sous-labs/songe**](https://github.com/sous-labs/songe) — A training engine for your local model, using your idle compute
-  `Python` · `927 stars` · `75 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
+  `Python` · `957 stars` · `78 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
+
+- [**JimLiu/open-artifact**](https://github.com/JimLiu/open-artifact) — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
+  `TypeScript` · `747 stars` · `74 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
-- [**adriadam10/mkw-recomp**](https://github.com/adriadam10/mkw-recomp) — Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
-  `C` · `1.9k stars` · `140 forks` · `MIT`
+- [**gary23w/f-ck_data_brokers**](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+  `Python` · `1.4k stars` · `158 forks` · `MIT` · *#ccpa #cli #data-brokers*
 
 - [**Avaneesh-Inamdar/Stream-Tube-Desktop**](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) — Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in
-  `Rust` · `1.7k stars` · `151 forks` · `MIT` · *#dearrow #desktop-app #gpui*
+  `Rust` · `1.8k stars` · `173 forks` · `MIT` · *#dearrow #desktop-app #gpui*
+
+- [**adriadam10/mkw-recomp**](https://github.com/adriadam10/mkw-recomp) — Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
+  `C` · `1.9k stars` · `147 forks` · `MIT`
 
 - [**leanprover-community/riemann-hypothesis**](https://github.com/leanprover-community/riemann-hypothesis) — Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
-  `Lean` · `1.5k stars` · `551 forks` · `Apache 2.0`
-
-- [**gary23w/f-ck_data_brokers**](https://github.com/gary23w/f-ck_data_brokers) — fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-  `Python` · `811 stars` · `66 forks` · `MIT` · *#ccpa #cli #data-brokers*
+  `Lean` · `1.6k stars` · `558 forks` · `Apache 2.0`
 
 ### Web & Fullstack
 *Modern UI components, web frameworks, and backend services.*
@@ -65,13 +62,16 @@
   `Kotlin` · `1.8k stars` · `81 forks` · `Apache 2.0` · *#android #android-app #app-management*
 
 - [**serveroshq/panel**](https://github.com/serveroshq/panel) — The open source ServerOS panel: one place to run the Linux servers you already own.
-  `PHP` · `1.3k stars` · `120 forks` · `GNU Affero General Public v3.0` · *#agpl #control-panel #devops*
+  `PHP` · `1.3k stars` · `123 forks` · `GNU Affero General Public v3.0` · *#agpl #control-panel #devops*
 
-- [**Dittobyte/Recompia**](https://github.com/Dittobyte/Recompia) — A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.
-  `C++` · `1.1k stars` · `60 forks` · `GNU General Public v3.0` · *#linux #macos #native*
+- [**chanke17/KuroCat**](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
+  `C++` · `825 stars` · `90 forks` · `MIT` · *#bongo-cat #bongo-cat-alternative #cpp*
 
-- [**WhiteBr1ck/agy-powertools**](https://github.com/WhiteBr1ck/agy-powertools) — Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
-  `JavaScript` · `2k stars` · `81 forks` · `MIT` · *#antigravity #antigravity-plugin #codex*
+- [**JDhruv14/line-art-animation**](https://github.com/JDhruv14/line-art-animation) — A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
+  `TypeScript` · `1.4k stars` · `195 forks` · `MIT` · *#claude-skill #line-art #svg-animation*
+
+- [**dazacode/vilauncher**](https://github.com/dazacode/vilauncher) — VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.
+  `Rust` · `723 stars` · `77 forks` · `GNU General Public v3.0` · *#game-tools #gta #launcher*
 
 ---
 
@@ -81,7 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
-| **2026 / 11-November** | 24 | [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md), [`2026-11-25`](archives/2026/11-November/2026-11-25.md), [`2026-11-24`](archives/2026/11-November/2026-11-24.md) |
+| **2026 / 11-November** | 25 | [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md), [`2026-11-25`](archives/2026/11-November/2026-11-25.md) |
 
 ## Evaluation Criteria
 
