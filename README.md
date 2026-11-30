@@ -14,64 +14,64 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-11-29)
+## Today's Top 15 Repositories (2026-11-30)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
-- [**qianyiai/KuroCat**](https://github.com/qianyiai/KuroCat) — KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫
-  `TypeScript` · `2k stars` · `279 forks` · `MIT` · *#3d #ai-companion #android*
+- [**clipy-recorder/clipy**](https://github.com/clipy-recorder/clipy) — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
+  `Rust` · `1.5k stars` · `4k forks` · `Apache 2.0` · *#agent-readable #ai-agents #arec*
 
 - [**livliv-dev/player**](https://github.com/livliv-dev/player) — A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.
-  `TypeScript` · `1.6k stars` · `172 forks` · `Apache 2.0` · *#avatar #character #face-tracking*
+  `TypeScript` · `1.7k stars` · `172 forks` · `Apache 2.0` · *#avatar #character #face-tracking*
 
 - [**DEEIX-AI/Winc**](https://github.com/DEEIX-AI/Winc) — Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
-  `Rust` · `1.5k stars` · `174 forks` · `GNU General Public v3.0` · *#editor #git #ide*
+  `Rust` · `1.6k stars` · `182 forks` · `GNU General Public v3.0` · *#editor #git #ide*
 
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
-- [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-  `JavaScript` · `1.9k stars` · `257 forks` · `MIT` · *#agent-skills #ai-agents #claude-code*
+- [**alexeyw/lot-map**](https://github.com/alexeyw/lot-map) — Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.
+  `TypeScript` · `1.2k stars` · `126 forks` · `MIT` · *#agent-observability #ai-agents #claude*
+
+- [**CallMeGuLab/dsh-purge-safe**](https://github.com/CallMeGuLab/dsh-purge-safe) — 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
+  `JavaScript` · `1.2k stars` · `546 forks` · `Apache 2.0` · *#deepseek #deepseek-harness #dsh-plugin*
 
 - [**sous-labs/songe**](https://github.com/sous-labs/songe) — A training engine for your local model, using your idle compute
-  `Python` · `957 stars` · `78 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
+  `Python` · `1.1k stars` · `94 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
 
-- [**JimLiu/open-artifact**](https://github.com/JimLiu/open-artifact) — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
-  `TypeScript` · `747 stars` · `74 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
+- [**hyperionaidev/smolmaxxing**](https://github.com/hyperionaidev/smolmaxxing) — maxxing the ability to run different LLMs on the smallest devices possible
+  `C` · `1.2k stars` · `80 forks` · `MIT` · *#edge-ai #llama-cpp #llama-cpp-alternative*
+
+- [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) — Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
+  `TypeScript` · `751 stars` · `109 forks` · `Apache 2.0` · *#agent #ai-agent #ai-agents*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
-- [**gary23w/f-ck_data_brokers**](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-  `Python` · `1.4k stars` · `158 forks` · `MIT` · *#ccpa #cli #data-brokers*
-
 - [**Avaneesh-Inamdar/Stream-Tube-Desktop**](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) — Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in
-  `Rust` · `1.8k stars` · `173 forks` · `MIT` · *#dearrow #desktop-app #gpui*
+  `Rust` · `1.9k stars` · `185 forks` · `MIT` · *#dearrow #desktop-app #gpui*
 
 - [**adriadam10/mkw-recomp**](https://github.com/adriadam10/mkw-recomp) — Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
-  `C` · `1.9k stars` · `147 forks` · `MIT`
+  `C` · `1.9k stars` · `149 forks` · `MIT`
 
 - [**leanprover-community/riemann-hypothesis**](https://github.com/leanprover-community/riemann-hypothesis) — Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
-  `Lean` · `1.6k stars` · `558 forks` · `Apache 2.0`
+  `Lean` · `1.6k stars` · `566 forks` · `Apache 2.0`
 
 ### Web & Fullstack
 *Modern UI components, web frameworks, and backend services.*
 
 - [**ybblab/Jiumi**](https://github.com/ybblab/Jiumi) — 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
-  `Kotlin` · `1.8k stars` · `81 forks` · `Apache 2.0` · *#android #android-app #app-management*
+  `Kotlin` · `1.9k stars` · `86 forks` · `Apache 2.0` · *#android #android-app #app-management*
+
+- [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
+  `Rust` · `1.7k stars` · `78 forks` · `MIT` · *#archive-manager #desktop-app #dual-pane*
 
 - [**serveroshq/panel**](https://github.com/serveroshq/panel) — The open source ServerOS panel: one place to run the Linux servers you already own.
   `PHP` · `1.3k stars` · `123 forks` · `GNU Affero General Public v3.0` · *#agpl #control-panel #devops*
 
 - [**chanke17/KuroCat**](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
-  `C++` · `825 stars` · `90 forks` · `MIT` · *#bongo-cat #bongo-cat-alternative #cpp*
-
-- [**JDhruv14/line-art-animation**](https://github.com/JDhruv14/line-art-animation) — A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
-  `TypeScript` · `1.4k stars` · `195 forks` · `MIT` · *#claude-skill #line-art #svg-animation*
-
-- [**dazacode/vilauncher**](https://github.com/dazacode/vilauncher) — VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.
-  `Rust` · `723 stars` · `77 forks` · `GNU General Public v3.0` · *#game-tools #gta #launcher*
+  `C++` · `874 stars` · `96 forks` · `MIT` · *#bongo-cat #bongo-cat-alternative #cpp*
 
 ---
 
@@ -81,7 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
-| **2026 / 11-November** | 25 | [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md), [`2026-11-25`](archives/2026/11-November/2026-11-25.md) |
+| **2026 / 11-November** | 26 | [`2026-11-30`](archives/2026/11-November/2026-11-30.md), [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md) |
 
 ## Evaluation Criteria
 

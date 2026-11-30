@@ -1,0 +1,494 @@
+{
+  "date": "2026-11-30",
+  "year": "2026",
+  "month": "11",
+  "monthName": "November",
+  "timestamp": "2026-11-30T05:41:36.277Z",
+  "totalCount": 15,
+  "categories": [
+    {
+      "id": "top_pick",
+      "title": "Top Picks",
+      "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
+      "repos": [
+        {
+          "id": "1467736489",
+          "name": "clipy",
+          "fullName": "clipy-recorder/clipy",
+          "owner": {
+            "username": "clipy-recorder",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/350477596?v=4",
+            "githubUrl": "https://github.com/clipy-recorder"
+          },
+          "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+          "pitch": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+          "repoUrl": "https://github.com/clipy-recorder/clipy",
+          "homepageUrl": "https://clipy.online",
+          "primaryLanguage": "Rust",
+          "stars": 1496,
+          "forks": 4038,
+          "openIssues": 513,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "agent-readable",
+            "ai-agents",
+            "arec",
+            "claude-code",
+            "codex"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 178,
+          "createdAt": "2026-11-22T16:08:49Z",
+          "pushedAt": "2026-11-29T05:39:55Z"
+        },
+        {
+          "id": "1445112696",
+          "name": "player",
+          "fullName": "livliv-dev/player",
+          "owner": {
+            "username": "livliv-dev",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/352250088?v=4",
+            "githubUrl": "https://github.com/livliv-dev"
+          },
+          "description": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.",
+          "pitch": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.",
+          "repoUrl": "https://github.com/livliv-dev/player",
+          "homepageUrl": "https://livliv-dev.github.io/player/",
+          "primaryLanguage": "TypeScript",
+          "stars": 1656,
+          "forks": 172,
+          "openIssues": 2,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "avatar",
+            "character",
+            "face-tracking",
+            "lip-sync",
+            "pngtuber"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 159,
+          "createdAt": "2026-11-04T03:28:33Z",
+          "pushedAt": "2026-11-30T05:06:55Z"
+        },
+        {
+          "id": "1445237330",
+          "name": "Winc",
+          "fullName": "DEEIX-AI/Winc",
+          "owner": {
+            "username": "DEEIX-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
+            "githubUrl": "https://github.com/DEEIX-AI"
+          },
+          "description": "Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+          "pitch": "Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+          "repoUrl": "https://github.com/DEEIX-AI/Winc",
+          "homepageUrl": "https://winc.si",
+          "primaryLanguage": "Rust",
+          "stars": 1559,
+          "forks": 182,
+          "openIssues": 45,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "editor",
+            "git",
+            "ide",
+            "rust",
+            "terminal"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 159,
+          "createdAt": "2026-11-04T06:14:04Z",
+          "pushedAt": "2026-11-30T05:41:24Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1451775929",
+          "name": "lot-map",
+          "fullName": "alexeyw/lot-map",
+          "owner": {
+            "username": "alexeyw",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/1450804?v=4",
+            "githubUrl": "https://github.com/alexeyw"
+          },
+          "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+          "pitch": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+          "repoUrl": "https://github.com/alexeyw/lot-map",
+          "homepageUrl": "https://alexeyw.github.io/lot-map/",
+          "primaryLanguage": "TypeScript",
+          "stars": 1216,
+          "forks": 126,
+          "openIssues": 2,
+          "licenseName": "MIT License",
+          "tags": [
+            "agent-observability",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 154,
+          "createdAt": "2026-11-09T19:13:52Z",
+          "pushedAt": "2026-11-29T02:32:33Z"
+        },
+        {
+          "id": "1449581967",
+          "name": "dsh-purge-safe",
+          "fullName": "CallMeGuLab/dsh-purge-safe",
+          "owner": {
+            "username": "CallMeGuLab",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/319308597?v=4",
+            "githubUrl": "https://github.com/CallMeGuLab"
+          },
+          "description": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
+          "pitch": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
+          "repoUrl": "https://github.com/CallMeGuLab/dsh-purge-safe",
+          "primaryLanguage": "JavaScript",
+          "stars": 1196,
+          "forks": 546,
+          "openIssues": 2,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh-plugin",
+            "dsh-purge",
+            "harness-jailbreak"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 153,
+          "createdAt": "2026-11-07T17:26:53Z",
+          "pushedAt": "2026-11-29T13:52:12Z"
+        },
+        {
+          "id": "1465322684",
+          "name": "songe",
+          "fullName": "sous-labs/songe",
+          "owner": {
+            "username": "sous-labs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355131544?v=4",
+            "githubUrl": "https://github.com/sous-labs"
+          },
+          "description": "A training engine for your local model, using your idle compute",
+          "pitch": "A training engine for your local model, using your idle compute",
+          "repoUrl": "https://github.com/sous-labs/songe",
+          "homepageUrl": "https://souslabs.ai/songe",
+          "primaryLanguage": "Python",
+          "stars": 1129,
+          "forks": 94,
+          "openIssues": 39,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "coding-agents",
+            "distillation",
+            "fine-tuning",
+            "llm",
+            "local-llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 151,
+          "createdAt": "2026-11-20T11:01:20Z",
+          "pushedAt": "2026-11-30T05:40:58Z"
+        },
+        {
+          "id": "1445286453",
+          "name": "smolmaxxing",
+          "fullName": "hyperionaidev/smolmaxxing",
+          "owner": {
+            "username": "hyperionaidev",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/119872918?v=4",
+            "githubUrl": "https://github.com/hyperionaidev"
+          },
+          "description": "maxxing the ability to run different LLMs on the smallest devices possible",
+          "pitch": "maxxing the ability to run different LLMs on the smallest devices possible",
+          "repoUrl": "https://github.com/hyperionaidev/smolmaxxing",
+          "homepageUrl": "https://hyperion-ai.com/products/smolmaxxing",
+          "primaryLanguage": "C",
+          "stars": 1169,
+          "forks": 80,
+          "openIssues": 2,
+          "licenseName": "MIT License",
+          "tags": [
+            "edge-ai",
+            "llama-cpp",
+            "llama-cpp-alternative",
+            "llm",
+            "local-llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 150,
+          "createdAt": "2026-11-04T07:09:41Z",
+          "pushedAt": "2026-11-29T14:17:52Z"
+        },
+        {
+          "id": "1466272233",
+          "name": "PiBot",
+          "fullName": "w01fb0ss/PiBot",
+          "owner": {
+            "username": "w01fb0ss",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/44709004?v=4",
+            "githubUrl": "https://github.com/w01fb0ss"
+          },
+          "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+          "pitch": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+          "repoUrl": "https://github.com/w01fb0ss/PiBot",
+          "homepageUrl": "https://pibot.space",
+          "primaryLanguage": "TypeScript",
+          "stars": 751,
+          "forks": 109,
+          "openIssues": 9,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "agent",
+            "ai-agent",
+            "ai-agents",
+            "ai-assistant",
+            "android"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 148,
+          "createdAt": "2026-11-21T06:54:24Z",
+          "pushedAt": "2026-11-29T11:40:57Z"
+        }
+      ]
+    },
+    {
+      "id": "devtools_cli",
+      "title": "DevTools & Systems",
+      "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
+      "repos": [
+        {
+          "id": "1467880545",
+          "name": "Stream-Tube-Desktop",
+          "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "owner": {
+            "username": "Avaneesh-Inamdar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/104128879?v=4",
+            "githubUrl": "https://github.com/Avaneesh-Inamdar"
+          },
+          "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+          "pitch": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+          "repoUrl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "primaryLanguage": "Rust",
+          "stars": 1886,
+          "forks": 185,
+          "openIssues": 91,
+          "licenseName": "MIT License",
+          "tags": [
+            "dearrow",
+            "desktop-app",
+            "gpui",
+            "mpv",
+            "rust"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 151,
+          "createdAt": "2026-11-22T18:50:17Z",
+          "pushedAt": "2026-11-28T10:25:45Z"
+        },
+        {
+          "id": "1451554320",
+          "name": "mkw-recomp",
+          "fullName": "adriadam10/mkw-recomp",
+          "owner": {
+            "username": "adriadam10",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/57327458?v=4",
+            "githubUrl": "https://github.com/adriadam10"
+          },
+          "description": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
+          "pitch": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
+          "repoUrl": "https://github.com/adriadam10/mkw-recomp",
+          "homepageUrl": "https://discord.gg/8uYBkjQkEg",
+          "primaryLanguage": "C",
+          "stars": 1920,
+          "forks": 149,
+          "openIssues": 196,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 150,
+          "createdAt": "2026-11-09T15:40:06Z",
+          "pushedAt": "2026-11-29T14:09:32Z"
+        },
+        {
+          "id": "1465547415",
+          "name": "riemann-hypothesis",
+          "fullName": "leanprover-community/riemann-hypothesis",
+          "owner": {
+            "username": "leanprover-community",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/41703605?v=4",
+            "githubUrl": "https://github.com/leanprover-community"
+          },
+          "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
+          "primaryLanguage": "Lean",
+          "stars": 1617,
+          "forks": 566,
+          "openIssues": 1038,
+          "licenseName": "Apache License 2.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 147,
+          "createdAt": "2026-11-20T14:47:49Z",
+          "pushedAt": "2026-11-30T05:24:34Z"
+        }
+      ]
+    },
+    {
+      "id": "web_fullstack",
+      "title": "Web & Fullstack",
+      "description": "Modern UI components, web frameworks, and backend services.",
+      "repos": [
+        {
+          "id": "1456823826",
+          "name": "Jiumi",
+          "fullName": "ybblab/Jiumi",
+          "owner": {
+            "username": "ybblab",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/178346659?v=4",
+            "githubUrl": "https://github.com/ybblab"
+          },
+          "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+          "pitch": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+          "repoUrl": "https://github.com/ybblab/Jiumi",
+          "homepageUrl": "https://jiumi.ybblab.com",
+          "primaryLanguage": "Kotlin",
+          "stars": 1886,
+          "forks": 86,
+          "openIssues": 2,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "android",
+            "android-app",
+            "app-management",
+            "app-monitoring",
+            "appops"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 156,
+          "createdAt": "2026-11-13T16:20:27Z",
+          "pushedAt": "2026-11-29T14:01:25Z"
+        },
+        {
+          "id": "1449695486",
+          "name": "rustyfiles",
+          "fullName": "gelenmedya/rustyfiles",
+          "owner": {
+            "username": "gelenmedya",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/193025872?v=4",
+            "githubUrl": "https://github.com/gelenmedya"
+          },
+          "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+          "pitch": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+          "repoUrl": "https://github.com/gelenmedya/rustyfiles",
+          "homepageUrl": "https://rustyfiles.com",
+          "primaryLanguage": "Rust",
+          "stars": 1728,
+          "forks": 78,
+          "openIssues": 104,
+          "licenseName": "MIT License",
+          "tags": [
+            "archive-manager",
+            "desktop-app",
+            "dual-pane",
+            "explorer-alternative",
+            "file-browser"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 154,
+          "createdAt": "2026-11-07T19:58:59Z",
+          "pushedAt": "2026-11-29T21:35:17Z"
+        },
+        {
+          "id": "1450792839",
+          "name": "panel",
+          "fullName": "serveroshq/panel",
+          "owner": {
+            "username": "serveroshq",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/300786045?v=4",
+            "githubUrl": "https://github.com/serveroshq"
+          },
+          "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+          "pitch": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+          "repoUrl": "https://github.com/serveroshq/panel",
+          "homepageUrl": "https://serveros.com",
+          "primaryLanguage": "PHP",
+          "stars": 1305,
+          "forks": 123,
+          "openIssues": 20,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "agpl",
+            "control-panel",
+            "devops",
+            "laravel",
+            "open-source"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 154,
+          "createdAt": "2026-11-09T00:47:33Z",
+          "pushedAt": "2026-11-29T20:28:02Z"
+        },
+        {
+          "id": "1468140561",
+          "name": "KuroCat",
+          "fullName": "chanke17/KuroCat",
+          "owner": {
+            "username": "chanke17",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
+            "githubUrl": "https://github.com/chanke17"
+          },
+          "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "pitch": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "repoUrl": "https://github.com/chanke17/KuroCat",
+          "homepageUrl": "https://kurocat.cc/",
+          "primaryLanguage": "C++",
+          "stars": 874,
+          "forks": 96,
+          "openIssues": 23,
+          "licenseName": "MIT License",
+          "tags": [
+            "bongo-cat",
+            "bongo-cat-alternative",
+            "cpp",
+            "desktop-companion",
+            "desktop-pet"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Featured",
+          "curatorScore": 148,
+          "createdAt": "2026-11-23T01:06:18Z",
+          "pushedAt": "2026-11-29T15:58:19Z"
+        }
+      ]
+    },
+    {
+      "id": "hidden_gem",
+      "title": "Hidden Gems",
+      "description": "Early-stage repos (< 250 stars) with exceptional engineering and novelty.",
+      "repos": []
+    }
+  ]
+}
