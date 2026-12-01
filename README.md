@@ -14,64 +14,64 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-11-30)
+## Today's Top 15 Repositories (2026-12-01)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
 - [**clipy-recorder/clipy**](https://github.com/clipy-recorder/clipy) — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
-  `Rust` · `1.5k stars` · `4k forks` · `Apache 2.0` · *#agent-readable #ai-agents #arec*
+  `Rust` · `1.8k stars` · `4.3k forks` · `Apache 2.0` · *#agent-readable #ai-agents #arec*
+
+- [**DEEIX-AI/Winc**](https://github.com/DEEIX-AI/Winc) — Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
+  `Rust` · `1.7k stars` · `198 forks` · `GNU General Public v3.0` · *#editor #git #ide*
 
 - [**livliv-dev/player**](https://github.com/livliv-dev/player) — A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.
   `TypeScript` · `1.7k stars` · `172 forks` · `Apache 2.0` · *#avatar #character #face-tracking*
 
-- [**DEEIX-AI/Winc**](https://github.com/DEEIX-AI/Winc) — Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
-  `Rust` · `1.6k stars` · `182 forks` · `GNU General Public v3.0` · *#editor #git #ide*
-
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
-- [**alexeyw/lot-map**](https://github.com/alexeyw/lot-map) — Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.
-  `TypeScript` · `1.2k stars` · `126 forks` · `MIT` · *#agent-observability #ai-agents #claude*
+- [**erkamyaman/unslop-anything**](https://github.com/erkamyaman/unslop-anything) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+  `JavaScript` · `1.6k stars` · `136 forks` · `MIT` · *#accessibility #agent-skills #agent-skills-tools*
 
 - [**CallMeGuLab/dsh-purge-safe**](https://github.com/CallMeGuLab/dsh-purge-safe) — 正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
-  `JavaScript` · `1.2k stars` · `546 forks` · `Apache 2.0` · *#deepseek #deepseek-harness #dsh-plugin*
+  `JavaScript` · `1.3k stars` · `553 forks` · `Apache 2.0` · *#deepseek #deepseek-harness #dsh-plugin*
+
+- [**alexeyw/lot-map**](https://github.com/alexeyw/lot-map) — Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.
+  `TypeScript` · `1.2k stars` · `130 forks` · `MIT` · *#agent-observability #ai-agents #claude*
 
 - [**sous-labs/songe**](https://github.com/sous-labs/songe) — A training engine for your local model, using your idle compute
-  `Python` · `1.1k stars` · `94 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
+  `Python` · `1.2k stars` · `103 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
 
-- [**hyperionaidev/smolmaxxing**](https://github.com/hyperionaidev/smolmaxxing) — maxxing the ability to run different LLMs on the smallest devices possible
-  `C` · `1.2k stars` · `80 forks` · `MIT` · *#edge-ai #llama-cpp #llama-cpp-alternative*
+- [**sol1560/Captae**](https://github.com/sol1560/Captae) — Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+  `Rust` · `1.6k stars` · `209 forks` · `GNU Affero General Public v3.0` · *#browser-extension #downloader #mcp*
 
-- [**w01fb0ss/PiBot**](https://github.com/w01fb0ss/PiBot) — Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
-  `TypeScript` · `751 stars` · `109 forks` · `Apache 2.0` · *#agent #ai-agent #ai-agents*
+- [**Nwflower/Reims-Go**](https://github.com/Nwflower/Reims-Go) — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+  `Go` · `1.3k stars` · `127 forks` · `Apache 2.0` · *#golang #gpu-acceleration #macos*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
-- [**Avaneesh-Inamdar/Stream-Tube-Desktop**](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) — Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in
-  `Rust` · `1.9k stars` · `185 forks` · `MIT` · *#dearrow #desktop-app #gpui*
-
 - [**adriadam10/mkw-recomp**](https://github.com/adriadam10/mkw-recomp) — Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
-  `C` · `1.9k stars` · `149 forks` · `MIT`
+  `C` · `2k stars` · `154 forks` · `MIT`
 
 - [**leanprover-community/riemann-hypothesis**](https://github.com/leanprover-community/riemann-hypothesis) — Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
-  `Lean` · `1.6k stars` · `566 forks` · `Apache 2.0`
+  `Lean` · `1.7k stars` · `577 forks` · `Apache 2.0`
+
+- [**beautifulrem/tdl-next**](https://github.com/beautifulrem/tdl-next) — A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
+  `Rust` · `1.4k stars` · `27 forks` · `GNU Affero General Public v3.0` · *#cli #downloader #file-transfer*
 
 ### Web & Fullstack
 *Modern UI components, web frameworks, and backend services.*
 
 - [**ybblab/Jiumi**](https://github.com/ybblab/Jiumi) — 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
-  `Kotlin` · `1.9k stars` · `86 forks` · `Apache 2.0` · *#android #android-app #app-management*
-
-- [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles) — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
-  `Rust` · `1.7k stars` · `78 forks` · `MIT` · *#archive-manager #desktop-app #dual-pane*
+  `Kotlin` · `2k stars` · `91 forks` · `Apache 2.0` · *#android #android-app #app-management*
 
 - [**serveroshq/panel**](https://github.com/serveroshq/panel) — The open source ServerOS panel: one place to run the Linux servers you already own.
-  `PHP` · `1.3k stars` · `123 forks` · `GNU Affero General Public v3.0` · *#agpl #control-panel #devops*
+  `PHP` · `1.3k stars` · `124 forks` · `GNU Affero General Public v3.0` · *#agpl #control-panel #devops*
 
-- [**chanke17/KuroCat**](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
-  `C++` · `874 stars` · `96 forks` · `MIT` · *#bongo-cat #bongo-cat-alternative #cpp*
+- [**yappologistic/CUI**](https://github.com/yappologistic/CUI) — Native UI components for C: about 150 of them, with spring motion and full keyboard support. Windows, macOS and Linux, no dependencies.
+  `C` · `1.3k stars` · `106 forks` · `MIT` · *#c #c99 #cross-platform*
 
 ---
 
@@ -81,6 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
+| **2026 / 12-December** | 1 | [`2026-12-01`](archives/2026/12-December/2026-12-01.md) |
 | **2026 / 11-November** | 26 | [`2026-11-30`](archives/2026/11-November/2026-11-30.md), [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md) |
 
 ## Evaluation Criteria
