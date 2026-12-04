@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-03T23:14:56.837Z",
+  "timestamp": "2026-12-04T12:28:23.423Z",
   "totalCount": 15,
   "categories": [
     {
@@ -25,9 +25,9 @@
           "repoUrl": "https://github.com/clipy-recorder/clipy",
           "homepageUrl": "https://clipy.online",
           "primaryLanguage": "Rust",
-          "stars": 1913,
-          "forks": 4280,
-          "openIssues": 184,
+          "stars": 1935,
+          "forks": 4285,
+          "openIssues": 186,
           "licenseName": "Apache License 2.0",
           "tags": [
             "agent-readable",
@@ -43,66 +43,66 @@
           "pushedAt": "2026-12-03T05:58:41Z"
         },
         {
-          "id": "1452639214",
-          "name": "artex",
-          "fullName": "failsafe-security/artex",
+          "id": "1450792839",
+          "name": "panel",
+          "fullName": "serveroshq/panel",
           "owner": {
-            "username": "failsafe-security",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/93018630?v=4",
-            "githubUrl": "https://github.com/failsafe-security"
+            "username": "serveroshq",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/300786045?v=4",
+            "githubUrl": "https://github.com/serveroshq"
           },
-          "description": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
-          "pitch": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
-          "repoUrl": "https://github.com/failsafe-security/artex",
-          "homepageUrl": "https://getfailsafe.com/failsafe-artex-safe-fork-security-audit",
-          "primaryLanguage": "Go",
-          "stars": 1123,
-          "forks": 392,
-          "openIssues": 1,
+          "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+          "pitch": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+          "repoUrl": "https://github.com/serveroshq/panel",
+          "homepageUrl": "https://serveros.com",
+          "primaryLanguage": "PHP",
+          "stars": 1338,
+          "forks": 132,
+          "openIssues": 24,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [
-            "ai-penetration-testing",
-            "ai-security",
-            "api-security",
-            "appsec",
-            "autonomous-agent"
+            "agpl",
+            "control-panel",
+            "devops",
+            "laravel",
+            "open-source"
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 160,
-          "createdAt": "2026-11-10T12:33:18Z",
-          "pushedAt": "2026-12-01T09:14:33Z"
+          "curatorScore": 155,
+          "createdAt": "2026-11-09T00:47:33Z",
+          "pushedAt": "2026-12-04T07:52:14Z"
         },
         {
-          "id": "1445112696",
-          "name": "player",
-          "fullName": "livliv-dev/player",
+          "id": "1458965512",
+          "name": "MyDouyin",
+          "fullName": "margbug01/MyDouyin",
           "owner": {
-            "username": "livliv-dev",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/352250088?v=4",
-            "githubUrl": "https://github.com/livliv-dev"
+            "username": "margbug01",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/130819525?v=4",
+            "githubUrl": "https://github.com/margbug01"
           },
-          "description": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.",
-          "pitch": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.",
-          "repoUrl": "https://github.com/livliv-dev/player",
-          "homepageUrl": "https://livliv-dev.github.io/player/",
-          "primaryLanguage": "TypeScript",
-          "stars": 1673,
-          "forks": 174,
-          "openIssues": 9,
+          "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+          "pitch": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+          "repoUrl": "https://github.com/margbug01/MyDouyin",
+          "homepageUrl": "https://mydouyin.pages.dev/",
+          "primaryLanguage": "Go",
+          "stars": 1325,
+          "forks": 138,
+          "openIssues": 7,
           "licenseName": "Apache License 2.0",
           "tags": [
-            "avatar",
-            "character",
-            "face-tracking",
-            "lip-sync",
-            "pngtuber"
+            "apple-silicon",
+            "avfoundation",
+            "cross-platform",
+            "danmaku",
+            "desktop-app"
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 159,
-          "createdAt": "2026-11-04T03:28:33Z",
-          "pushedAt": "2026-12-03T15:00:55Z"
+          "curatorScore": 155,
+          "createdAt": "2026-11-15T15:51:05Z",
+          "pushedAt": "2026-12-04T11:47:03Z"
         }
       ]
     },
@@ -111,67 +111,6 @@
       "title": "AI & Machine Learning",
       "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
       "repos": [
-        {
-          "id": "1449581967",
-          "name": "dsh-purge-safe",
-          "fullName": "CallMeGuLab/dsh-purge-safe",
-          "owner": {
-            "username": "CallMeGuLab",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/319308597?v=4",
-            "githubUrl": "https://github.com/CallMeGuLab"
-          },
-          "description": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
-          "pitch": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
-          "repoUrl": "https://github.com/CallMeGuLab/dsh-purge-safe",
-          "primaryLanguage": "JavaScript",
-          "stars": 1345,
-          "forks": 588,
-          "openIssues": 3,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "deepseek",
-            "deepseek-harness",
-            "dsh-plugin",
-            "dsh-purge",
-            "harness-jailbreak"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 155,
-          "createdAt": "2026-11-07T17:26:53Z",
-          "pushedAt": "2026-12-01T09:02:27Z"
-        },
-        {
-          "id": "1451775929",
-          "name": "lot-map",
-          "fullName": "alexeyw/lot-map",
-          "owner": {
-            "username": "alexeyw",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/1450804?v=4",
-            "githubUrl": "https://github.com/alexeyw"
-          },
-          "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
-          "pitch": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
-          "repoUrl": "https://github.com/alexeyw/lot-map",
-          "homepageUrl": "https://alexeyw.github.io/lot-map/",
-          "primaryLanguage": "TypeScript",
-          "stars": 1245,
-          "forks": 134,
-          "openIssues": 0,
-          "licenseName": "MIT License",
-          "tags": [
-            "agent-observability",
-            "ai-agents",
-            "claude",
-            "claude-code",
-            "claude-code-plugin"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 154,
-          "createdAt": "2026-11-09T19:13:52Z",
-          "pushedAt": "2026-12-01T13:35:09Z"
-        },
         {
           "id": "1465322684",
           "name": "songe",
@@ -186,9 +125,9 @@
           "repoUrl": "https://github.com/sous-labs/songe",
           "homepageUrl": "https://souslabs.ai/songe",
           "primaryLanguage": "Python",
-          "stars": 1264,
+          "stars": 1265,
           "forks": 107,
-          "openIssues": 55,
+          "openIssues": 62,
           "licenseName": "Apache License 2.0",
           "tags": [
             "coding-agents",
@@ -204,6 +143,37 @@
           "pushedAt": "2026-12-02T18:44:21Z"
         },
         {
+          "id": "1446725818",
+          "name": "dsh-game-studio",
+          "fullName": "ZSeven-W/dsh-game-studio",
+          "owner": {
+            "username": "ZSeven-W",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/218180147?v=4",
+            "githubUrl": "https://github.com/ZSeven-W"
+          },
+          "description": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.",
+          "pitch": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.",
+          "repoUrl": "https://github.com/ZSeven-W/dsh-game-studio",
+          "homepageUrl": "https://finiking.github.io/dsh-games/wall/",
+          "primaryLanguage": "JavaScript",
+          "stars": 1109,
+          "forks": 137,
+          "openIssues": 1,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agent",
+            "ai-game-generator",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 153,
+          "createdAt": "2026-11-05T08:18:29Z",
+          "pushedAt": "2026-12-04T10:31:18Z"
+        },
+        {
           "id": "1473475459",
           "name": "Captae",
           "fullName": "sol1560/Captae",
@@ -216,8 +186,8 @@
           "pitch": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
           "repoUrl": "https://github.com/sol1560/Captae",
           "primaryLanguage": "Rust",
-          "stars": 1827,
-          "forks": 229,
+          "stars": 1867,
+          "forks": 231,
           "openIssues": 3,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [
@@ -228,72 +198,97 @@
             "rust"
           ],
           "category": "ai_ml",
-          "categoryLabel": "Featured",
+          "categoryLabel": "AI & Machine Learning",
           "curatorScore": 152,
           "createdAt": "2026-11-26T17:28:47Z",
           "pushedAt": "2026-12-03T00:24:39Z"
         },
         {
-          "id": "1445286453",
-          "name": "smolmaxxing",
-          "fullName": "hyperionaidev/smolmaxxing",
+          "id": "1479234983",
+          "name": "uncensored-nsfw-ai-zh",
+          "fullName": "paipiange/uncensored-nsfw-ai-zh",
           "owner": {
-            "username": "hyperionaidev",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/119872918?v=4",
-            "githubUrl": "https://github.com/hyperionaidev"
+            "username": "paipiange",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
+            "githubUrl": "https://github.com/paipiange"
           },
-          "description": "maxxing the ability to run different LLMs on the smallest devices possible",
-          "pitch": "maxxing the ability to run different LLMs on the smallest devices possible",
-          "repoUrl": "https://github.com/hyperionaidev/smolmaxxing",
-          "homepageUrl": "https://hyperion-ai.com/products/smolmaxxing",
-          "primaryLanguage": "Objective-C++",
-          "stars": 1212,
-          "forks": 88,
+          "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "pitch": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "repoUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+          "homepageUrl": "https://paipiange.github.io/uncensored-nsfw-ai-zh/",
+          "primaryLanguage": "HTML",
+          "stars": 1176,
+          "forks": 244,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 148,
+          "createdAt": "2026-12-01T11:45:03Z",
+          "pushedAt": "2026-12-02T23:35:02Z"
+        },
+        {
+          "id": "1471379034",
+          "name": "rea-games",
+          "fullName": "erkamyaman/rea-games",
+          "owner": {
+            "username": "erkamyaman",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+            "githubUrl": "https://github.com/erkamyaman"
+          },
+          "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+          "pitch": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+          "repoUrl": "https://github.com/erkamyaman/rea-games",
+          "homepageUrl": "https://erkamyaman.github.io/rea-games",
+          "primaryLanguage": "JavaScript",
+          "stars": 668,
+          "forks": 141,
+          "openIssues": 5,
+          "licenseName": "MIT License",
+          "tags": [
+            "2048",
+            "agent-skills",
+            "bevy",
+            "canvas",
+            "claude-code"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 148,
+          "createdAt": "2026-11-25T06:44:20Z",
+          "pushedAt": "2026-12-04T07:31:49Z"
+        },
+        {
+          "id": "1464795219",
+          "name": "agentic-attack-detections",
+          "fullName": "ThreatDefence/agentic-attack-detections",
+          "owner": {
+            "username": "ThreatDefence",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/260813551?v=4",
+            "githubUrl": "https://github.com/ThreatDefence"
+          },
+          "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+          "pitch": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+          "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
+          "primaryLanguage": "Python",
+          "stars": 1153,
+          "forks": 248,
           "openIssues": 2,
           "licenseName": "MIT License",
           "tags": [
-            "edge-ai",
-            "llama-cpp",
-            "llama-cpp-alternative",
-            "llm",
-            "local-llm"
+            "agentic-ai",
+            "ai-security",
+            "blue-team",
+            "defender-xdr",
+            "detection-engineering"
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
-          "curatorScore": 151,
-          "createdAt": "2026-11-04T07:09:41Z",
-          "pushedAt": "2026-12-03T12:08:27Z"
-        },
-        {
-          "id": "1473781940",
-          "name": "clara",
-          "fullName": "sherwinvishesh/clara",
-          "owner": {
-            "username": "sherwinvishesh",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/60791187?v=4",
-            "githubUrl": "https://github.com/sherwinvishesh"
-          },
-          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-          "pitch": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-          "repoUrl": "https://github.com/sherwinvishesh/clara",
-          "homepageUrl": "https://sherwinvishesh.github.io/clara/",
-          "primaryLanguage": "TypeScript",
-          "stars": 800,
-          "forks": 152,
-          "openIssues": 2,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "agile",
-            "ai-agents",
-            "claude-code",
-            "cli",
-            "codex"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 150,
-          "createdAt": "2026-11-26T23:46:06Z",
-          "pushedAt": "2026-12-01T04:20:13Z"
+          "curatorScore": 147,
+          "createdAt": "2026-11-20T00:06:24Z",
+          "pushedAt": "2026-12-03T21:08:28Z"
         }
       ]
     },
@@ -302,68 +297,6 @@
       "title": "DevTools & Systems",
       "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
       "repos": [
-        {
-          "id": "1458965512",
-          "name": "MyDouyin",
-          "fullName": "margbug01/MyDouyin",
-          "owner": {
-            "username": "margbug01",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/130819525?v=4",
-            "githubUrl": "https://github.com/margbug01"
-          },
-          "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-          "pitch": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-          "repoUrl": "https://github.com/margbug01/MyDouyin",
-          "homepageUrl": "https://mydouyin.pages.dev/",
-          "primaryLanguage": "Go",
-          "stars": 1037,
-          "forks": 118,
-          "openIssues": 8,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "apple-silicon",
-            "avfoundation",
-            "cross-platform",
-            "danmaku",
-            "desktop-app"
-          ],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 152,
-          "createdAt": "2026-11-15T15:51:05Z",
-          "pushedAt": "2026-12-03T18:18:10Z"
-        },
-        {
-          "id": "1473445698",
-          "name": "tdl-next",
-          "fullName": "beautifulrem/tdl-next",
-          "owner": {
-            "username": "beautifulrem",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/98527099?v=4",
-            "githubUrl": "https://github.com/beautifulrem"
-          },
-          "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-          "pitch": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-          "repoUrl": "https://github.com/beautifulrem/tdl-next",
-          "homepageUrl": "https://www.npmjs.com/package/tdl-next",
-          "primaryLanguage": "Rust",
-          "stars": 1856,
-          "forks": 41,
-          "openIssues": 0,
-          "licenseName": "GNU Affero General Public License v3.0",
-          "tags": [
-            "cli",
-            "downloader",
-            "file-transfer",
-            "mtproto",
-            "ratatui"
-          ],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 151,
-          "createdAt": "2026-11-26T17:00:03Z",
-          "pushedAt": "2026-12-01T16:57:33Z"
-        },
         {
           "id": "1463835167",
           "name": "h3-ncnn-vulkan",
@@ -377,9 +310,9 @@
           "pitch": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
           "repoUrl": "https://github.com/nihui/h3-ncnn-vulkan",
           "primaryLanguage": "C++",
-          "stars": 1627,
-          "forks": 179,
-          "openIssues": 21,
+          "stars": 1720,
+          "forks": 194,
+          "openIssues": 23,
           "licenseName": "Apache License 2.0",
           "tags": [
             "amd",
@@ -390,9 +323,63 @@
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 149,
+          "curatorScore": 150,
           "createdAt": "2026-11-19T07:55:11Z",
           "pushedAt": "2026-12-03T03:21:44Z"
+        },
+        {
+          "id": "1465547415",
+          "name": "riemann-hypothesis",
+          "fullName": "leanprover-community/riemann-hypothesis",
+          "owner": {
+            "username": "leanprover-community",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/41703605?v=4",
+            "githubUrl": "https://github.com/leanprover-community"
+          },
+          "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
+          "primaryLanguage": "Lean",
+          "stars": 1701,
+          "forks": 584,
+          "openIssues": 515,
+          "licenseName": "Apache License 2.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 147,
+          "createdAt": "2026-11-20T14:47:49Z",
+          "pushedAt": "2026-12-04T12:25:32Z"
+        },
+        {
+          "id": "1468767195",
+          "name": "XSEmu",
+          "fullName": "zortos293/XSEmu",
+          "owner": {
+            "username": "zortos293",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/65777760?v=4",
+            "githubUrl": "https://github.com/zortos293"
+          },
+          "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "repoUrl": "https://github.com/zortos293/XSEmu",
+          "primaryLanguage": "Rust",
+          "stars": 1614,
+          "forks": 119,
+          "openIssues": 52,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "compatibility-layer",
+            "d3d12",
+            "dxil",
+            "emulator",
+            "gdk"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 146,
+          "createdAt": "2026-11-23T12:57:17Z",
+          "pushedAt": "2026-12-04T12:27:45Z"
         }
       ]
     },
@@ -401,37 +388,6 @@
       "title": "Web & Fullstack",
       "description": "Modern UI components, web frameworks, and backend services.",
       "repos": [
-        {
-          "id": "1450792839",
-          "name": "panel",
-          "fullName": "serveroshq/panel",
-          "owner": {
-            "username": "serveroshq",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/300786045?v=4",
-            "githubUrl": "https://github.com/serveroshq"
-          },
-          "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
-          "pitch": "The open source ServerOS panel: one place to run the Linux servers you already own.",
-          "repoUrl": "https://github.com/serveroshq/panel",
-          "homepageUrl": "https://serveros.com",
-          "primaryLanguage": "PHP",
-          "stars": 1332,
-          "forks": 130,
-          "openIssues": 22,
-          "licenseName": "GNU Affero General Public License v3.0",
-          "tags": [
-            "agpl",
-            "control-panel",
-            "devops",
-            "laravel",
-            "open-source"
-          ],
-          "category": "web_fullstack",
-          "categoryLabel": "Web & Fullstack",
-          "curatorScore": 155,
-          "createdAt": "2026-11-09T00:47:33Z",
-          "pushedAt": "2026-12-03T18:20:02Z"
-        },
         {
           "id": "1468140561",
           "name": "KuroCat",
@@ -446,8 +402,8 @@
           "repoUrl": "https://github.com/chanke17/KuroCat",
           "homepageUrl": "https://kurocat.cc/",
           "primaryLanguage": "C++",
-          "stars": 1013,
-          "forks": 124,
+          "stars": 1027,
+          "forks": 130,
           "openIssues": 24,
           "licenseName": "MIT License",
           "tags": [
@@ -461,7 +417,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 152,
           "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-03T13:21:49Z"
+          "pushedAt": "2026-12-04T01:28:47Z"
         },
         {
           "id": "1473835621",
@@ -477,9 +433,9 @@
           "repoUrl": "https://github.com/dazacode/vilauncher",
           "homepageUrl": "https://fluxer.gg/U4KIVqnB",
           "primaryLanguage": "Rust",
-          "stars": 947,
+          "stars": 945,
           "forks": 96,
-          "openIssues": 13,
+          "openIssues": 0,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-tools",
@@ -492,7 +448,38 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 149,
           "createdAt": "2026-11-27T01:11:31Z",
-          "pushedAt": "2026-12-03T05:04:00Z"
+          "pushedAt": "2026-12-04T05:01:39Z"
+        },
+        {
+          "id": "1469678325",
+          "name": "ohmwork",
+          "fullName": "linjiejim/ohmwork",
+          "owner": {
+            "username": "linjiejim",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/18286145?v=4",
+            "githubUrl": "https://github.com/linjiejim"
+          },
+          "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+          "pitch": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+          "repoUrl": "https://github.com/linjiejim/ohmwork",
+          "homepageUrl": "https://ohmwork.linjiejim.com",
+          "primaryLanguage": "TypeScript",
+          "stars": 1313,
+          "forks": 118,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [
+            "education",
+            "electronics",
+            "learning",
+            "mdx",
+            "react"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 144,
+          "createdAt": "2026-11-24T05:08:10Z",
+          "pushedAt": "2026-12-02T07:34:26Z"
         }
       ]
     },
