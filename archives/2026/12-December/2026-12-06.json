@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-06",
+  "year": "2026",
+  "month": "12",
+  "monthName": "December",
+  "timestamp": "2026-12-06T05:19:16.937Z",
+  "totalCount": 15,
+  "categories": [
+    {
+      "id": "top_pick",
+      "title": "Top Picks",
+      "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
+      "repos": [
+        {
+          "id": "1450792839",
+          "name": "panel",
+          "fullName": "serveroshq/panel",
+          "owner": {
+            "username": "serveroshq",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/300786045?v=4",
+            "githubUrl": "https://github.com/serveroshq"
+          },
+          "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+          "pitch": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+          "repoUrl": "https://github.com/serveroshq/panel",
+          "homepageUrl": "https://serveros.com",
+          "primaryLanguage": "PHP",
+          "stars": 1342,
+          "forks": 135,
+          "openIssues": 22,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "agpl",
+            "control-panel",
+            "devops",
+            "laravel",
+            "open-source"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 155,
+          "createdAt": "2026-11-09T00:47:33Z",
+          "pushedAt": "2026-12-05T21:16:23Z"
+        },
+        {
+          "id": "1451775929",
+          "name": "lot-map",
+          "fullName": "alexeyw/lot-map",
+          "owner": {
+            "username": "alexeyw",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/1450804?v=4",
+            "githubUrl": "https://github.com/alexeyw"
+          },
+          "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+          "pitch": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+          "repoUrl": "https://github.com/alexeyw/lot-map",
+          "homepageUrl": "https://alexeyw.github.io/lot-map/",
+          "primaryLanguage": "TypeScript",
+          "stars": 1258,
+          "forks": 137,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [
+            "agent-observability",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 155,
+          "createdAt": "2026-11-09T19:13:52Z",
+          "pushedAt": "2026-12-06T04:21:38Z"
+        },
+        {
+          "id": "1479797392",
+          "name": "keystone",
+          "fullName": "seeARMS/keystone",
+          "owner": {
+            "username": "seeARMS",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/3957773?v=4",
+            "githubUrl": "https://github.com/seeARMS"
+          },
+          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+          "pitch": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+          "repoUrl": "https://github.com/seeARMS/keystone",
+          "homepageUrl": "https://keystone.armstr.ng",
+          "primaryLanguage": "Python",
+          "stars": 1112,
+          "forks": 125,
+          "openIssues": 45,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-key",
+            "computer-vision",
+            "home-assistant",
+            "homelab",
+            "local-ai"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 153,
+          "createdAt": "2026-12-01T19:40:17Z",
+          "pushedAt": "2026-12-06T05:18:35Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1473781940",
+          "name": "clara",
+          "fullName": "sherwinvishesh/clara",
+          "owner": {
+            "username": "sherwinvishesh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/60791187?v=4",
+            "githubUrl": "https://github.com/sherwinvishesh"
+          },
+          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "pitch": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "repoUrl": "https://github.com/sherwinvishesh/clara",
+          "homepageUrl": "https://sherwinvishesh.github.io/clara/",
+          "primaryLanguage": "TypeScript",
+          "stars": 964,
+          "forks": 165,
+          "openIssues": 2,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "agile",
+            "ai-agents",
+            "claude-code",
+            "cli",
+            "codex"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 153,
+          "createdAt": "2026-11-26T23:46:06Z",
+          "pushedAt": "2026-12-04T18:45:44Z"
+        },
+        {
+          "id": "1465322684",
+          "name": "songe",
+          "fullName": "sous-labs/songe",
+          "owner": {
+            "username": "sous-labs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355131544?v=4",
+            "githubUrl": "https://github.com/sous-labs"
+          },
+          "description": "A training engine for your local model, using your idle compute",
+          "pitch": "A training engine for your local model, using your idle compute",
+          "repoUrl": "https://github.com/sous-labs/songe",
+          "homepageUrl": "https://souslabs.ai/songe",
+          "primaryLanguage": "Python",
+          "stars": 1277,
+          "forks": 110,
+          "openIssues": 56,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "coding-agents",
+            "distillation",
+            "fine-tuning",
+            "llm",
+            "local-llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 153,
+          "createdAt": "2026-11-20T11:01:20Z",
+          "pushedAt": "2026-12-05T00:22:59Z"
+        },
+        {
+          "id": "1460814476",
+          "name": "open-artifacts",
+          "fullName": "openartifactsai/open-artifacts",
+          "owner": {
+            "username": "openartifactsai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355910190?v=4",
+            "githubUrl": "https://github.com/openartifactsai"
+          },
+          "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+          "pitch": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+          "repoUrl": "https://github.com/openartifactsai/open-artifacts",
+          "homepageUrl": "https://open-artifacts.ai",
+          "primaryLanguage": "TypeScript",
+          "stars": 1023,
+          "forks": 101,
+          "openIssues": 3,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "agent-skills",
+            "ai-agents",
+            "artifacts",
+            "claude-artifacts",
+            "claude-code"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 150,
+          "createdAt": "2026-11-17T02:25:25Z",
+          "pushedAt": "2026-12-06T03:56:41Z"
+        },
+        {
+          "id": "1479234983",
+          "name": "uncensored-nsfw-ai-zh",
+          "fullName": "paipiange/uncensored-nsfw-ai-zh",
+          "owner": {
+            "username": "paipiange",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
+            "githubUrl": "https://github.com/paipiange"
+          },
+          "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "pitch": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "repoUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+          "homepageUrl": "https://paipiange.github.io/uncensored-nsfw-ai-zh/",
+          "primaryLanguage": "HTML",
+          "stars": 1266,
+          "forks": 261,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 149,
+          "createdAt": "2026-12-01T11:45:03Z",
+          "pushedAt": "2026-12-06T03:55:19Z"
+        },
+        {
+          "id": "1471379034",
+          "name": "rea-games",
+          "fullName": "erkamyaman/rea-games",
+          "owner": {
+            "username": "erkamyaman",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+            "githubUrl": "https://github.com/erkamyaman"
+          },
+          "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+          "pitch": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+          "repoUrl": "https://github.com/erkamyaman/rea-games",
+          "homepageUrl": "https://erkamyaman.github.io/rea-games",
+          "primaryLanguage": "JavaScript",
+          "stars": 692,
+          "forks": 146,
+          "openIssues": 5,
+          "licenseName": "MIT License",
+          "tags": [
+            "2048",
+            "agent-skills",
+            "bevy",
+            "canvas",
+            "claude-code"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 149,
+          "createdAt": "2026-11-25T06:44:20Z",
+          "pushedAt": "2026-12-04T07:31:49Z"
+        },
+        {
+          "id": "1464795219",
+          "name": "agentic-attack-detections",
+          "fullName": "ThreatDefence/agentic-attack-detections",
+          "owner": {
+            "username": "ThreatDefence",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/260813551?v=4",
+            "githubUrl": "https://github.com/ThreatDefence"
+          },
+          "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+          "pitch": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+          "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
+          "primaryLanguage": "Python",
+          "stars": 1192,
+          "forks": 254,
+          "openIssues": 3,
+          "licenseName": "MIT License",
+          "tags": [
+            "agentic-ai",
+            "ai-security",
+            "blue-team",
+            "defender-xdr",
+            "detection-engineering"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 148,
+          "createdAt": "2026-11-20T00:06:24Z",
+          "pushedAt": "2026-12-05T23:11:23Z"
+        }
+      ]
+    },
+    {
+      "id": "devtools_cli",
+      "title": "DevTools & Systems",
+      "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
+      "repos": [
+        {
+          "id": "1471008947",
+          "name": "Darner",
+          "fullName": "tyr0nsur/Darner",
+          "owner": {
+            "username": "tyr0nsur",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/123513874?v=4",
+            "githubUrl": "https://github.com/tyr0nsur"
+          },
+          "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.",
+          "pitch": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.",
+          "repoUrl": "https://github.com/tyr0nsur/Darner",
+          "homepageUrl": "https://discord.gg/P767J8X5Qd",
+          "primaryLanguage": "HLSL",
+          "stars": 1847,
+          "forks": 240,
+          "openIssues": 59,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 152,
+          "createdAt": "2026-11-25T00:06:55Z",
+          "pushedAt": "2026-12-06T04:50:22Z"
+        },
+        {
+          "id": "1475866464",
+          "name": "Leila",
+          "fullName": "tshadofr/Leila",
+          "owner": {
+            "username": "tshadofr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/159044754?v=4",
+            "githubUrl": "https://github.com/tshadofr"
+          },
+          "description": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+          "pitch": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+          "repoUrl": "https://github.com/tshadofr/Leila",
+          "homepageUrl": "https://discord.gg/5TTPDJ26z",
+          "primaryLanguage": "Rust",
+          "stars": 805,
+          "forks": 89,
+          "openIssues": 11,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "dlss",
+            "emulation",
+            "launcher",
+            "rust",
+            "tauri"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 147,
+          "createdAt": "2026-11-28T18:09:03Z",
+          "pushedAt": "2026-12-05T05:18:37Z"
+        },
+        {
+          "id": "1465547415",
+          "name": "riemann-hypothesis",
+          "fullName": "leanprover-community/riemann-hypothesis",
+          "owner": {
+            "username": "leanprover-community",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/41703605?v=4",
+            "githubUrl": "https://github.com/leanprover-community"
+          },
+          "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
+          "primaryLanguage": "Lean",
+          "stars": 1725,
+          "forks": 588,
+          "openIssues": 477,
+          "licenseName": "Apache License 2.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 147,
+          "createdAt": "2026-11-20T14:47:49Z",
+          "pushedAt": "2026-12-06T05:09:57Z"
+        }
+      ]
+    },
+    {
+      "id": "web_fullstack",
+      "title": "Web & Fullstack",
+      "description": "Modern UI components, web frameworks, and backend services.",
+      "repos": [
+        {
+          "id": "1468140561",
+          "name": "KuroCat",
+          "fullName": "chanke17/KuroCat",
+          "owner": {
+            "username": "chanke17",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
+            "githubUrl": "https://github.com/chanke17"
+          },
+          "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "pitch": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "repoUrl": "https://github.com/chanke17/KuroCat",
+          "homepageUrl": "https://kurocat.cc/",
+          "primaryLanguage": "C++",
+          "stars": 1064,
+          "forks": 131,
+          "openIssues": 23,
+          "licenseName": "MIT License",
+          "tags": [
+            "bongo-cat",
+            "bongo-cat-alternative",
+            "cpp",
+            "desktop-companion",
+            "desktop-pet"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 152,
+          "createdAt": "2026-11-23T01:06:18Z",
+          "pushedAt": "2026-12-04T01:28:47Z"
+        },
+        {
+          "id": "1473835621",
+          "name": "vilauncher",
+          "fullName": "dazacode/vilauncher",
+          "owner": {
+            "username": "dazacode",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
+            "githubUrl": "https://github.com/dazacode"
+          },
+          "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "pitch": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "repoUrl": "https://github.com/dazacode/vilauncher",
+          "homepageUrl": "https://fluxer.gg/U4KIVqnB",
+          "primaryLanguage": "Rust",
+          "stars": 1020,
+          "forks": 99,
+          "openIssues": 3,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "game-tools",
+            "gta",
+            "launcher",
+            "rockstar",
+            "rockstar-games"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 150,
+          "createdAt": "2026-11-27T01:11:31Z",
+          "pushedAt": "2026-12-06T03:31:57Z"
+        },
+        {
+          "id": "1451206524",
+          "name": "ArcMD",
+          "fullName": "Ciao1019/ArcMD",
+          "owner": {
+            "username": "Ciao1019",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/71380295?v=4",
+            "githubUrl": "https://github.com/Ciao1019"
+          },
+          "description": "Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing.",
+          "pitch": "Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing.",
+          "repoUrl": "https://github.com/Ciao1019/ArcMD",
+          "homepageUrl": "https://arcmd.wl.do",
+          "primaryLanguage": "Go",
+          "stars": 1073,
+          "forks": 71,
+          "openIssues": 25,
+          "licenseName": "MIT License",
+          "tags": [
+            "arc-inspired",
+            "cross-platform",
+            "desktop-app",
+            "golang",
+            "local-first"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 149,
+          "createdAt": "2026-11-09T10:09:07Z",
+          "pushedAt": "2026-12-06T02:40:12Z"
+        }
+      ]
+    },
+    {
+      "id": "hidden_gem",
+      "title": "Hidden Gems",
+      "description": "Early-stage repos (< 250 stars) with exceptional engineering and novelty.",
+      "repos": []
+    }
+  ]
+}
