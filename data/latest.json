@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-06T05:19:16.937Z",
+  "timestamp": "2026-12-07T05:43:07.303Z",
   "totalCount": 15,
   "categories": [
     {
@@ -25,9 +25,9 @@
           "repoUrl": "https://github.com/serveroshq/panel",
           "homepageUrl": "https://serveros.com",
           "primaryLanguage": "PHP",
-          "stars": 1342,
-          "forks": 135,
-          "openIssues": 22,
+          "stars": 1359,
+          "forks": 137,
+          "openIssues": 25,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [
             "agpl",
@@ -40,7 +40,7 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 155,
           "createdAt": "2026-11-09T00:47:33Z",
-          "pushedAt": "2026-12-05T21:16:23Z"
+          "pushedAt": "2026-12-06T20:27:06Z"
         },
         {
           "id": "1451775929",
@@ -56,9 +56,9 @@
           "repoUrl": "https://github.com/alexeyw/lot-map",
           "homepageUrl": "https://alexeyw.github.io/lot-map/",
           "primaryLanguage": "TypeScript",
-          "stars": 1258,
+          "stars": 1268,
           "forks": 137,
-          "openIssues": 0,
+          "openIssues": 1,
           "licenseName": "MIT License",
           "tags": [
             "agent-observability",
@@ -71,7 +71,7 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 155,
           "createdAt": "2026-11-09T19:13:52Z",
-          "pushedAt": "2026-12-06T04:21:38Z"
+          "pushedAt": "2026-12-06T06:57:49Z"
         },
         {
           "id": "1479797392",
@@ -87,9 +87,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1112,
-          "forks": 125,
-          "openIssues": 45,
+          "stars": 1220,
+          "forks": 137,
+          "openIssues": 41,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -100,9 +100,9 @@
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 153,
+          "curatorScore": 154,
           "createdAt": "2026-12-01T19:40:17Z",
-          "pushedAt": "2026-12-06T05:18:35Z"
+          "pushedAt": "2026-12-07T03:31:02Z"
         }
       ]
     },
@@ -111,6 +111,68 @@
       "title": "AI & Machine Learning",
       "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
       "repos": [
+        {
+          "id": "1465322684",
+          "name": "songe",
+          "fullName": "sous-labs/songe",
+          "owner": {
+            "username": "sous-labs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355131544?v=4",
+            "githubUrl": "https://github.com/sous-labs"
+          },
+          "description": "A training engine for your local model, using your idle compute",
+          "pitch": "A training engine for your local model, using your idle compute",
+          "repoUrl": "https://github.com/sous-labs/songe",
+          "homepageUrl": "https://souslabs.ai/songe",
+          "primaryLanguage": "Python",
+          "stars": 1283,
+          "forks": 113,
+          "openIssues": 50,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "coding-agents",
+            "distillation",
+            "fine-tuning",
+            "llm",
+            "local-llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 154,
+          "createdAt": "2026-11-20T11:01:20Z",
+          "pushedAt": "2026-12-07T00:17:33Z"
+        },
+        {
+          "id": "1453357079",
+          "name": "Visualize",
+          "fullName": "Aaryan1524/Visualize",
+          "owner": {
+            "username": "Aaryan1524",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/204948893?v=4",
+            "githubUrl": "https://github.com/Aaryan1524"
+          },
+          "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+          "pitch": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+          "repoUrl": "https://github.com/Aaryan1524/Visualize",
+          "homepageUrl": "https://aaryan1524.github.io/Visualize/",
+          "primaryLanguage": "HTML",
+          "stars": 1204,
+          "forks": 137,
+          "openIssues": 16,
+          "licenseName": "MIT License",
+          "tags": [
+            "3d",
+            "agent-skill",
+            "agent-skills",
+            "algorithms",
+            "animation"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 154,
+          "createdAt": "2026-11-11T00:46:03Z",
+          "pushedAt": "2026-12-07T03:23:55Z"
+        },
         {
           "id": "1473781940",
           "name": "clara",
@@ -125,9 +187,9 @@
           "repoUrl": "https://github.com/sherwinvishesh/clara",
           "homepageUrl": "https://sherwinvishesh.github.io/clara/",
           "primaryLanguage": "TypeScript",
-          "stars": 964,
-          "forks": 165,
-          "openIssues": 2,
+          "stars": 977,
+          "forks": 164,
+          "openIssues": 3,
           "licenseName": "Apache License 2.0",
           "tags": [
             "agile",
@@ -143,37 +205,6 @@
           "pushedAt": "2026-12-04T18:45:44Z"
         },
         {
-          "id": "1465322684",
-          "name": "songe",
-          "fullName": "sous-labs/songe",
-          "owner": {
-            "username": "sous-labs",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/355131544?v=4",
-            "githubUrl": "https://github.com/sous-labs"
-          },
-          "description": "A training engine for your local model, using your idle compute",
-          "pitch": "A training engine for your local model, using your idle compute",
-          "repoUrl": "https://github.com/sous-labs/songe",
-          "homepageUrl": "https://souslabs.ai/songe",
-          "primaryLanguage": "Python",
-          "stars": 1277,
-          "forks": 110,
-          "openIssues": 56,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "coding-agents",
-            "distillation",
-            "fine-tuning",
-            "llm",
-            "local-llm"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 153,
-          "createdAt": "2026-11-20T11:01:20Z",
-          "pushedAt": "2026-12-05T00:22:59Z"
-        },
-        {
           "id": "1460814476",
           "name": "open-artifacts",
           "fullName": "openartifactsai/open-artifacts",
@@ -187,9 +218,9 @@
           "repoUrl": "https://github.com/openartifactsai/open-artifacts",
           "homepageUrl": "https://open-artifacts.ai",
           "primaryLanguage": "TypeScript",
-          "stars": 1023,
-          "forks": 101,
-          "openIssues": 3,
+          "stars": 1073,
+          "forks": 103,
+          "openIssues": 2,
           "licenseName": "Apache License 2.0",
           "tags": [
             "agent-skills",
@@ -199,66 +230,10 @@
             "claude-code"
           ],
           "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 150,
+          "categoryLabel": "Featured",
+          "curatorScore": 151,
           "createdAt": "2026-11-17T02:25:25Z",
-          "pushedAt": "2026-12-06T03:56:41Z"
-        },
-        {
-          "id": "1479234983",
-          "name": "uncensored-nsfw-ai-zh",
-          "fullName": "paipiange/uncensored-nsfw-ai-zh",
-          "owner": {
-            "username": "paipiange",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
-            "githubUrl": "https://github.com/paipiange"
-          },
-          "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-          "pitch": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-          "repoUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-          "homepageUrl": "https://paipiange.github.io/uncensored-nsfw-ai-zh/",
-          "primaryLanguage": "HTML",
-          "stars": 1266,
-          "forks": 261,
-          "openIssues": 0,
-          "licenseName": "MIT License",
-          "tags": [],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 149,
-          "createdAt": "2026-12-01T11:45:03Z",
-          "pushedAt": "2026-12-06T03:55:19Z"
-        },
-        {
-          "id": "1471379034",
-          "name": "rea-games",
-          "fullName": "erkamyaman/rea-games",
-          "owner": {
-            "username": "erkamyaman",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
-            "githubUrl": "https://github.com/erkamyaman"
-          },
-          "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-          "pitch": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-          "repoUrl": "https://github.com/erkamyaman/rea-games",
-          "homepageUrl": "https://erkamyaman.github.io/rea-games",
-          "primaryLanguage": "JavaScript",
-          "stars": 692,
-          "forks": 146,
-          "openIssues": 5,
-          "licenseName": "MIT License",
-          "tags": [
-            "2048",
-            "agent-skills",
-            "bevy",
-            "canvas",
-            "claude-code"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 149,
-          "createdAt": "2026-11-25T06:44:20Z",
-          "pushedAt": "2026-12-04T07:31:49Z"
+          "pushedAt": "2026-12-07T03:24:41Z"
         },
         {
           "id": "1464795219",
@@ -274,8 +249,8 @@
           "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
           "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
           "primaryLanguage": "Python",
-          "stars": 1192,
-          "forks": 254,
+          "stars": 1327,
+          "forks": 285,
           "openIssues": 3,
           "licenseName": "MIT License",
           "tags": [
@@ -287,9 +262,34 @@
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
-          "curatorScore": 148,
+          "curatorScore": 150,
           "createdAt": "2026-11-20T00:06:24Z",
-          "pushedAt": "2026-12-05T23:11:23Z"
+          "pushedAt": "2026-12-06T20:42:25Z"
+        },
+        {
+          "id": "1479234983",
+          "name": "uncensored-nsfw-ai-zh",
+          "fullName": "paipiange/uncensored-nsfw-ai-zh",
+          "owner": {
+            "username": "paipiange",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/133310917?v=4",
+            "githubUrl": "https://github.com/paipiange"
+          },
+          "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "pitch": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+          "repoUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+          "homepageUrl": "https://paipiange.github.io/uncensored-nsfw-ai-zh/",
+          "primaryLanguage": "HTML",
+          "stars": 1297,
+          "forks": 265,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 149,
+          "createdAt": "2026-12-01T11:45:03Z",
+          "pushedAt": "2026-12-06T03:55:19Z"
         }
       ]
     },
@@ -312,47 +312,47 @@
           "repoUrl": "https://github.com/tyr0nsur/Darner",
           "homepageUrl": "https://discord.gg/P767J8X5Qd",
           "primaryLanguage": "HLSL",
-          "stars": 1847,
-          "forks": 240,
+          "stars": 1999,
+          "forks": 246,
           "openIssues": 59,
           "licenseName": "GNU General Public License v3.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 152,
+          "curatorScore": 153,
           "createdAt": "2026-11-25T00:06:55Z",
-          "pushedAt": "2026-12-06T04:50:22Z"
+          "pushedAt": "2026-12-06T21:40:21Z"
         },
         {
-          "id": "1475866464",
-          "name": "Leila",
-          "fullName": "tshadofr/Leila",
+          "id": "1456669244",
+          "name": "OpenOSC",
+          "fullName": "bve/OpenOSC",
           "owner": {
-            "username": "tshadofr",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/159044754?v=4",
-            "githubUrl": "https://github.com/tshadofr"
+            "username": "bve",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/620779?v=4",
+            "githubUrl": "https://github.com/bve"
           },
-          "description": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
-          "pitch": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
-          "repoUrl": "https://github.com/tshadofr/Leila",
-          "homepageUrl": "https://discord.gg/5TTPDJ26z",
-          "primaryLanguage": "Rust",
-          "stars": 805,
+          "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+          "pitch": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+          "repoUrl": "https://github.com/bve/OpenOSC",
+          "homepageUrl": "https://github.com/bve/OpenOSC",
+          "primaryLanguage": "C++",
+          "stars": 1072,
           "forks": 89,
-          "openIssues": 11,
+          "openIssues": 62,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "dlss",
-            "emulation",
-            "launcher",
-            "rust",
-            "tauri"
+            "bootloader",
+            "embedded",
+            "firmware",
+            "lvgl",
+            "multimeter"
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 147,
-          "createdAt": "2026-11-28T18:09:03Z",
-          "pushedAt": "2026-12-05T05:18:37Z"
+          "curatorScore": 150,
+          "createdAt": "2026-11-13T14:02:01Z",
+          "pushedAt": "2026-12-07T00:44:02Z"
         },
         {
           "id": "1465547415",
@@ -367,16 +367,16 @@
           "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
           "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
           "primaryLanguage": "Lean",
-          "stars": 1725,
-          "forks": 588,
-          "openIssues": 477,
+          "stars": 1732,
+          "forks": 589,
+          "openIssues": 501,
           "licenseName": "Apache License 2.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 147,
+          "curatorScore": 148,
           "createdAt": "2026-11-20T14:47:49Z",
-          "pushedAt": "2026-12-06T05:09:57Z"
+          "pushedAt": "2026-12-07T05:29:44Z"
         }
       ]
     },
@@ -385,37 +385,6 @@
       "title": "Web & Fullstack",
       "description": "Modern UI components, web frameworks, and backend services.",
       "repos": [
-        {
-          "id": "1468140561",
-          "name": "KuroCat",
-          "fullName": "chanke17/KuroCat",
-          "owner": {
-            "username": "chanke17",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
-            "githubUrl": "https://github.com/chanke17"
-          },
-          "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
-          "pitch": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
-          "repoUrl": "https://github.com/chanke17/KuroCat",
-          "homepageUrl": "https://kurocat.cc/",
-          "primaryLanguage": "C++",
-          "stars": 1064,
-          "forks": 131,
-          "openIssues": 23,
-          "licenseName": "MIT License",
-          "tags": [
-            "bongo-cat",
-            "bongo-cat-alternative",
-            "cpp",
-            "desktop-companion",
-            "desktop-pet"
-          ],
-          "category": "web_fullstack",
-          "categoryLabel": "Web & Fullstack",
-          "curatorScore": 152,
-          "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-04T01:28:47Z"
-        },
         {
           "id": "1473835621",
           "name": "vilauncher",
@@ -430,9 +399,9 @@
           "repoUrl": "https://github.com/dazacode/vilauncher",
           "homepageUrl": "https://fluxer.gg/U4KIVqnB",
           "primaryLanguage": "Rust",
-          "stars": 1020,
-          "forks": 99,
-          "openIssues": 3,
+          "stars": 1043,
+          "forks": 101,
+          "openIssues": 6,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-tools",
@@ -443,9 +412,9 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 150,
+          "curatorScore": 151,
           "createdAt": "2026-11-27T01:11:31Z",
-          "pushedAt": "2026-12-06T03:31:57Z"
+          "pushedAt": "2026-12-07T01:41:06Z"
         },
         {
           "id": "1451206524",
@@ -461,8 +430,8 @@
           "repoUrl": "https://github.com/Ciao1019/ArcMD",
           "homepageUrl": "https://arcmd.wl.do",
           "primaryLanguage": "Go",
-          "stars": 1073,
-          "forks": 71,
+          "stars": 1116,
+          "forks": 72,
           "openIssues": 25,
           "licenseName": "MIT License",
           "tags": [
@@ -476,7 +445,38 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 149,
           "createdAt": "2026-11-09T10:09:07Z",
-          "pushedAt": "2026-12-06T02:40:12Z"
+          "pushedAt": "2026-12-07T03:04:07Z"
+        },
+        {
+          "id": "1475424384",
+          "name": "cpui",
+          "fullName": "DEEIX-AI/cpui",
+          "owner": {
+            "username": "DEEIX-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
+            "githubUrl": "https://github.com/DEEIX-AI"
+          },
+          "description": "Native desktop apps in Rust, rendered on the CPU.",
+          "pitch": "Native desktop apps in Rust, rendered on the CPU.",
+          "repoUrl": "https://github.com/DEEIX-AI/cpui",
+          "homepageUrl": "https://cpui.io",
+          "primaryLanguage": "Rust",
+          "stars": 1496,
+          "forks": 84,
+          "openIssues": 30,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "cpui",
+            "framework",
+            "gui",
+            "icons",
+            "immediate-mode"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 143,
+          "createdAt": "2026-11-28T09:44:59Z",
+          "pushedAt": "2026-12-07T03:19:39Z"
         }
       ]
     },
