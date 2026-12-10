@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-09T09:00:36.055Z",
+  "timestamp": "2026-12-10T12:31:09.144Z",
   "totalCount": 15,
   "categories": [
     {
@@ -12,35 +12,65 @@
       "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
       "repos": [
         {
-          "id": "1452639214",
-          "name": "artex",
-          "fullName": "failsafe-security/artex",
+          "id": "1490501084",
+          "name": "quant-trading-math",
+          "fullName": "51bodila/quant-trading-math",
           "owner": {
-            "username": "failsafe-security",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/93018630?v=4",
-            "githubUrl": "https://github.com/failsafe-security"
+            "username": "51bodila",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
+            "githubUrl": "https://github.com/51bodila"
           },
-          "description": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
-          "pitch": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
-          "repoUrl": "https://github.com/failsafe-security/artex",
-          "homepageUrl": "https://getfailsafe.com/failsafe-artex-safe-fork-security-audit",
-          "primaryLanguage": "Go",
-          "stars": 1181,
-          "forks": 427,
-          "openIssues": 1,
-          "licenseName": "GNU Affero General Public License v3.0",
+          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "pitch": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "repoUrl": "https://github.com/51bodila/quant-trading-math",
+          "homepageUrl": "https://quant-trading-math.fullist.dev",
+          "primaryLanguage": "Python",
+          "stars": 1908,
+          "forks": 453,
+          "openIssues": 0,
+          "licenseName": "MIT License",
           "tags": [
-            "ai-penetration-testing",
-            "ai-security",
-            "api-security",
-            "appsec",
-            "autonomous-agent"
+            "algorithmic-trading",
+            "black-scholes",
+            "python",
+            "quant",
+            "quant-interview"
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 161,
-          "createdAt": "2026-11-10T12:33:18Z",
-          "pushedAt": "2026-12-09T06:33:48Z"
+          "curatorScore": 167,
+          "createdAt": "2026-12-09T22:03:13Z",
+          "pushedAt": "2026-12-09T22:12:21Z"
+        },
+        {
+          "id": "1474301945",
+          "name": "nedo",
+          "fullName": "zhojyu/nedo",
+          "owner": {
+            "username": "zhojyu",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/46566948?v=4",
+            "githubUrl": "https://github.com/zhojyu"
+          },
+          "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+          "pitch": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+          "repoUrl": "https://github.com/zhojyu/nedo",
+          "homepageUrl": "https://zhoujingyu.com/nedo/",
+          "primaryLanguage": "Python",
+          "stars": 1819,
+          "forks": 193,
+          "openIssues": 4,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "neural-network",
+            "optimization",
+            "simulation",
+            "solver"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 159,
+          "createdAt": "2026-11-27T10:40:59Z",
+          "pushedAt": "2026-12-10T09:06:19Z"
         },
         {
           "id": "1453357079",
@@ -56,9 +86,9 @@
           "repoUrl": "https://github.com/Aaryan1524/Visualize",
           "homepageUrl": "https://aaryan1524.github.io/Visualize/",
           "primaryLanguage": "HTML",
-          "stars": 1457,
-          "forks": 156,
-          "openIssues": 19,
+          "stars": 1555,
+          "forks": 170,
+          "openIssues": 20,
           "licenseName": "MIT License",
           "tags": [
             "3d",
@@ -69,10 +99,17 @@
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 157,
+          "curatorScore": 158,
           "createdAt": "2026-11-11T00:46:03Z",
-          "pushedAt": "2026-12-07T03:23:55Z"
-        },
+          "pushedAt": "2026-12-10T05:16:27Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
         {
           "id": "1479797392",
           "name": "keystone",
@@ -87,9 +124,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1395,
-          "forks": 150,
-          "openIssues": 32,
+          "stars": 1432,
+          "forks": 160,
+          "openIssues": 41,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -98,79 +135,42 @@
             "face-recognition",
             "home-assistant"
           ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 156,
-          "createdAt": "2026-12-01T19:40:17Z",
-          "pushedAt": "2026-12-09T06:40:29Z"
-        }
-      ]
-    },
-    {
-      "id": "ai_ml",
-      "title": "AI & Machine Learning",
-      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
-      "repos": [
-        {
-          "id": "1474301945",
-          "name": "nedo",
-          "fullName": "zhojyu/nedo",
-          "owner": {
-            "username": "zhojyu",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/46566948?v=4",
-            "githubUrl": "https://github.com/zhojyu"
-          },
-          "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-          "pitch": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-          "repoUrl": "https://github.com/zhojyu/nedo",
-          "homepageUrl": "https://zhoujingyu.com/nedo/",
-          "primaryLanguage": "Python",
-          "stars": 1577,
-          "forks": 161,
-          "openIssues": 3,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "neural-network",
-            "optimization",
-            "simulation",
-            "solver"
-          ],
           "category": "ai_ml",
           "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 156,
-          "createdAt": "2026-11-27T10:40:59Z",
-          "pushedAt": "2026-12-08T17:39:24Z"
+          "curatorScore": 157,
+          "createdAt": "2026-12-01T19:40:17Z",
+          "pushedAt": "2026-12-10T08:43:51Z"
         },
         {
-          "id": "1460814476",
-          "name": "open-artifacts",
-          "fullName": "openartifactsai/open-artifacts",
+          "id": "1464795219",
+          "name": "agentic-attack-detections",
+          "fullName": "ThreatDefence/agentic-attack-detections",
           "owner": {
-            "username": "openartifactsai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/355910190?v=4",
-            "githubUrl": "https://github.com/openartifactsai"
+            "username": "ThreatDefence",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/260813551?v=4",
+            "githubUrl": "https://github.com/ThreatDefence"
           },
-          "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-          "pitch": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-          "repoUrl": "https://github.com/openartifactsai/open-artifacts",
-          "homepageUrl": "https://open-artifacts.ai",
-          "primaryLanguage": "TypeScript",
-          "stars": 1440,
-          "forks": 124,
-          "openIssues": 2,
-          "licenseName": "Apache License 2.0",
+          "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+          "pitch": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+          "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
+          "primaryLanguage": "Python",
+          "stars": 1838,
+          "forks": 327,
+          "openIssues": 9,
+          "licenseName": "MIT License",
           "tags": [
-            "agent-skills",
-            "ai-agents",
-            "artifacts",
-            "claude-artifacts",
-            "claude-code"
+            "agentic-ai",
+            "ai-security",
+            "blue-team",
+            "deception",
+            "defender-xdr"
           ],
           "category": "ai_ml",
           "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 155,
-          "createdAt": "2026-11-17T02:25:25Z",
-          "pushedAt": "2026-12-09T08:54:19Z"
+          "curatorScore": 154,
+          "createdAt": "2026-11-20T00:06:24Z",
+          "pushedAt": "2026-12-10T05:09:08Z"
         },
         {
           "id": "1465322684",
@@ -186,9 +186,9 @@
           "repoUrl": "https://github.com/sous-labs/songe",
           "homepageUrl": "https://souslabs.ai/songe",
           "primaryLanguage": "Python",
-          "stars": 1298,
+          "stars": 1306,
           "forks": 114,
-          "openIssues": 53,
+          "openIssues": 56,
           "licenseName": "Apache License 2.0",
           "tags": [
             "coding-agents",
@@ -204,68 +204,6 @@
           "pushedAt": "2026-12-08T22:30:06Z"
         },
         {
-          "id": "1473781940",
-          "name": "clara",
-          "fullName": "sherwinvishesh/clara",
-          "owner": {
-            "username": "sherwinvishesh",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/60791187?v=4",
-            "githubUrl": "https://github.com/sherwinvishesh"
-          },
-          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-          "pitch": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-          "repoUrl": "https://github.com/sherwinvishesh/clara",
-          "homepageUrl": "https://sherwinvishesh.github.io/clara/",
-          "primaryLanguage": "TypeScript",
-          "stars": 1000,
-          "forks": 165,
-          "openIssues": 5,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "agile",
-            "ai-agents",
-            "claude-code",
-            "cli",
-            "codex"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 153,
-          "createdAt": "2026-11-26T23:46:06Z",
-          "pushedAt": "2026-12-08T07:02:13Z"
-        },
-        {
-          "id": "1464795219",
-          "name": "agentic-attack-detections",
-          "fullName": "ThreatDefence/agentic-attack-detections",
-          "owner": {
-            "username": "ThreatDefence",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/260813551?v=4",
-            "githubUrl": "https://github.com/ThreatDefence"
-          },
-          "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-          "pitch": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-          "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
-          "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
-          "primaryLanguage": "Python",
-          "stars": 1727,
-          "forks": 318,
-          "openIssues": 8,
-          "licenseName": "MIT License",
-          "tags": [
-            "agentic-ai",
-            "ai-security",
-            "blue-team",
-            "defender-xdr",
-            "detection-engineering"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 153,
-          "createdAt": "2026-11-20T00:06:24Z",
-          "pushedAt": "2026-12-09T07:44:23Z"
-        },
-        {
           "id": "1486665636",
           "name": "zword",
           "fullName": "sai2fast/zword",
@@ -279,16 +217,78 @@
           "repoUrl": "https://github.com/sai2fast/zword",
           "homepageUrl": "https://zword.to/",
           "primaryLanguage": "Rust",
-          "stars": 1565,
-          "forks": 182,
-          "openIssues": 30,
+          "stars": 2000,
+          "forks": 244,
+          "openIssues": 14,
           "licenseName": "Apache License 2.0",
           "tags": [],
           "category": "ai_ml",
           "categoryLabel": "Featured",
-          "curatorScore": 149,
+          "curatorScore": 153,
           "createdAt": "2026-12-07T06:58:03Z",
-          "pushedAt": "2026-12-07T14:08:52Z"
+          "pushedAt": "2026-12-10T07:35:26Z"
+        },
+        {
+          "id": "1489850156",
+          "name": "langcore-live2d-studio",
+          "fullName": "Misakago/langcore-live2d-studio",
+          "owner": {
+            "username": "Misakago",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/114428061?v=4",
+            "githubUrl": "https://github.com/Misakago"
+          },
+          "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+          "pitch": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+          "repoUrl": "https://github.com/Misakago/langcore-live2d-studio",
+          "homepageUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+          "primaryLanguage": "TypeScript",
+          "stars": 1121,
+          "forks": 112,
+          "openIssues": 6,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "2d-animation",
+            "agent-skills",
+            "ai-agent",
+            "anime",
+            "arkit"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 152,
+          "createdAt": "2026-12-09T12:17:22Z",
+          "pushedAt": "2026-12-10T12:23:48Z"
+        },
+        {
+          "id": "1455105440",
+          "name": "roomy",
+          "fullName": "krezio/roomy",
+          "owner": {
+            "username": "krezio",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/75465710?v=4",
+            "githubUrl": "https://github.com/krezio"
+          },
+          "description": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
+          "pitch": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
+          "repoUrl": "https://github.com/krezio/roomy",
+          "homepageUrl": "https://roomy.krezio.xyz",
+          "primaryLanguage": "C#",
+          "stars": 1332,
+          "forks": 62,
+          "openIssues": 1,
+          "licenseName": "MIT License",
+          "tags": [
+            "cleaner",
+            "disk-cleanup",
+            "dotnet",
+            "free-space",
+            "open-source"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 150,
+          "createdAt": "2026-11-12T09:45:48Z",
+          "pushedAt": "2026-12-10T09:20:39Z"
         }
       ]
     },
@@ -298,83 +298,97 @@
       "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
       "repos": [
         {
-          "id": "1465547415",
-          "name": "riemann-hypothesis",
-          "fullName": "leanprover-community/riemann-hypothesis",
+          "id": "1456669244",
+          "name": "OpenOSC",
+          "fullName": "bve/OpenOSC",
           "owner": {
-            "username": "leanprover-community",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/41703605?v=4",
-            "githubUrl": "https://github.com/leanprover-community"
+            "username": "bve",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/620779?v=4",
+            "githubUrl": "https://github.com/bve"
           },
-          "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
-          "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
-          "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
-          "primaryLanguage": "Lean",
-          "stars": 1745,
-          "forks": 593,
-          "openIssues": 419,
-          "licenseName": "Apache License 2.0",
-          "tags": [],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 148,
-          "createdAt": "2026-11-20T14:47:49Z",
-          "pushedAt": "2026-12-09T08:59:57Z"
-        },
-        {
-          "id": "1483794163",
-          "name": "formal-papers",
-          "fullName": "google-deepmind/formal-papers",
-          "owner": {
-            "username": "google-deepmind",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
-            "githubUrl": "https://github.com/google-deepmind"
-          },
-          "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-          "pitch": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-          "repoUrl": "https://github.com/google-deepmind/formal-papers",
-          "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
-          "primaryLanguage": "Lean",
-          "stars": 1425,
-          "forks": 167,
-          "openIssues": 8,
-          "licenseName": "Apache License 2.0",
-          "tags": [],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 147,
-          "createdAt": "2026-12-04T17:14:54Z",
-          "pushedAt": "2026-12-09T08:56:39Z"
-        },
-        {
-          "id": "1468767195",
-          "name": "XSEmu",
-          "fullName": "zortos293/XSEmu",
-          "owner": {
-            "username": "zortos293",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/65777760?v=4",
-            "githubUrl": "https://github.com/zortos293"
-          },
-          "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-          "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-          "repoUrl": "https://github.com/zortos293/XSEmu",
-          "primaryLanguage": "Rust",
-          "stars": 1664,
-          "forks": 134,
-          "openIssues": 66,
+          "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+          "pitch": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+          "repoUrl": "https://github.com/bve/OpenOSC",
+          "homepageUrl": "https://github.com/bve/OpenOSC",
+          "primaryLanguage": "C++",
+          "stars": 1197,
+          "forks": 100,
+          "openIssues": 97,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "compatibility-layer",
-            "d3d12",
-            "dxil",
-            "emulator",
-            "gdk"
+            "bootloader",
+            "embedded",
+            "firmware",
+            "lvgl",
+            "multimeter"
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 147,
-          "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-09T04:33:53Z"
+          "curatorScore": 152,
+          "createdAt": "2026-11-13T14:02:01Z",
+          "pushedAt": "2026-12-10T11:21:53Z"
+        },
+        {
+          "id": "1457234559",
+          "name": "Muelle",
+          "fullName": "crafter-station/Muelle",
+          "owner": {
+            "username": "crafter-station",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/120886289?v=4",
+            "githubUrl": "https://github.com/crafter-station"
+          },
+          "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
+          "pitch": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
+          "repoUrl": "https://github.com/crafter-station/Muelle",
+          "homepageUrl": "https://muelle.crafter.run",
+          "primaryLanguage": "Rust",
+          "stars": 1145,
+          "forks": 102,
+          "openIssues": 9,
+          "licenseName": "MIT License",
+          "tags": [
+            "app-desktop",
+            "astro",
+            "macos",
+            "muelle",
+            "rust"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 152,
+          "createdAt": "2026-11-14T00:21:28Z",
+          "pushedAt": "2026-12-10T04:02:25Z"
+        },
+        {
+          "id": "1485453993",
+          "name": "wasmdroid",
+          "fullName": "Aditya1404Sal/wasmdroid",
+          "owner": {
+            "username": "Aditya1404Sal",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
+            "githubUrl": "https://github.com/Aditya1404Sal"
+          },
+          "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+          "pitch": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+          "repoUrl": "https://github.com/Aditya1404Sal/wasmdroid",
+          "homepageUrl": "https://wasmdroid.dev",
+          "primaryLanguage": "JavaScript",
+          "stars": 1063,
+          "forks": 110,
+          "openIssues": 5,
+          "licenseName": "MIT License",
+          "tags": [
+            "android",
+            "android-emulator",
+            "apk",
+            "arm64",
+            "browser"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 151,
+          "createdAt": "2026-12-06T06:16:11Z",
+          "pushedAt": "2026-12-10T06:33:31Z"
         }
       ]
     },
@@ -397,9 +411,9 @@
           "repoUrl": "https://github.com/dazacode/vilauncher",
           "homepageUrl": "https://fluxer.gg/U4KIVqnB",
           "primaryLanguage": "Rust",
-          "stars": 1077,
+          "stars": 1102,
           "forks": 107,
-          "openIssues": 15,
+          "openIssues": 3,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-tools",
@@ -410,9 +424,9 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 151,
+          "curatorScore": 152,
           "createdAt": "2026-11-27T01:11:31Z",
-          "pushedAt": "2026-12-09T08:17:55Z"
+          "pushedAt": "2026-12-10T04:05:26Z"
         },
         {
           "id": "1469678325",
@@ -428,9 +442,9 @@
           "repoUrl": "https://github.com/linjiejim/ohmwork",
           "homepageUrl": "https://ohmwork.linjiejim.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1580,
-          "forks": 150,
-          "openIssues": 0,
+          "stars": 1625,
+          "forks": 156,
+          "openIssues": 2,
           "licenseName": "MIT License",
           "tags": [
             "education",
@@ -443,7 +457,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 148,
           "createdAt": "2026-11-24T05:08:10Z",
-          "pushedAt": "2026-12-08T03:10:10Z"
+          "pushedAt": "2026-12-10T10:09:17Z"
         },
         {
           "id": "1475424384",
@@ -459,9 +473,9 @@
           "repoUrl": "https://github.com/DEEIX-AI/cpui",
           "homepageUrl": "https://cpui.io",
           "primaryLanguage": "Rust",
-          "stars": 1686,
-          "forks": 93,
-          "openIssues": 6,
+          "stars": 1842,
+          "forks": 102,
+          "openIssues": 2,
           "licenseName": "Apache License 2.0",
           "tags": [
             "cpui",
@@ -472,9 +486,9 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 145,
+          "curatorScore": 147,
           "createdAt": "2026-11-28T09:44:59Z",
-          "pushedAt": "2026-12-09T03:12:03Z"
+          "pushedAt": "2026-12-10T06:45:46Z"
         }
       ]
     },
