@@ -1,114 +1,15 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-10T12:31:09.144Z",
+  "timestamp": "2026-12-11T13:11:33.749Z",
   "totalCount": 15,
   "categories": [
     {
       "id": "top_pick",
       "title": "Top Picks",
       "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
-      "repos": [
-        {
-          "id": "1490501084",
-          "name": "quant-trading-math",
-          "fullName": "51bodila/quant-trading-math",
-          "owner": {
-            "username": "51bodila",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
-            "githubUrl": "https://github.com/51bodila"
-          },
-          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "pitch": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "repoUrl": "https://github.com/51bodila/quant-trading-math",
-          "homepageUrl": "https://quant-trading-math.fullist.dev",
-          "primaryLanguage": "Python",
-          "stars": 1908,
-          "forks": 453,
-          "openIssues": 0,
-          "licenseName": "MIT License",
-          "tags": [
-            "algorithmic-trading",
-            "black-scholes",
-            "python",
-            "quant",
-            "quant-interview"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 167,
-          "createdAt": "2026-12-09T22:03:13Z",
-          "pushedAt": "2026-12-09T22:12:21Z"
-        },
-        {
-          "id": "1474301945",
-          "name": "nedo",
-          "fullName": "zhojyu/nedo",
-          "owner": {
-            "username": "zhojyu",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/46566948?v=4",
-            "githubUrl": "https://github.com/zhojyu"
-          },
-          "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-          "pitch": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-          "repoUrl": "https://github.com/zhojyu/nedo",
-          "homepageUrl": "https://zhoujingyu.com/nedo/",
-          "primaryLanguage": "Python",
-          "stars": 1819,
-          "forks": 193,
-          "openIssues": 4,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "neural-network",
-            "optimization",
-            "simulation",
-            "solver"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 159,
-          "createdAt": "2026-11-27T10:40:59Z",
-          "pushedAt": "2026-12-10T09:06:19Z"
-        },
-        {
-          "id": "1453357079",
-          "name": "Visualize",
-          "fullName": "Aaryan1524/Visualize",
-          "owner": {
-            "username": "Aaryan1524",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/204948893?v=4",
-            "githubUrl": "https://github.com/Aaryan1524"
-          },
-          "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-          "pitch": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-          "repoUrl": "https://github.com/Aaryan1524/Visualize",
-          "homepageUrl": "https://aaryan1524.github.io/Visualize/",
-          "primaryLanguage": "HTML",
-          "stars": 1555,
-          "forks": 170,
-          "openIssues": 20,
-          "licenseName": "MIT License",
-          "tags": [
-            "3d",
-            "agent-skill",
-            "agent-skills",
-            "algorithms",
-            "animation"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 158,
-          "createdAt": "2026-11-11T00:46:03Z",
-          "pushedAt": "2026-12-10T05:16:27Z"
-        }
-      ]
-    },
-    {
-      "id": "ai_ml",
-      "title": "AI & Machine Learning",
-      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
       "repos": [
         {
           "id": "1479797392",
@@ -124,9 +25,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1432,
-          "forks": 160,
-          "openIssues": 41,
+          "stars": 1461,
+          "forks": 167,
+          "openIssues": 43,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -135,11 +36,42 @@
             "face-recognition",
             "home-assistant"
           ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 157,
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 158,
           "createdAt": "2026-12-01T19:40:17Z",
-          "pushedAt": "2026-12-10T08:43:51Z"
+          "pushedAt": "2026-12-11T04:14:53Z"
+        },
+        {
+          "id": "1485453993",
+          "name": "wasmdroid",
+          "fullName": "Aditya1404Sal/wasmdroid",
+          "owner": {
+            "username": "Aditya1404Sal",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
+            "githubUrl": "https://github.com/Aditya1404Sal"
+          },
+          "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+          "pitch": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+          "repoUrl": "https://github.com/Aditya1404Sal/wasmdroid",
+          "homepageUrl": "https://wasmdroid.dev",
+          "primaryLanguage": "JavaScript",
+          "stars": 1278,
+          "forks": 142,
+          "openIssues": 4,
+          "licenseName": "MIT License",
+          "tags": [
+            "android",
+            "android-emulator",
+            "apk",
+            "arm64",
+            "browser"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 155,
+          "createdAt": "2026-12-06T06:16:11Z",
+          "pushedAt": "2026-12-11T07:42:10Z"
         },
         {
           "id": "1464795219",
@@ -155,9 +87,9 @@
           "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
           "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
           "primaryLanguage": "Python",
-          "stars": 1838,
-          "forks": 327,
-          "openIssues": 9,
+          "stars": 1904,
+          "forks": 335,
+          "openIssues": 14,
           "licenseName": "MIT License",
           "tags": [
             "agentic-ai",
@@ -166,12 +98,19 @@
             "deception",
             "defender-xdr"
           ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 154,
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 155,
           "createdAt": "2026-11-20T00:06:24Z",
-          "pushedAt": "2026-12-10T05:09:08Z"
-        },
+          "pushedAt": "2026-12-11T05:49:14Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
         {
           "id": "1465322684",
           "name": "songe",
@@ -186,9 +125,9 @@
           "repoUrl": "https://github.com/sous-labs/songe",
           "homepageUrl": "https://souslabs.ai/songe",
           "primaryLanguage": "Python",
-          "stars": 1306,
-          "forks": 114,
-          "openIssues": 56,
+          "stars": 1314,
+          "forks": 113,
+          "openIssues": 48,
           "licenseName": "Apache License 2.0",
           "tags": [
             "coding-agents",
@@ -201,63 +140,7 @@
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 154,
           "createdAt": "2026-11-20T11:01:20Z",
-          "pushedAt": "2026-12-08T22:30:06Z"
-        },
-        {
-          "id": "1486665636",
-          "name": "zword",
-          "fullName": "sai2fast/zword",
-          "owner": {
-            "username": "sai2fast",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/87082093?v=4",
-            "githubUrl": "https://github.com/sai2fast"
-          },
-          "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-          "pitch": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-          "repoUrl": "https://github.com/sai2fast/zword",
-          "homepageUrl": "https://zword.to/",
-          "primaryLanguage": "Rust",
-          "stars": 2000,
-          "forks": 244,
-          "openIssues": 14,
-          "licenseName": "Apache License 2.0",
-          "tags": [],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 153,
-          "createdAt": "2026-12-07T06:58:03Z",
-          "pushedAt": "2026-12-10T07:35:26Z"
-        },
-        {
-          "id": "1489850156",
-          "name": "langcore-live2d-studio",
-          "fullName": "Misakago/langcore-live2d-studio",
-          "owner": {
-            "username": "Misakago",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/114428061?v=4",
-            "githubUrl": "https://github.com/Misakago"
-          },
-          "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-          "pitch": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-          "repoUrl": "https://github.com/Misakago/langcore-live2d-studio",
-          "homepageUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev",
-          "primaryLanguage": "TypeScript",
-          "stars": 1121,
-          "forks": 112,
-          "openIssues": 6,
-          "licenseName": "GNU Affero General Public License v3.0",
-          "tags": [
-            "2d-animation",
-            "agent-skills",
-            "ai-agent",
-            "anime",
-            "arkit"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 152,
-          "createdAt": "2026-12-09T12:17:22Z",
-          "pushedAt": "2026-12-10T12:23:48Z"
+          "pushedAt": "2026-12-11T06:04:45Z"
         },
         {
           "id": "1455105440",
@@ -273,9 +156,9 @@
           "repoUrl": "https://github.com/krezio/roomy",
           "homepageUrl": "https://roomy.krezio.xyz",
           "primaryLanguage": "C#",
-          "stars": 1332,
-          "forks": 62,
-          "openIssues": 1,
+          "stars": 1416,
+          "forks": 66,
+          "openIssues": 2,
           "licenseName": "MIT License",
           "tags": [
             "cleaner",
@@ -285,10 +168,41 @@
             "open-source"
           ],
           "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 150,
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 151,
           "createdAt": "2026-11-12T09:45:48Z",
           "pushedAt": "2026-12-10T09:20:39Z"
+        },
+        {
+          "id": "1483717271",
+          "name": "nanolize",
+          "fullName": "NVlabs/nanolize",
+          "owner": {
+            "username": "NVlabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
+            "githubUrl": "https://github.com/NVlabs"
+          },
+          "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+          "pitch": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+          "repoUrl": "https://github.com/NVlabs/nanolize",
+          "homepageUrl": "https://nvlabs.github.io/nanolize/",
+          "primaryLanguage": "Python",
+          "stars": 934,
+          "forks": 55,
+          "openIssues": 24,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 145,
+          "createdAt": "2026-12-04T16:03:58Z",
+          "pushedAt": "2026-12-11T07:29:32Z"
         }
       ]
     },
@@ -311,9 +225,9 @@
           "repoUrl": "https://github.com/bve/OpenOSC",
           "homepageUrl": "https://github.com/bve/OpenOSC",
           "primaryLanguage": "C++",
-          "stars": 1197,
-          "forks": 100,
-          "openIssues": 97,
+          "stars": 1226,
+          "forks": 105,
+          "openIssues": 109,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "bootloader",
@@ -324,71 +238,150 @@
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 152,
+          "curatorScore": 153,
           "createdAt": "2026-11-13T14:02:01Z",
-          "pushedAt": "2026-12-10T11:21:53Z"
+          "pushedAt": "2026-12-11T12:30:39Z"
         },
         {
-          "id": "1457234559",
-          "name": "Muelle",
-          "fullName": "crafter-station/Muelle",
+          "id": "1465547415",
+          "name": "riemann-hypothesis",
+          "fullName": "leanprover-community/riemann-hypothesis",
           "owner": {
-            "username": "crafter-station",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/120886289?v=4",
-            "githubUrl": "https://github.com/crafter-station"
+            "username": "leanprover-community",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/41703605?v=4",
+            "githubUrl": "https://github.com/leanprover-community"
           },
-          "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
-          "pitch": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
-          "repoUrl": "https://github.com/crafter-station/Muelle",
-          "homepageUrl": "https://muelle.crafter.run",
+          "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+          "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
+          "primaryLanguage": "Lean",
+          "stars": 1768,
+          "forks": 599,
+          "openIssues": 739,
+          "licenseName": "Apache License 2.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 148,
+          "createdAt": "2026-11-20T14:47:49Z",
+          "pushedAt": "2026-12-11T06:07:57Z"
+        },
+        {
+          "id": "1468767195",
+          "name": "XSEmu",
+          "fullName": "zortos293/XSEmu",
+          "owner": {
+            "username": "zortos293",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/65777760?v=4",
+            "githubUrl": "https://github.com/zortos293"
+          },
+          "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "repoUrl": "https://github.com/zortos293/XSEmu",
           "primaryLanguage": "Rust",
-          "stars": 1145,
-          "forks": 102,
-          "openIssues": 9,
-          "licenseName": "MIT License",
+          "stars": 1673,
+          "forks": 134,
+          "openIssues": 67,
+          "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "app-desktop",
-            "astro",
-            "macos",
-            "muelle",
-            "rust"
+            "compatibility-layer",
+            "d3d12",
+            "dxil",
+            "emulator",
+            "gdk"
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 152,
-          "createdAt": "2026-11-14T00:21:28Z",
-          "pushedAt": "2026-12-10T04:02:25Z"
+          "curatorScore": 148,
+          "createdAt": "2026-11-23T12:57:17Z",
+          "pushedAt": "2026-12-11T07:28:49Z"
         },
         {
-          "id": "1485453993",
-          "name": "wasmdroid",
-          "fullName": "Aditya1404Sal/wasmdroid",
+          "id": "1483794163",
+          "name": "formal-papers",
+          "fullName": "google-deepmind/formal-papers",
           "owner": {
-            "username": "Aditya1404Sal",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
-            "githubUrl": "https://github.com/Aditya1404Sal"
+            "username": "google-deepmind",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
+            "githubUrl": "https://github.com/google-deepmind"
           },
-          "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-          "pitch": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-          "repoUrl": "https://github.com/Aditya1404Sal/wasmdroid",
-          "homepageUrl": "https://wasmdroid.dev",
-          "primaryLanguage": "JavaScript",
-          "stars": 1063,
-          "forks": 110,
-          "openIssues": 5,
-          "licenseName": "MIT License",
+          "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+          "pitch": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+          "repoUrl": "https://github.com/google-deepmind/formal-papers",
+          "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
+          "primaryLanguage": "Lean",
+          "stars": 1533,
+          "forks": 179,
+          "openIssues": 23,
+          "licenseName": "Apache License 2.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "Featured",
+          "curatorScore": 148,
+          "createdAt": "2026-12-04T17:14:54Z",
+          "pushedAt": "2026-12-10T14:00:27Z"
+        },
+        {
+          "id": "1475866464",
+          "name": "Leila",
+          "fullName": "tshadofr/Leila",
+          "owner": {
+            "username": "tshadofr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/159044754?v=4",
+            "githubUrl": "https://github.com/tshadofr"
+          },
+          "description": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+          "pitch": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+          "repoUrl": "https://github.com/tshadofr/Leila",
+          "homepageUrl": "https://discord.gg/5TTPDJ26z",
+          "primaryLanguage": "Rust",
+          "stars": 814,
+          "forks": 91,
+          "openIssues": 0,
+          "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "android",
-            "android-emulator",
-            "apk",
-            "arm64",
-            "browser"
+            "dlss",
+            "emulation",
+            "launcher",
+            "rust",
+            "tauri"
           ],
           "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 151,
-          "createdAt": "2026-12-06T06:16:11Z",
-          "pushedAt": "2026-12-10T06:33:31Z"
+          "categoryLabel": "Featured",
+          "curatorScore": 147,
+          "createdAt": "2026-11-28T18:09:03Z",
+          "pushedAt": "2026-12-10T22:52:32Z"
+        },
+        {
+          "id": "1468050164",
+          "name": "wsa-next",
+          "fullName": "wesmar/wsa-next",
+          "owner": {
+            "username": "wesmar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/61203372?v=4",
+            "githubUrl": "https://github.com/wesmar"
+          },
+          "description": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.",
+          "pitch": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.",
+          "repoUrl": "https://github.com/wesmar/wsa-next",
+          "homepageUrl": "https://kvc.pl/wsa-next",
+          "primaryLanguage": "C++",
+          "stars": 1883,
+          "forks": 106,
+          "openIssues": 44,
+          "licenseName": "MIT License",
+          "tags": [
+            "android-15",
+            "android-emulator",
+            "android-on-windows",
+            "aosp",
+            "arm64"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "Featured",
+          "curatorScore": 147,
+          "createdAt": "2026-11-22T22:34:40Z",
+          "pushedAt": "2026-12-11T10:59:05Z"
         }
       ]
     },
@@ -397,37 +390,6 @@
       "title": "Web & Fullstack",
       "description": "Modern UI components, web frameworks, and backend services.",
       "repos": [
-        {
-          "id": "1473835621",
-          "name": "vilauncher",
-          "fullName": "dazacode/vilauncher",
-          "owner": {
-            "username": "dazacode",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
-            "githubUrl": "https://github.com/dazacode"
-          },
-          "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-          "pitch": "VILauncher: install, update and play community game projects. You bring your own game build.",
-          "repoUrl": "https://github.com/dazacode/vilauncher",
-          "homepageUrl": "https://fluxer.gg/U4KIVqnB",
-          "primaryLanguage": "Rust",
-          "stars": 1102,
-          "forks": 107,
-          "openIssues": 3,
-          "licenseName": "GNU General Public License v3.0",
-          "tags": [
-            "game-tools",
-            "gta",
-            "launcher",
-            "rockstar",
-            "rockstar-games"
-          ],
-          "category": "web_fullstack",
-          "categoryLabel": "Web & Fullstack",
-          "curatorScore": 152,
-          "createdAt": "2026-11-27T01:11:31Z",
-          "pushedAt": "2026-12-10T04:05:26Z"
-        },
         {
           "id": "1469678325",
           "name": "ohmwork",
@@ -442,9 +404,9 @@
           "repoUrl": "https://github.com/linjiejim/ohmwork",
           "homepageUrl": "https://ohmwork.linjiejim.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1625,
-          "forks": 156,
-          "openIssues": 2,
+          "stars": 1660,
+          "forks": 158,
+          "openIssues": 0,
           "licenseName": "MIT License",
           "tags": [
             "education",
@@ -455,9 +417,9 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 148,
+          "curatorScore": 149,
           "createdAt": "2026-11-24T05:08:10Z",
-          "pushedAt": "2026-12-10T10:09:17Z"
+          "pushedAt": "2026-12-10T16:34:47Z"
         },
         {
           "id": "1475424384",
@@ -473,9 +435,9 @@
           "repoUrl": "https://github.com/DEEIX-AI/cpui",
           "homepageUrl": "https://cpui.io",
           "primaryLanguage": "Rust",
-          "stars": 1842,
-          "forks": 102,
-          "openIssues": 2,
+          "stars": 1959,
+          "forks": 108,
+          "openIssues": 13,
           "licenseName": "Apache License 2.0",
           "tags": [
             "cpui",
@@ -486,9 +448,34 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 147,
+          "curatorScore": 148,
           "createdAt": "2026-11-28T09:44:59Z",
-          "pushedAt": "2026-12-10T06:45:46Z"
+          "pushedAt": "2026-12-11T12:52:05Z"
+        },
+        {
+          "id": "1459252611",
+          "name": "sakuga-vfx",
+          "fullName": "finktheartist/sakuga-vfx",
+          "owner": {
+            "username": "finktheartist",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/120680146?v=4",
+            "githubUrl": "https://github.com/finktheartist"
+          },
+          "description": "Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.",
+          "pitch": "Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.",
+          "repoUrl": "https://github.com/finktheartist/sakuga-vfx",
+          "homepageUrl": "https://sakuga-vfx.vercel.app",
+          "primaryLanguage": "JavaScript",
+          "stars": 1596,
+          "forks": 160,
+          "openIssues": 5,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 148,
+          "createdAt": "2026-11-15T21:19:28Z",
+          "pushedAt": "2026-12-10T21:37:36Z"
         }
       ]
     },
