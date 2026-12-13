@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-12T13:19:12.859Z",
+  "timestamp": "2026-12-13T11:12:01.970Z",
   "totalCount": 15,
   "categories": [
     {
@@ -25,9 +25,9 @@
           "repoUrl": "https://github.com/google-deepmind/formal-papers",
           "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
           "primaryLanguage": "Lean",
-          "stars": 1568,
-          "forks": 182,
-          "openIssues": 24,
+          "stars": 1599,
+          "forks": 188,
+          "openIssues": 34,
           "licenseName": "Apache License 2.0",
           "tags": [
             "autoformalization",
@@ -43,6 +43,37 @@
           "pushedAt": "2026-12-11T15:53:33Z"
         },
         {
+          "id": "1485453993",
+          "name": "wasmdroid",
+          "fullName": "Aditya1404Sal/wasmdroid",
+          "owner": {
+            "username": "Aditya1404Sal",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
+            "githubUrl": "https://github.com/Aditya1404Sal"
+          },
+          "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+          "pitch": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+          "repoUrl": "https://github.com/Aditya1404Sal/wasmdroid",
+          "homepageUrl": "https://wasmdroid.dev",
+          "primaryLanguage": "JavaScript",
+          "stars": 1500,
+          "forks": 163,
+          "openIssues": 4,
+          "licenseName": "MIT License",
+          "tags": [
+            "android",
+            "android-emulator",
+            "apk",
+            "arm64",
+            "browser"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 158,
+          "createdAt": "2026-12-06T06:16:11Z",
+          "pushedAt": "2026-12-13T04:59:42Z"
+        },
+        {
           "id": "1479797392",
           "name": "keystone",
           "fullName": "seeARMS/keystone",
@@ -56,9 +87,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1477,
-          "forks": 168,
-          "openIssues": 45,
+          "stars": 1483,
+          "forks": 169,
+          "openIssues": 49,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -72,37 +103,6 @@
           "curatorScore": 158,
           "createdAt": "2026-12-01T19:40:17Z",
           "pushedAt": "2026-12-12T02:58:50Z"
-        },
-        {
-          "id": "1485453993",
-          "name": "wasmdroid",
-          "fullName": "Aditya1404Sal/wasmdroid",
-          "owner": {
-            "username": "Aditya1404Sal",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
-            "githubUrl": "https://github.com/Aditya1404Sal"
-          },
-          "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-          "pitch": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-          "repoUrl": "https://github.com/Aditya1404Sal/wasmdroid",
-          "homepageUrl": "https://wasmdroid.dev",
-          "primaryLanguage": "JavaScript",
-          "stars": 1414,
-          "forks": 158,
-          "openIssues": 4,
-          "licenseName": "MIT License",
-          "tags": [
-            "android",
-            "android-emulator",
-            "apk",
-            "arm64",
-            "browser"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 157,
-          "createdAt": "2026-12-06T06:16:11Z",
-          "pushedAt": "2026-12-12T05:09:40Z"
         }
       ]
     },
@@ -111,6 +111,37 @@
       "title": "AI & Machine Learning",
       "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
       "repos": [
+        {
+          "id": "1492178819",
+          "name": "ACE-Music-V1-Flash",
+          "fullName": "ACE-Music/ACE-Music-V1-Flash",
+          "owner": {
+            "username": "ACE-Music",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/209436471?v=4",
+            "githubUrl": "https://github.com/ACE-Music"
+          },
+          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+          "pitch": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+          "repoUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "homepageUrl": "https://acemusic.ai",
+          "primaryLanguage": "Python",
+          "stars": 1604,
+          "forks": 125,
+          "openIssues": 29,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "llama-cpp",
+            "local-ai",
+            "looped-transformer",
+            "mlx",
+            "music-generation"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 157,
+          "createdAt": "2026-12-11T04:21:45Z",
+          "pushedAt": "2026-12-13T07:55:44Z"
+        },
         {
           "id": "1460814476",
           "name": "open-artifacts",
@@ -125,9 +156,9 @@
           "repoUrl": "https://github.com/openartifactsai/open-artifacts",
           "homepageUrl": "https://open-artifacts.ai",
           "primaryLanguage": "TypeScript",
-          "stars": 1516,
-          "forks": 134,
-          "openIssues": 9,
+          "stars": 1532,
+          "forks": 141,
+          "openIssues": 3,
           "licenseName": "Apache License 2.0",
           "tags": [
             "agent-skills",
@@ -138,40 +169,9 @@
           ],
           "category": "ai_ml",
           "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 156,
+          "curatorScore": 157,
           "createdAt": "2026-11-17T02:25:25Z",
-          "pushedAt": "2026-12-12T09:18:32Z"
-        },
-        {
-          "id": "1464795219",
-          "name": "agentic-attack-detections",
-          "fullName": "ThreatDefence/agentic-attack-detections",
-          "owner": {
-            "username": "ThreatDefence",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/260813551?v=4",
-            "githubUrl": "https://github.com/ThreatDefence"
-          },
-          "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
-          "pitch": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
-          "repoUrl": "https://github.com/ThreatDefence/agentic-attack-detections",
-          "homepageUrl": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
-          "primaryLanguage": "Python",
-          "stars": 1981,
-          "forks": 344,
-          "openIssues": 9,
-          "licenseName": "MIT License",
-          "tags": [
-            "agentic-ai",
-            "ai-security",
-            "blue-team",
-            "deception",
-            "defender-xdr"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 155,
-          "createdAt": "2026-11-20T00:06:24Z",
-          "pushedAt": "2026-12-12T01:28:58Z"
+          "pushedAt": "2026-12-13T08:41:26Z"
         },
         {
           "id": "1465322684",
@@ -187,9 +187,9 @@
           "repoUrl": "https://github.com/sous-labs/songe",
           "homepageUrl": "https://souslabs.ai/songe",
           "primaryLanguage": "Python",
-          "stars": 1317,
+          "stars": 1321,
           "forks": 114,
-          "openIssues": 52,
+          "openIssues": 54,
           "licenseName": "Apache License 2.0",
           "tags": [
             "coding-agents",
@@ -218,9 +218,9 @@
           "repoUrl": "https://github.com/cheipstudio-cmyk/cheip-os",
           "homepageUrl": "https://cheipstudio-cmyk.github.io/cheip-os/",
           "primaryLanguage": "Rust",
-          "stars": 1088,
-          "forks": 106,
-          "openIssues": 113,
+          "stars": 1158,
+          "forks": 112,
+          "openIssues": 139,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "e-waste",
@@ -231,9 +231,40 @@
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
-          "curatorScore": 151,
+          "curatorScore": 152,
           "createdAt": "2026-11-26T10:23:35Z",
           "pushedAt": "2026-12-11T18:35:32Z"
+        },
+        {
+          "id": "1483717271",
+          "name": "nanolize",
+          "fullName": "NVlabs/nanolize",
+          "owner": {
+            "username": "NVlabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
+            "githubUrl": "https://github.com/NVlabs"
+          },
+          "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+          "pitch": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+          "repoUrl": "https://github.com/NVlabs/nanolize",
+          "homepageUrl": "https://nvlabs.github.io/nanolize/",
+          "primaryLanguage": "Python",
+          "stars": 1033,
+          "forks": 62,
+          "openIssues": 17,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 147,
+          "createdAt": "2026-12-04T16:03:58Z",
+          "pushedAt": "2026-12-11T21:28:39Z"
         }
       ]
     },
@@ -242,37 +273,6 @@
       "title": "DevTools & Systems",
       "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
       "repos": [
-        {
-          "id": "1456669244",
-          "name": "OpenOSC",
-          "fullName": "bve/OpenOSC",
-          "owner": {
-            "username": "bve",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/620779?v=4",
-            "githubUrl": "https://github.com/bve"
-          },
-          "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
-          "pitch": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
-          "repoUrl": "https://github.com/bve/OpenOSC",
-          "homepageUrl": "https://github.com/bve/OpenOSC",
-          "primaryLanguage": "C++",
-          "stars": 1265,
-          "forks": 112,
-          "openIssues": 124,
-          "licenseName": "GNU General Public License v3.0",
-          "tags": [
-            "bootloader",
-            "embedded",
-            "firmware",
-            "lvgl",
-            "multimeter"
-          ],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 153,
-          "createdAt": "2026-11-13T14:02:01Z",
-          "pushedAt": "2026-12-12T12:28:21Z"
-        },
         {
           "id": "1457234559",
           "name": "Muelle",
@@ -287,9 +287,9 @@
           "repoUrl": "https://github.com/crafter-station/Muelle",
           "homepageUrl": "https://muelle.crafter.run",
           "primaryLanguage": "Rust",
-          "stars": 1208,
-          "forks": 105,
-          "openIssues": 9,
+          "stars": 1231,
+          "forks": 109,
+          "openIssues": 15,
           "licenseName": "MIT License",
           "tags": [
             "app-desktop",
@@ -300,9 +300,9 @@
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 152,
+          "curatorScore": 153,
           "createdAt": "2026-11-14T00:21:28Z",
-          "pushedAt": "2026-12-12T02:50:53Z"
+          "pushedAt": "2026-12-13T02:35:07Z"
         },
         {
           "id": "1468050164",
@@ -318,9 +318,9 @@
           "repoUrl": "https://github.com/wesmar/wsa-next",
           "homepageUrl": "https://kvc.pl/wsa-next",
           "primaryLanguage": "C++",
-          "stars": 1936,
-          "forks": 110,
-          "openIssues": 47,
+          "stars": 1981,
+          "forks": 113,
+          "openIssues": 50,
           "licenseName": "MIT License",
           "tags": [
             "android-15",
@@ -333,7 +333,7 @@
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-22T22:34:40Z",
-          "pushedAt": "2026-12-12T13:04:15Z"
+          "pushedAt": "2026-12-13T00:27:08Z"
         },
         {
           "id": "1465547415",
@@ -348,16 +348,16 @@
           "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
           "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
           "primaryLanguage": "Lean",
-          "stars": 1771,
-          "forks": 598,
-          "openIssues": 529,
+          "stars": 1777,
+          "forks": 602,
+          "openIssues": 980,
           "licenseName": "Apache License 2.0",
           "tags": [],
           "category": "devtools_cli",
-          "categoryLabel": "Featured",
+          "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-20T14:47:49Z",
-          "pushedAt": "2026-12-12T09:12:09Z"
+          "pushedAt": "2026-12-13T07:20:31Z"
         },
         {
           "id": "1468767195",
@@ -372,9 +372,9 @@
           "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
           "repoUrl": "https://github.com/zortos293/XSEmu",
           "primaryLanguage": "Rust",
-          "stars": 1672,
-          "forks": 134,
-          "openIssues": 68,
+          "stars": 1674,
+          "forks": 132,
+          "openIssues": 72,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "compatibility-layer",
@@ -385,9 +385,9 @@
           ],
           "category": "devtools_cli",
           "categoryLabel": "Featured",
-          "curatorScore": 148,
+          "curatorScore": 147,
           "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-12T12:09:36Z"
+          "pushedAt": "2026-12-13T04:34:10Z"
         }
       ]
     },
@@ -410,9 +410,9 @@
           "repoUrl": "https://github.com/chanke17/KuroCat",
           "homepageUrl": "https://kurocat.cc/",
           "primaryLanguage": "C++",
-          "stars": 1140,
+          "stars": 1144,
           "forks": 137,
-          "openIssues": 26,
+          "openIssues": 25,
           "licenseName": "MIT License",
           "tags": [
             "bongo-cat",
@@ -425,7 +425,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 154,
           "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-12T13:11:50Z"
+          "pushedAt": "2026-12-13T02:22:12Z"
         },
         {
           "id": "1473835621",
@@ -441,9 +441,9 @@
           "repoUrl": "https://github.com/dazacode/vilauncher",
           "homepageUrl": "https://fluxer.gg/U4KIVqnB",
           "primaryLanguage": "Rust",
-          "stars": 1116,
+          "stars": 1127,
           "forks": 109,
-          "openIssues": 24,
+          "openIssues": 40,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-tools",
@@ -472,8 +472,8 @@
           "repoUrl": "https://github.com/linjiejim/ohmwork",
           "homepageUrl": "https://ohmwork.linjiejim.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1666,
-          "forks": 158,
+          "stars": 1675,
+          "forks": 159,
           "openIssues": 2,
           "licenseName": "MIT License",
           "tags": [
