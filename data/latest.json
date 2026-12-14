@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-13T11:12:01.970Z",
+  "timestamp": "2026-12-14T11:57:30.289Z",
   "totalCount": 15,
   "categories": [
     {
@@ -11,37 +11,6 @@
       "title": "Top Picks",
       "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
       "repos": [
-        {
-          "id": "1483794163",
-          "name": "formal-papers",
-          "fullName": "google-deepmind/formal-papers",
-          "owner": {
-            "username": "google-deepmind",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
-            "githubUrl": "https://github.com/google-deepmind"
-          },
-          "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-          "pitch": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-          "repoUrl": "https://github.com/google-deepmind/formal-papers",
-          "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
-          "primaryLanguage": "Lean",
-          "stars": 1599,
-          "forks": 188,
-          "openIssues": 34,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "autoformalization",
-            "formal-verification",
-            "lean4",
-            "mathematics",
-            "mathlib"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 159,
-          "createdAt": "2026-12-04T17:14:54Z",
-          "pushedAt": "2026-12-11T15:53:33Z"
-        },
         {
           "id": "1485453993",
           "name": "wasmdroid",
@@ -56,9 +25,9 @@
           "repoUrl": "https://github.com/Aditya1404Sal/wasmdroid",
           "homepageUrl": "https://wasmdroid.dev",
           "primaryLanguage": "JavaScript",
-          "stars": 1500,
-          "forks": 163,
-          "openIssues": 4,
+          "stars": 1591,
+          "forks": 180,
+          "openIssues": 5,
           "licenseName": "MIT License",
           "tags": [
             "android",
@@ -69,7 +38,7 @@
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 158,
+          "curatorScore": 159,
           "createdAt": "2026-12-06T06:16:11Z",
           "pushedAt": "2026-12-13T04:59:42Z"
         },
@@ -87,9 +56,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1483,
-          "forks": 169,
-          "openIssues": 49,
+          "stars": 1526,
+          "forks": 174,
+          "openIssues": 55,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -102,7 +71,38 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 158,
           "createdAt": "2026-12-01T19:40:17Z",
-          "pushedAt": "2026-12-12T02:58:50Z"
+          "pushedAt": "2026-12-13T19:34:19Z"
+        },
+        {
+          "id": "1464393445",
+          "name": "infinitary-apps",
+          "fullName": "infinitary-labs/infinitary-apps",
+          "owner": {
+            "username": "infinitary-labs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/341614947?v=4",
+            "githubUrl": "https://github.com/infinitary-labs"
+          },
+          "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+          "pitch": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+          "repoUrl": "https://github.com/infinitary-labs/infinitary-apps",
+          "homepageUrl": "https://getinfinitary.com",
+          "primaryLanguage": "TypeScript",
+          "stars": 1226,
+          "forks": 228,
+          "openIssues": 867,
+          "licenseName": "MIT License",
+          "tags": [
+            "agent-orchestration",
+            "ai-agents",
+            "claude",
+            "codex",
+            "desktop-app"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 158,
+          "createdAt": "2026-11-19T16:28:22Z",
+          "pushedAt": "2026-12-14T11:55:24Z"
         }
       ]
     },
@@ -111,37 +111,6 @@
       "title": "AI & Machine Learning",
       "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
       "repos": [
-        {
-          "id": "1492178819",
-          "name": "ACE-Music-V1-Flash",
-          "fullName": "ACE-Music/ACE-Music-V1-Flash",
-          "owner": {
-            "username": "ACE-Music",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/209436471?v=4",
-            "githubUrl": "https://github.com/ACE-Music"
-          },
-          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "pitch": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "repoUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "homepageUrl": "https://acemusic.ai",
-          "primaryLanguage": "Python",
-          "stars": 1604,
-          "forks": 125,
-          "openIssues": 29,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "llama-cpp",
-            "local-ai",
-            "looped-transformer",
-            "mlx",
-            "music-generation"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 157,
-          "createdAt": "2026-12-11T04:21:45Z",
-          "pushedAt": "2026-12-13T07:55:44Z"
-        },
         {
           "id": "1460814476",
           "name": "open-artifacts",
@@ -156,9 +125,9 @@
           "repoUrl": "https://github.com/openartifactsai/open-artifacts",
           "homepageUrl": "https://open-artifacts.ai",
           "primaryLanguage": "TypeScript",
-          "stars": 1532,
-          "forks": 141,
-          "openIssues": 3,
+          "stars": 1556,
+          "forks": 146,
+          "openIssues": 5,
           "licenseName": "Apache License 2.0",
           "tags": [
             "agent-skills",
@@ -171,7 +140,7 @@
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 157,
           "createdAt": "2026-11-17T02:25:25Z",
-          "pushedAt": "2026-12-13T08:41:26Z"
+          "pushedAt": "2026-12-14T08:57:45Z"
         },
         {
           "id": "1465322684",
@@ -187,9 +156,9 @@
           "repoUrl": "https://github.com/sous-labs/songe",
           "homepageUrl": "https://souslabs.ai/songe",
           "primaryLanguage": "Python",
-          "stars": 1321,
+          "stars": 1329,
           "forks": 114,
-          "openIssues": 54,
+          "openIssues": 51,
           "licenseName": "Apache License 2.0",
           "tags": [
             "coding-agents",
@@ -202,38 +171,38 @@
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 154,
           "createdAt": "2026-11-20T11:01:20Z",
-          "pushedAt": "2026-12-11T06:04:45Z"
+          "pushedAt": "2026-12-14T02:34:53Z"
         },
         {
-          "id": "1473001050",
-          "name": "cheip-os",
-          "fullName": "cheipstudio-cmyk/cheip-os",
+          "id": "1473781940",
+          "name": "clara",
+          "fullName": "sherwinvishesh/clara",
           "owner": {
-            "username": "cheipstudio-cmyk",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/247434404?v=4",
-            "githubUrl": "https://github.com/cheipstudio-cmyk"
+            "username": "sherwinvishesh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/60791187?v=4",
+            "githubUrl": "https://github.com/sherwinvishesh"
           },
-          "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
-          "pitch": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
-          "repoUrl": "https://github.com/cheipstudio-cmyk/cheip-os",
-          "homepageUrl": "https://cheipstudio-cmyk.github.io/cheip-os/",
-          "primaryLanguage": "Rust",
-          "stars": 1158,
-          "forks": 112,
-          "openIssues": 139,
-          "licenseName": "GNU General Public License v3.0",
+          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "pitch": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "repoUrl": "https://github.com/sherwinvishesh/clara",
+          "homepageUrl": "https://sherwinvishesh.github.io/clara/",
+          "primaryLanguage": "TypeScript",
+          "stars": 1026,
+          "forks": 165,
+          "openIssues": 5,
+          "licenseName": "Apache License 2.0",
           "tags": [
-            "e-waste",
-            "lumia",
-            "mainline-linux",
-            "mobile-linux",
-            "operating-system"
+            "agile",
+            "ai-agents",
+            "claude-code",
+            "cli",
+            "codex"
           ],
           "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 152,
-          "createdAt": "2026-11-26T10:23:35Z",
-          "pushedAt": "2026-12-11T18:35:32Z"
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 154,
+          "createdAt": "2026-11-26T23:46:06Z",
+          "pushedAt": "2026-12-13T06:37:59Z"
         },
         {
           "id": "1483717271",
@@ -244,14 +213,14 @@
             "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
             "githubUrl": "https://github.com/NVlabs"
           },
-          "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-          "pitch": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+          "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+          "pitch": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
           "repoUrl": "https://github.com/NVlabs/nanolize",
           "homepageUrl": "https://nvlabs.github.io/nanolize/",
           "primaryLanguage": "Python",
-          "stars": 1033,
-          "forks": 62,
-          "openIssues": 17,
+          "stars": 1184,
+          "forks": 70,
+          "openIssues": 18,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-agents",
@@ -262,9 +231,39 @@
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
-          "curatorScore": 147,
+          "curatorScore": 150,
           "createdAt": "2026-12-04T16:03:58Z",
-          "pushedAt": "2026-12-11T21:28:39Z"
+          "pushedAt": "2026-12-14T11:11:24Z"
+        },
+        {
+          "id": "1474216799",
+          "name": "glsl-studies",
+          "fullName": "gokayfem/glsl-studies",
+          "owner": {
+            "username": "gokayfem",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/88277926?v=4",
+            "githubUrl": "https://github.com/gokayfem"
+          },
+          "description": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+          "pitch": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+          "repoUrl": "https://github.com/gokayfem/glsl-studies",
+          "primaryLanguage": "GLSL",
+          "stars": 1796,
+          "forks": 184,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [
+            "computer-graphics",
+            "fragment-shader",
+            "glsl",
+            "procedural-generation",
+            "procedural-materials"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 150,
+          "createdAt": "2026-11-27T09:15:43Z",
+          "pushedAt": "2026-12-14T11:32:02Z"
         }
       ]
     },
@@ -274,66 +273,29 @@
       "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
       "repos": [
         {
-          "id": "1457234559",
-          "name": "Muelle",
-          "fullName": "crafter-station/Muelle",
+          "id": "1492916537",
+          "name": "cpp-3d-styles",
+          "fullName": "petergpt/cpp-3d-styles",
           "owner": {
-            "username": "crafter-station",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/120886289?v=4",
-            "githubUrl": "https://github.com/crafter-station"
+            "username": "petergpt",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/130558610?v=4",
+            "githubUrl": "https://github.com/petergpt"
           },
-          "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
-          "pitch": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
-          "repoUrl": "https://github.com/crafter-station/Muelle",
-          "homepageUrl": "https://muelle.crafter.run",
-          "primaryLanguage": "Rust",
-          "stars": 1231,
-          "forks": 109,
-          "openIssues": 15,
-          "licenseName": "MIT License",
-          "tags": [
-            "app-desktop",
-            "astro",
-            "macos",
-            "muelle",
-            "rust"
-          ],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 153,
-          "createdAt": "2026-11-14T00:21:28Z",
-          "pushedAt": "2026-12-13T02:35:07Z"
-        },
-        {
-          "id": "1468050164",
-          "name": "wsa-next",
-          "fullName": "wesmar/wsa-next",
-          "owner": {
-            "username": "wesmar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/61203372?v=4",
-            "githubUrl": "https://github.com/wesmar"
-          },
-          "description": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.",
-          "pitch": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.",
-          "repoUrl": "https://github.com/wesmar/wsa-next",
-          "homepageUrl": "https://kvc.pl/wsa-next",
+          "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+          "pitch": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+          "repoUrl": "https://github.com/petergpt/cpp-3d-styles",
+          "homepageUrl": "https://cpp-3d-styles.petergostev.chatgpt.site/",
           "primaryLanguage": "C++",
-          "stars": 1981,
-          "forks": 113,
-          "openIssues": 50,
+          "stars": 1486,
+          "forks": 175,
+          "openIssues": 2,
           "licenseName": "MIT License",
-          "tags": [
-            "android-15",
-            "android-emulator",
-            "android-on-windows",
-            "aosp",
-            "arm64"
-          ],
+          "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
-          "createdAt": "2026-11-22T22:34:40Z",
-          "pushedAt": "2026-12-13T00:27:08Z"
+          "createdAt": "2026-12-11T16:31:45Z",
+          "pushedAt": "2026-12-12T23:04:18Z"
         },
         {
           "id": "1465547415",
@@ -348,16 +310,16 @@
           "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
           "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
           "primaryLanguage": "Lean",
-          "stars": 1777,
-          "forks": 602,
-          "openIssues": 980,
+          "stars": 1778,
+          "forks": 603,
+          "openIssues": 636,
           "licenseName": "Apache License 2.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-20T14:47:49Z",
-          "pushedAt": "2026-12-13T07:20:31Z"
+          "pushedAt": "2026-12-14T11:56:14Z"
         },
         {
           "id": "1468767195",
@@ -372,8 +334,8 @@
           "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
           "repoUrl": "https://github.com/zortos293/XSEmu",
           "primaryLanguage": "Rust",
-          "stars": 1674,
-          "forks": 132,
+          "stars": 1693,
+          "forks": 135,
           "openIssues": 72,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
@@ -384,10 +346,41 @@
             "gdk"
           ],
           "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 148,
+          "createdAt": "2026-11-23T12:57:17Z",
+          "pushedAt": "2026-12-14T04:36:08Z"
+        },
+        {
+          "id": "1486826869",
+          "name": "PixelPerch",
+          "fullName": "Rover1218/PixelPerch",
+          "owner": {
+            "username": "Rover1218",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/86872566?v=4",
+            "githubUrl": "https://github.com/Rover1218"
+          },
+          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "pitch": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "repoUrl": "https://github.com/Rover1218/PixelPerch",
+          "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
+          "primaryLanguage": "Rust",
+          "stars": 908,
+          "forks": 71,
+          "openIssues": 6,
+          "licenseName": "MIT License",
+          "tags": [
+            "customization",
+            "desktop-app",
+            "direct2d",
+            "dock",
+            "dynamic-island"
+          ],
+          "category": "devtools_cli",
           "categoryLabel": "Featured",
           "curatorScore": 147,
-          "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-13T04:34:10Z"
+          "createdAt": "2026-12-07T09:36:26Z",
+          "pushedAt": "2026-12-14T06:46:04Z"
         }
       ]
     },
@@ -410,9 +403,9 @@
           "repoUrl": "https://github.com/chanke17/KuroCat",
           "homepageUrl": "https://kurocat.cc/",
           "primaryLanguage": "C++",
-          "stars": 1144,
+          "stars": 1149,
           "forks": 137,
-          "openIssues": 25,
+          "openIssues": 29,
           "licenseName": "MIT License",
           "tags": [
             "bongo-cat",
@@ -425,7 +418,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 154,
           "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-13T02:22:12Z"
+          "pushedAt": "2026-12-14T08:28:58Z"
         },
         {
           "id": "1473835621",
@@ -441,9 +434,9 @@
           "repoUrl": "https://github.com/dazacode/vilauncher",
           "homepageUrl": "https://fluxer.gg/U4KIVqnB",
           "primaryLanguage": "Rust",
-          "stars": 1127,
+          "stars": 1128,
           "forks": 109,
-          "openIssues": 40,
+          "openIssues": 0,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-tools",
@@ -456,7 +449,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 152,
           "createdAt": "2026-11-27T01:11:31Z",
-          "pushedAt": "2026-12-11T03:03:01Z"
+          "pushedAt": "2026-12-14T07:36:24Z"
         },
         {
           "id": "1469678325",
@@ -472,8 +465,8 @@
           "repoUrl": "https://github.com/linjiejim/ohmwork",
           "homepageUrl": "https://ohmwork.linjiejim.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1675,
-          "forks": 159,
+          "stars": 1697,
+          "forks": 162,
           "openIssues": 2,
           "licenseName": "MIT License",
           "tags": [

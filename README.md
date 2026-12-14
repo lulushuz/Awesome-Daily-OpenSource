@@ -14,52 +14,52 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-12-13)
+## Today's Top 15 Repositories (2026-12-14)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
-- [**google-deepmind/formal-papers**](https://github.com/google-deepmind/formal-papers) — Open collection of machine-checked mathematical and computer science formalizations in Lean 4
-  `Lean` · `1.6k stars` · `188 forks` · `Apache 2.0` · *#autoformalization #formal-verification #lean4*
-
 - [**Aditya1404Sal/wasmdroid**](https://github.com/Aditya1404Sal/wasmdroid) — 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.
-  `JavaScript` · `1.5k stars` · `163 forks` · `MIT` · *#android #android-emulator #apk*
+  `JavaScript` · `1.6k stars` · `180 forks` · `MIT` · *#android #android-emulator #apk*
 
 - [**seeARMS/keystone**](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.
-  `Python` · `1.5k stars` · `169 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
+  `Python` · `1.5k stars` · `174 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
+
+- [**infinitary-labs/infinitary-apps**](https://github.com/infinitary-labs/infinitary-apps) — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.
+  `TypeScript` · `1.2k stars` · `228 forks` · `MIT` · *#agent-orchestration #ai-agents #claude*
 
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
-- [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
-  `Python` · `1.6k stars` · `125 forks` · `Apache 2.0` · *#llama-cpp #local-ai #looped-transformer*
-
 - [**openartifactsai/open-artifacts**](https://github.com/openartifactsai/open-artifacts) — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
-  `TypeScript` · `1.5k stars` · `141 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
+  `TypeScript` · `1.6k stars` · `146 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
 
 - [**sous-labs/songe**](https://github.com/sous-labs/songe) — A training engine for your local model, using your idle compute
   `Python` · `1.3k stars` · `114 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
 
-- [**cheipstudio-cmyk/cheip-os**](https://github.com/cheipstudio-cmyk/cheip-os) — Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.
-  `Rust` · `1.2k stars` · `112 forks` · `GNU General Public v3.0` · *#e-waste #lumia #mainline-linux*
+- [**sherwinvishesh/clara**](https://github.com/sherwinvishesh/clara) — Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
+  `TypeScript` · `1k stars` · `165 forks` · `Apache 2.0` · *#agile #ai-agents #claude-code*
 
-- [**NVlabs/nanolize**](https://github.com/NVlabs/nanolize) — Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
-  `Python` · `1k stars` · `62 forks` · `Apache 2.0` · *#ai-agents #claude-code #codex*
+- [**NVlabs/nanolize**](https://github.com/NVlabs/nanolize) — Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD
+  `Python` · `1.2k stars` · `70 forks` · `Apache 2.0` · *#ai-agents #claude-code #codex*
+
+- [**gokayfem/glsl-studies**](https://github.com/gokayfem/glsl-studies) — 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.
+  `GLSL` · `1.8k stars` · `184 forks` · `MIT` · *#computer-graphics #fragment-shader #glsl*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
-- [**crafter-station/Muelle**](https://github.com/crafter-station/Muelle) — A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.
-  `Rust` · `1.2k stars` · `109 forks` · `MIT` · *#app-desktop #astro #macos*
-
-- [**wesmar/wsa-next**](https://github.com/wesmar/wsa-next) — WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.
-  `C++` · `2k stars` · `113 forks` · `MIT` · *#android-15 #android-emulator #android-on-windows*
+- [**petergpt/cpp-3d-styles**](https://github.com/petergpt/cpp-3d-styles) — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
+  `C++` · `1.5k stars` · `175 forks` · `MIT`
 
 - [**leanprover-community/riemann-hypothesis**](https://github.com/leanprover-community/riemann-hypothesis) — Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
-  `Lean` · `1.8k stars` · `602 forks` · `Apache 2.0`
+  `Lean` · `1.8k stars` · `603 forks` · `Apache 2.0`
 
 - [**zortos293/XSEmu**](https://github.com/zortos293/XSEmu) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
-  `Rust` · `1.7k stars` · `132 forks` · `GNU General Public v3.0` · *#compatibility-layer #d3d12 #dxil*
+  `Rust` · `1.7k stars` · `135 forks` · `GNU General Public v3.0` · *#compatibility-layer #d3d12 #dxil*
+
+- [**Rover1218/PixelPerch**](https://github.com/Rover1218/PixelPerch) — A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.
+  `Rust` · `908 stars` · `71 forks` · `MIT` · *#customization #desktop-app #direct2d*
 
 ### Web & Fullstack
 *Modern UI components, web frameworks, and backend services.*
@@ -71,7 +71,7 @@
   `Rust` · `1.1k stars` · `109 forks` · `GNU General Public v3.0` · *#game-tools #gta #launcher*
 
 - [**linjiejim/ohmwork**](https://github.com/linjiejim/ohmwork) — 交互式电子电路学堂：用可以动手拨弄的仿真学电路
-  `TypeScript` · `1.7k stars` · `159 forks` · `MIT` · *#education #electronics #learning*
+  `TypeScript` · `1.7k stars` · `162 forks` · `MIT` · *#education #electronics #learning*
 
 ---
 
@@ -81,7 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
-| **2026 / 12-December** | 13 | [`2026-12-13`](archives/2026/12-December/2026-12-13.md), [`2026-12-12`](archives/2026/12-December/2026-12-12.md), [`2026-12-11`](archives/2026/12-December/2026-12-11.md), [`2026-12-10`](archives/2026/12-December/2026-12-10.md), [`2026-12-09`](archives/2026/12-December/2026-12-09.md) |
+| **2026 / 12-December** | 14 | [`2026-12-14`](archives/2026/12-December/2026-12-14.md), [`2026-12-13`](archives/2026/12-December/2026-12-13.md), [`2026-12-12`](archives/2026/12-December/2026-12-12.md), [`2026-12-11`](archives/2026/12-December/2026-12-11.md), [`2026-12-10`](archives/2026/12-December/2026-12-10.md) |
 | **2026 / 11-November** | 26 | [`2026-11-30`](archives/2026/11-November/2026-11-30.md), [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md) |
 
 ## Evaluation Criteria
