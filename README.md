@@ -14,49 +14,49 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-12-15)
+## Today's Top 15 Repositories (2026-12-16)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
-- [**Aditya1404Sal/wasmdroid**](https://github.com/Aditya1404Sal/wasmdroid) — 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.
-  `JavaScript` · `1.7k stars` · `206 forks` · `MIT` · *#android #android-emulator #apk*
-
-- [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video) — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
-  `HTML` · `1.6k stars` · `212 forks` · `MIT` · *#agent-skills #claude-code #claude-skills*
+- [**saadkamal/opensky**](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+  `JavaScript` · `1.5k stars` · `274 forks` · `MIT` · *#ai-agent #chatgpt #codex*
 
 - [**infinitary-labs/infinitary-apps**](https://github.com/infinitary-labs/infinitary-apps) — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.
-  `TypeScript` · `1.4k stars` · `265 forks` · `MIT` · *#agent-orchestration #ai-agents #claude*
+  `TypeScript` · `1.5k stars` · `283 forks` · `MIT` · *#agent-orchestration #ai-agents #claude*
+
+- [**seeARMS/keystone**](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.
+  `Python` · `1.6k stars` · `177 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
 
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
 - [**openartifactsai/open-artifacts**](https://github.com/openartifactsai/open-artifacts) — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
-  `TypeScript` · `1.6k stars` · `149 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
-
-- [**seeARMS/keystone**](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.
-  `Python` · `1.6k stars` · `175 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
+  `TypeScript` · `1.6k stars` · `150 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
 
 - [**sous-labs/songe**](https://github.com/sous-labs/songe) — A training engine for your local model, using your idle compute
   `Python` · `1.3k stars` · `115 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
 
+- [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+  `Python` · `737 stars` · `257 forks` · `Apache 2.0` · *#0day #ai-security #appsec*
+
 - [**tweak-for-me/impulse**](https://github.com/tweak-for-me/impulse) — Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.
-  `Rust` · `1.2k stars` · `562 forks` · `GNU General Public v3.0` · *#game-trainer #gpui #hotkeys*
+  `Rust` · `1.2k stars` · `571 forks` · `GNU General Public v3.0` · *#game-trainer #gpui #hotkeys*
 
 - [**NVlabs/nanolize**](https://github.com/NVlabs/nanolize) — Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD
-  `Python` · `1.3k stars` · `81 forks` · `Apache 2.0` · *#ai-agents #claude-code #codex*
+  `Python` · `1.4k stars` · `80 forks` · `Apache 2.0` · *#ai-agents #claude-code #codex*
 
 - [**gokayfem/glsl-studies**](https://github.com/gokayfem/glsl-studies) — 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.
-  `GLSL` · `2k stars` · `201 forks` · `MIT` · *#computer-graphics #fragment-shader #glsl*
+  `GLSL` · `2k stars` · `205 forks` · `MIT` · *#computer-graphics #fragment-shader #glsl*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
 - [**Rover1218/PixelPerch**](https://github.com/Rover1218/PixelPerch) — A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.
-  `Rust` · `1.1k stars` · `102 forks` · `MIT` · *#customization #desktop-app #direct2d*
+  `Rust` · `1.3k stars` · `111 forks` · `MIT` · *#customization #desktop-app #direct2d*
 
 - [**leanprover-community/riemann-hypothesis**](https://github.com/leanprover-community/riemann-hypothesis) — Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
-  `Lean` · `1.8k stars` · `604 forks` · `Apache 2.0`
+  `Lean` · `1.8k stars` · `606 forks` · `Apache 2.0`
 
 - [**zortos293/XSEmu**](https://github.com/zortos293/XSEmu) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
   `Rust` · `1.7k stars` · `136 forks` · `GNU General Public v3.0` · *#compatibility-layer #d3d12 #dxil*
@@ -71,7 +71,7 @@
   `Rust` · `1.1k stars` · `109 forks` · `GNU General Public v3.0` · *#game-tools #gta #launcher*
 
 - [**ShintoKosei/Opusetta**](https://github.com/ShintoKosei/Opusetta) — LSPosed (API 102) Device Region & Environment Guard Module for Android
-  `Kotlin` · `979 stars` · `84 forks` · `GNU General Public v3.0` · *#android #claude #jetpack-compose*
+  `Kotlin` · `1k stars` · `90 forks` · `GNU General Public v3.0` · *#android #claude #jetpack-compose*
 
 ---
 
@@ -81,7 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
-| **2026 / 12-December** | 15 | [`2026-12-15`](archives/2026/12-December/2026-12-15.md), [`2026-12-14`](archives/2026/12-December/2026-12-14.md), [`2026-12-13`](archives/2026/12-December/2026-12-13.md), [`2026-12-12`](archives/2026/12-December/2026-12-12.md), [`2026-12-11`](archives/2026/12-December/2026-12-11.md) |
+| **2026 / 12-December** | 16 | [`2026-12-16`](archives/2026/12-December/2026-12-16.md), [`2026-12-15`](archives/2026/12-December/2026-12-15.md), [`2026-12-14`](archives/2026/12-December/2026-12-14.md), [`2026-12-13`](archives/2026/12-December/2026-12-13.md), [`2026-12-12`](archives/2026/12-December/2026-12-12.md) |
 | **2026 / 11-November** | 26 | [`2026-11-30`](archives/2026/11-November/2026-11-30.md), [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md) |
 
 ## Evaluation Criteria
