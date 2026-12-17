@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-16T10:47:51.430Z",
+  "timestamp": "2026-12-17T04:15:34.682Z",
   "totalCount": 15,
   "categories": [
     {
@@ -11,37 +11,6 @@
       "title": "Top Picks",
       "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
       "repos": [
-        {
-          "id": "1496974666",
-          "name": "opensky",
-          "fullName": "saadkamal/opensky",
-          "owner": {
-            "username": "saadkamal",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/4406511?v=4",
-            "githubUrl": "https://github.com/saadkamal"
-          },
-          "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "pitch": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "repoUrl": "https://github.com/saadkamal/opensky",
-          "homepageUrl": "https://saadkamal.github.io/opensky/",
-          "primaryLanguage": "JavaScript",
-          "stars": 1543,
-          "forks": 274,
-          "openIssues": 47,
-          "licenseName": "MIT License",
-          "tags": [
-            "ai-agent",
-            "chatgpt",
-            "codex",
-            "computer-use",
-            "desktop-agent"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 161,
-          "createdAt": "2026-12-14T22:23:08Z",
-          "pushedAt": "2026-12-16T07:53:21Z"
-        },
         {
           "id": "1464393445",
           "name": "infinitary-apps",
@@ -56,9 +25,9 @@
           "repoUrl": "https://github.com/infinitary-labs/infinitary-apps",
           "homepageUrl": "https://getinfinitary.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1454,
-          "forks": 283,
-          "openIssues": 1132,
+          "stars": 1521,
+          "forks": 298,
+          "openIssues": 1219,
           "licenseName": "MIT License",
           "tags": [
             "agent-orchestration",
@@ -69,9 +38,9 @@
           ],
           "category": "top_pick",
           "categoryLabel": "Top Picks",
-          "curatorScore": 161,
+          "curatorScore": 162,
           "createdAt": "2026-11-19T16:28:22Z",
-          "pushedAt": "2026-12-16T10:47:05Z"
+          "pushedAt": "2026-12-17T04:12:36Z"
         },
         {
           "id": "1479797392",
@@ -87,9 +56,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1566,
+          "stars": 1576,
           "forks": 177,
-          "openIssues": 56,
+          "openIssues": 57,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -102,7 +71,38 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 159,
           "createdAt": "2026-12-01T19:40:17Z",
-          "pushedAt": "2026-12-15T19:43:55Z"
+          "pushedAt": "2026-12-16T17:08:29Z"
+        },
+        {
+          "id": "1497571407",
+          "name": "DeskDive",
+          "fullName": "lymvista/DeskDive",
+          "owner": {
+            "username": "lymvista",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/198450792?v=4",
+            "githubUrl": "https://github.com/lymvista"
+          },
+          "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+          "pitch": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+          "repoUrl": "https://github.com/lymvista/DeskDive",
+          "homepageUrl": "https://lymvista.github.io/DeskDive/",
+          "primaryLanguage": "Rust",
+          "stars": 1336,
+          "forks": 145,
+          "openIssues": 24,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "codex",
+            "computer-use",
+            "computer-use-agent",
+            "deepseek",
+            "desktop-agent"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 156,
+          "createdAt": "2026-12-15T09:45:49Z",
+          "pushedAt": "2026-12-17T02:41:24Z"
         }
       ]
     },
@@ -112,35 +112,35 @@
       "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
       "repos": [
         {
-          "id": "1460814476",
-          "name": "open-artifacts",
-          "fullName": "openartifactsai/open-artifacts",
+          "id": "1493860624",
+          "name": "Plumb",
+          "fullName": "Exploit-Garbage/Plumb",
           "owner": {
-            "username": "openartifactsai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/355910190?v=4",
-            "githubUrl": "https://github.com/openartifactsai"
+            "username": "Exploit-Garbage",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/298631731?v=4",
+            "githubUrl": "https://github.com/Exploit-Garbage"
           },
-          "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-          "pitch": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-          "repoUrl": "https://github.com/openartifactsai/open-artifacts",
-          "homepageUrl": "https://open-artifacts.ai",
-          "primaryLanguage": "TypeScript",
-          "stars": 1650,
-          "forks": 150,
-          "openIssues": 9,
+          "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+          "pitch": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+          "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
+          "homepageUrl": "https://0day-rubbish.com/blog",
+          "primaryLanguage": "Python",
+          "stars": 776,
+          "forks": 272,
+          "openIssues": 2,
           "licenseName": "Apache License 2.0",
           "tags": [
-            "agent-skills",
-            "ai-agents",
-            "artifacts",
-            "claude-artifacts",
-            "claude-code"
+            "0day",
+            "ai-security",
+            "appsec",
+            "autonomous-agents",
+            "codex"
           ],
           "category": "ai_ml",
           "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 158,
-          "createdAt": "2026-11-17T02:25:25Z",
-          "pushedAt": "2026-12-16T09:34:52Z"
+          "curatorScore": 154,
+          "createdAt": "2026-12-12T12:06:44Z",
+          "pushedAt": "2026-12-15T12:12:01Z"
         },
         {
           "id": "1465322684",
@@ -156,9 +156,9 @@
           "repoUrl": "https://github.com/sous-labs/songe",
           "homepageUrl": "https://souslabs.ai/songe",
           "primaryLanguage": "Python",
-          "stars": 1342,
-          "forks": 115,
-          "openIssues": 50,
+          "stars": 1344,
+          "forks": 114,
+          "openIssues": 51,
           "licenseName": "Apache License 2.0",
           "tags": [
             "coding-agents",
@@ -174,37 +174,6 @@
           "pushedAt": "2026-12-15T23:35:11Z"
         },
         {
-          "id": "1493860624",
-          "name": "Plumb",
-          "fullName": "Exploit-Garbage/Plumb",
-          "owner": {
-            "username": "Exploit-Garbage",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/298631731?v=4",
-            "githubUrl": "https://github.com/Exploit-Garbage"
-          },
-          "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-          "pitch": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-          "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
-          "homepageUrl": "https://0day-rubbish.com/blog",
-          "primaryLanguage": "Python",
-          "stars": 737,
-          "forks": 257,
-          "openIssues": 2,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "0day",
-            "ai-security",
-            "appsec",
-            "autonomous-agents",
-            "codex"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 153,
-          "createdAt": "2026-12-12T12:06:44Z",
-          "pushedAt": "2026-12-15T12:12:01Z"
-        },
-        {
           "id": "1465579986",
           "name": "impulse",
           "fullName": "tweak-for-me/impulse",
@@ -217,9 +186,9 @@
           "pitch": "Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.",
           "repoUrl": "https://github.com/tweak-for-me/impulse",
           "primaryLanguage": "Rust",
-          "stars": 1186,
-          "forks": 571,
-          "openIssues": 15,
+          "stars": 1202,
+          "forks": 582,
+          "openIssues": 14,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-trainer",
@@ -229,10 +198,10 @@
             "rust"
           ],
           "category": "ai_ml",
-          "categoryLabel": "Featured",
+          "categoryLabel": "AI & Machine Learning",
           "curatorScore": 153,
           "createdAt": "2026-11-20T15:17:55Z",
-          "pushedAt": "2026-12-15T15:05:46Z"
+          "pushedAt": "2026-12-16T19:44:30Z"
         },
         {
           "id": "1483717271",
@@ -248,9 +217,9 @@
           "repoUrl": "https://github.com/NVlabs/nanolize",
           "homepageUrl": "https://nvlabs.github.io/nanolize/",
           "primaryLanguage": "Python",
-          "stars": 1369,
-          "forks": 80,
-          "openIssues": 20,
+          "stars": 1405,
+          "forks": 82,
+          "openIssues": 26,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-agents",
@@ -266,34 +235,66 @@
           "pushedAt": "2026-12-14T16:38:58Z"
         },
         {
-          "id": "1474216799",
-          "name": "glsl-studies",
-          "fullName": "gokayfem/glsl-studies",
+          "id": "1485352195",
+          "name": "ontology-anything",
+          "fullName": "gogoymh/ontology-anything",
           "owner": {
-            "username": "gokayfem",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/88277926?v=4",
-            "githubUrl": "https://github.com/gokayfem"
+            "username": "gogoymh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
+            "githubUrl": "https://github.com/gogoymh"
           },
-          "description": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-          "pitch": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-          "repoUrl": "https://github.com/gokayfem/glsl-studies",
-          "primaryLanguage": "GLSL",
-          "stars": 1989,
-          "forks": 205,
-          "openIssues": 0,
-          "licenseName": "MIT License",
+          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "repoUrl": "https://github.com/gogoymh/ontology-anything",
+          "homepageUrl": "https://goyodrive.com/",
+          "primaryLanguage": "Rust",
+          "stars": 1101,
+          "forks": 123,
+          "openIssues": 8,
+          "licenseName": "Apache License 2.0",
           "tags": [
-            "computer-graphics",
-            "fragment-shader",
-            "glsl",
-            "procedural-generation",
-            "procedural-materials"
+            "ai-agents",
+            "entity-extraction",
+            "grpc",
+            "information-extraction",
+            "json-ld"
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
           "curatorScore": 152,
-          "createdAt": "2026-11-27T09:15:43Z",
-          "pushedAt": "2026-12-14T11:32:02Z"
+          "createdAt": "2026-12-06T03:33:08Z",
+          "pushedAt": "2026-12-17T03:38:35Z"
+        },
+        {
+          "id": "1473762585",
+          "name": "grad",
+          "fullName": "Gradiated/grad",
+          "owner": {
+            "username": "Gradiated",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/310135902?v=4",
+            "githubUrl": "https://github.com/Gradiated"
+          },
+          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "pitch": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "repoUrl": "https://github.com/Gradiated/grad",
+          "homepageUrl": "https://gradiated.com/docs/training",
+          "primaryLanguage": "Python",
+          "stars": 1341,
+          "forks": 71,
+          "openIssues": 34,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai",
+            "fine-tuning",
+            "llm",
+            "lora",
+            "machine-learning"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 151,
+          "createdAt": "2026-11-26T23:13:51Z",
+          "pushedAt": "2026-12-17T00:40:57Z"
         }
       ]
     },
@@ -316,9 +317,9 @@
           "repoUrl": "https://github.com/Rover1218/PixelPerch",
           "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
           "primaryLanguage": "Rust",
-          "stars": 1309,
-          "forks": 111,
-          "openIssues": 12,
+          "stars": 1397,
+          "forks": 121,
+          "openIssues": 20,
           "licenseName": "MIT License",
           "tags": [
             "customization",
@@ -329,9 +330,9 @@
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 154,
+          "curatorScore": 155,
           "createdAt": "2026-12-07T09:36:26Z",
-          "pushedAt": "2026-12-16T10:01:48Z"
+          "pushedAt": "2026-12-16T18:30:03Z"
         },
         {
           "id": "1465547415",
@@ -346,16 +347,16 @@
           "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
           "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
           "primaryLanguage": "Lean",
-          "stars": 1786,
-          "forks": 606,
-          "openIssues": 680,
+          "stars": 1790,
+          "forks": 607,
+          "openIssues": 953,
           "licenseName": "Apache License 2.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-20T14:47:49Z",
-          "pushedAt": "2026-12-16T10:38:56Z"
+          "pushedAt": "2026-12-17T03:37:26Z"
         },
         {
           "id": "1468767195",
@@ -370,8 +371,8 @@
           "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
           "repoUrl": "https://github.com/zortos293/XSEmu",
           "primaryLanguage": "Rust",
-          "stars": 1693,
-          "forks": 136,
+          "stars": 1692,
+          "forks": 135,
           "openIssues": 75,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
@@ -385,7 +386,7 @@
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-16T04:28:23Z"
+          "pushedAt": "2026-12-16T12:45:31Z"
         }
       ]
     },
@@ -403,14 +404,14 @@
             "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
             "githubUrl": "https://github.com/chanke17"
           },
-          "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
-          "pitch": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+          "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (Swift/C++17, 1.7 MB)｜开源免费纯原生敲键盘猫咪桌宠（macOS·Win·Linux·统信UOS / 2.5D转头 / OBS透明绿幕 / 在线皮肤工坊与插件市场）",
+          "pitch": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (Swift/C++17, 1.7 MB)｜开源免费纯原生敲键盘猫咪桌宠（macOS·Win·Linux·统信UOS / 2.5D转头 / OBS透明绿幕 / 在线皮肤工坊与插件市场）",
           "repoUrl": "https://github.com/chanke17/KuroCat",
           "homepageUrl": "https://kurocat.cc/",
           "primaryLanguage": "C++",
-          "stars": 1167,
-          "forks": 137,
-          "openIssues": 20,
+          "stars": 1170,
+          "forks": 138,
+          "openIssues": 21,
           "licenseName": "MIT License",
           "tags": [
             "bongo-cat",
@@ -423,7 +424,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 154,
           "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-16T08:49:32Z"
+          "pushedAt": "2026-12-17T03:11:59Z"
         },
         {
           "id": "1473835621",
@@ -439,9 +440,9 @@
           "repoUrl": "https://github.com/dazacode/vilauncher",
           "homepageUrl": "https://fluxer.gg/U4KIVqnB",
           "primaryLanguage": "Rust",
-          "stars": 1134,
-          "forks": 109,
-          "openIssues": 1,
+          "stars": 1135,
+          "forks": 110,
+          "openIssues": 7,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "game-tools",
@@ -470,9 +471,9 @@
           "repoUrl": "https://github.com/ShintoKosei/Opusetta",
           "homepageUrl": "https://github.com/Xposed-Modules-Repo/io.github.shintokosei.opusetta",
           "primaryLanguage": "Kotlin",
-          "stars": 1011,
-          "forks": 90,
-          "openIssues": 2,
+          "stars": 1035,
+          "forks": 92,
+          "openIssues": 0,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "android",
@@ -485,7 +486,7 @@
           "categoryLabel": "Web & Fullstack",
           "curatorScore": 150,
           "createdAt": "2026-12-11T22:53:47Z",
-          "pushedAt": "2026-12-15T07:37:37Z"
+          "pushedAt": "2026-12-17T04:07:16Z"
         }
       ]
     },

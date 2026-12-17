@@ -14,64 +14,64 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-12-16)
+## Today's Top 15 Repositories (2026-12-17)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
-- [**saadkamal/opensky**](https://github.com/saadkamal/opensky) — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
-  `JavaScript` · `1.5k stars` · `274 forks` · `MIT` · *#ai-agent #chatgpt #codex*
-
 - [**infinitary-labs/infinitary-apps**](https://github.com/infinitary-labs/infinitary-apps) — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.
-  `TypeScript` · `1.5k stars` · `283 forks` · `MIT` · *#agent-orchestration #ai-agents #claude*
+  `TypeScript` · `1.5k stars` · `298 forks` · `MIT` · *#agent-orchestration #ai-agents #claude*
 
 - [**seeARMS/keystone**](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.
   `Python` · `1.6k stars` · `177 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
 
+- [**lymvista/DeskDive**](https://github.com/lymvista/DeskDive) — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+  `Rust` · `1.3k stars` · `145 forks` · `Apache 2.0` · *#codex #computer-use #computer-use-agent*
+
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
-- [**openartifactsai/open-artifacts**](https://github.com/openartifactsai/open-artifacts) — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
-  `TypeScript` · `1.6k stars` · `150 forks` · `Apache 2.0` · *#agent-skills #ai-agents #artifacts*
+- [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+  `Python` · `776 stars` · `272 forks` · `Apache 2.0` · *#0day #ai-security #appsec*
 
 - [**sous-labs/songe**](https://github.com/sous-labs/songe) — A training engine for your local model, using your idle compute
-  `Python` · `1.3k stars` · `115 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
-
-- [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
-  `Python` · `737 stars` · `257 forks` · `Apache 2.0` · *#0day #ai-security #appsec*
+  `Python` · `1.3k stars` · `114 forks` · `Apache 2.0` · *#coding-agents #distillation #fine-tuning*
 
 - [**tweak-for-me/impulse**](https://github.com/tweak-for-me/impulse) — Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.
-  `Rust` · `1.2k stars` · `571 forks` · `GNU General Public v3.0` · *#game-trainer #gpui #hotkeys*
+  `Rust` · `1.2k stars` · `582 forks` · `GNU General Public v3.0` · *#game-trainer #gpui #hotkeys*
 
 - [**NVlabs/nanolize**](https://github.com/NVlabs/nanolize) — Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD
-  `Python` · `1.4k stars` · `80 forks` · `Apache 2.0` · *#ai-agents #claude-code #codex*
+  `Python` · `1.4k stars` · `82 forks` · `Apache 2.0` · *#ai-agents #claude-code #codex*
 
-- [**gokayfem/glsl-studies**](https://github.com/gokayfem/glsl-studies) — 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.
-  `GLSL` · `2k stars` · `205 forks` · `MIT` · *#computer-graphics #fragment-shader #glsl*
+- [**gogoymh/ontology-anything**](https://github.com/gogoymh/ontology-anything) — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+  `Rust` · `1.1k stars` · `123 forks` · `Apache 2.0` · *#ai-agents #entity-extraction #grpc*
+
+- [**Gradiated/grad**](https://github.com/Gradiated/grad) — Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
+  `Python` · `1.3k stars` · `71 forks` · `MIT` · *#ai #fine-tuning #llm*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
 - [**Rover1218/PixelPerch**](https://github.com/Rover1218/PixelPerch) — A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.
-  `Rust` · `1.3k stars` · `111 forks` · `MIT` · *#customization #desktop-app #direct2d*
+  `Rust` · `1.4k stars` · `121 forks` · `MIT` · *#customization #desktop-app #direct2d*
 
 - [**leanprover-community/riemann-hypothesis**](https://github.com/leanprover-community/riemann-hypothesis) — Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
-  `Lean` · `1.8k stars` · `606 forks` · `Apache 2.0`
+  `Lean` · `1.8k stars` · `607 forks` · `Apache 2.0`
 
 - [**zortos293/XSEmu**](https://github.com/zortos293/XSEmu) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
-  `Rust` · `1.7k stars` · `136 forks` · `GNU General Public v3.0` · *#compatibility-layer #d3d12 #dxil*
+  `Rust` · `1.7k stars` · `135 forks` · `GNU General Public v3.0` · *#compatibility-layer #d3d12 #dxil*
 
 ### Web & Fullstack
 *Modern UI components, web frameworks, and backend services.*
 
-- [**chanke17/KuroCat**](https://github.com/chanke17/KuroCat) — KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
-  `C++` · `1.2k stars` · `137 forks` · `MIT` · *#bongo-cat #bongo-cat-alternative #cpp*
+- [**chanke17/KuroCat**](https://github.com/chanke17/KuroCat) — KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (Swift/C++17, 1.7 MB)｜开源免费纯原生敲键盘猫咪桌宠（macOS·Win·Linux·统信UOS / 2.5D转头 / OBS透明绿幕 / 在线皮肤工坊与插件市场）
+  `C++` · `1.2k stars` · `138 forks` · `MIT` · *#bongo-cat #bongo-cat-alternative #cpp*
 
 - [**dazacode/vilauncher**](https://github.com/dazacode/vilauncher) — VILauncher: install, update and play community game projects. You bring your own game build.
-  `Rust` · `1.1k stars` · `109 forks` · `GNU General Public v3.0` · *#game-tools #gta #launcher*
+  `Rust` · `1.1k stars` · `110 forks` · `GNU General Public v3.0` · *#game-tools #gta #launcher*
 
 - [**ShintoKosei/Opusetta**](https://github.com/ShintoKosei/Opusetta) — LSPosed (API 102) Device Region & Environment Guard Module for Android
-  `Kotlin` · `1k stars` · `90 forks` · `GNU General Public v3.0` · *#android #claude #jetpack-compose*
+  `Kotlin` · `1k stars` · `92 forks` · `GNU General Public v3.0` · *#android #claude #jetpack-compose*
 
 ---
 
@@ -81,7 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
-| **2026 / 12-December** | 16 | [`2026-12-16`](archives/2026/12-December/2026-12-16.md), [`2026-12-15`](archives/2026/12-December/2026-12-15.md), [`2026-12-14`](archives/2026/12-December/2026-12-14.md), [`2026-12-13`](archives/2026/12-December/2026-12-13.md), [`2026-12-12`](archives/2026/12-December/2026-12-12.md) |
+| **2026 / 12-December** | 17 | [`2026-12-17`](archives/2026/12-December/2026-12-17.md), [`2026-12-16`](archives/2026/12-December/2026-12-16.md), [`2026-12-15`](archives/2026/12-December/2026-12-15.md), [`2026-12-14`](archives/2026/12-December/2026-12-14.md), [`2026-12-13`](archives/2026/12-December/2026-12-13.md) |
 | **2026 / 11-November** | 26 | [`2026-11-30`](archives/2026/11-November/2026-11-30.md), [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md) |
 
 ## Evaluation Criteria
