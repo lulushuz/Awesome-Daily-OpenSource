@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-19T03:30:24.242Z",
+  "timestamp": "2026-12-20T03:13:01.441Z",
   "totalCount": 15,
   "categories": [
     {
@@ -25,9 +25,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1608,
-          "forks": 181,
-          "openIssues": 59,
+          "stars": 1616,
+          "forks": 182,
+          "openIssues": 62,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -56,9 +56,9 @@
           "repoUrl": "https://github.com/Rover1218/PixelPerch",
           "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
           "primaryLanguage": "Rust",
-          "stars": 1586,
-          "forks": 147,
-          "openIssues": 40,
+          "stars": 1667,
+          "forks": 151,
+          "openIssues": 15,
           "licenseName": "MIT License",
           "tags": [
             "customization",
@@ -71,46 +71,8 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 158,
           "createdAt": "2026-12-07T09:36:26Z",
-          "pushedAt": "2026-12-18T09:53:59Z"
+          "pushedAt": "2026-12-19T15:23:28Z"
         },
-        {
-          "id": "1485352195",
-          "name": "ontology-anything",
-          "fullName": "gogoymh/ontology-anything",
-          "owner": {
-            "username": "gogoymh",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
-            "githubUrl": "https://github.com/gogoymh"
-          },
-          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-          "repoUrl": "https://github.com/gogoymh/ontology-anything",
-          "homepageUrl": "https://goyodrive.com/",
-          "primaryLanguage": "Rust",
-          "stars": 1259,
-          "forks": 142,
-          "openIssues": 9,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "ai-agents",
-            "entity-extraction",
-            "grpc",
-            "information-extraction",
-            "json-ld"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 155,
-          "createdAt": "2026-12-06T03:33:08Z",
-          "pushedAt": "2026-12-18T19:16:27Z"
-        }
-      ]
-    },
-    {
-      "id": "ai_ml",
-      "title": "AI & Machine Learning",
-      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
-      "repos": [
         {
           "id": "1493860624",
           "name": "Plumb",
@@ -125,8 +87,8 @@
           "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
           "homepageUrl": "https://0day-rubbish.com/blog",
           "primaryLanguage": "Python",
-          "stars": 854,
-          "forks": 291,
+          "stars": 871,
+          "forks": 292,
           "openIssues": 2,
           "licenseName": "Apache License 2.0",
           "tags": [
@@ -136,41 +98,80 @@
             "appsec",
             "autonomous-agents"
           ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 155,
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 156,
           "createdAt": "2026-12-12T12:06:44Z",
           "pushedAt": "2026-12-17T16:19:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1485352195",
+          "name": "ontology-anything",
+          "fullName": "gogoymh/ontology-anything",
+          "owner": {
+            "username": "gogoymh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
+            "githubUrl": "https://github.com/gogoymh"
+          },
+          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "repoUrl": "https://github.com/gogoymh/ontology-anything",
+          "homepageUrl": "https://goyodrive.com/",
+          "primaryLanguage": "Rust",
+          "stars": 1353,
+          "forks": 151,
+          "openIssues": 10,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "entity-extraction",
+            "grpc",
+            "information-extraction",
+            "json-ld"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 156,
+          "createdAt": "2026-12-06T03:33:08Z",
+          "pushedAt": "2026-12-20T01:27:15Z"
         },
         {
-          "id": "1465579986",
-          "name": "impulse",
-          "fullName": "tweak-for-me/impulse",
+          "id": "1502548912",
+          "name": "bob",
+          "fullName": "Bndrwe/bob",
           "owner": {
-            "username": "tweak-for-me",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/357396830?v=4",
-            "githubUrl": "https://github.com/tweak-for-me"
+            "username": "Bndrwe",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/208378793?v=4",
+            "githubUrl": "https://github.com/Bndrwe"
           },
-          "description": "Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.",
-          "pitch": "Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.",
-          "repoUrl": "https://github.com/tweak-for-me/impulse",
-          "primaryLanguage": "Rust",
-          "stars": 1271,
-          "forks": 668,
-          "openIssues": 12,
-          "licenseName": "GNU General Public License v3.0",
+          "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+          "pitch": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+          "repoUrl": "https://github.com/Bndrwe/bob",
+          "homepageUrl": "https://github.com/bndrwe/bob/releases/latest",
+          "primaryLanguage": "Python",
+          "stars": 1339,
+          "forks": 123,
+          "openIssues": 6,
+          "licenseName": "MIT License",
           "tags": [
-            "game-trainer",
-            "gpui",
-            "hotkeys",
-            "overlay",
-            "rust"
+            "3d",
+            "agents",
+            "ai-agents",
+            "cad",
+            "llm-tools"
           ],
           "category": "ai_ml",
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 155,
-          "createdAt": "2026-11-20T15:17:55Z",
-          "pushedAt": "2026-12-18T18:22:15Z"
+          "createdAt": "2026-12-18T20:56:48Z",
+          "pushedAt": "2026-12-20T02:33:11Z"
         },
         {
           "id": "1483717271",
@@ -181,14 +182,14 @@
             "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
             "githubUrl": "https://github.com/NVlabs"
           },
-          "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-          "pitch": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+          "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+          "pitch": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
           "repoUrl": "https://github.com/NVlabs/nanolize",
           "homepageUrl": "https://nvlabs.github.io/nanolize/",
           "primaryLanguage": "Python",
-          "stars": 1485,
-          "forks": 89,
-          "openIssues": 26,
+          "stars": 1520,
+          "forks": 91,
+          "openIssues": 29,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-agents",
@@ -201,38 +202,38 @@
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 154,
           "createdAt": "2026-12-04T16:03:58Z",
-          "pushedAt": "2026-12-18T20:06:48Z"
+          "pushedAt": "2026-12-19T10:39:24Z"
         },
         {
-          "id": "1465322684",
-          "name": "songe",
-          "fullName": "sous-labs/songe",
+          "id": "1473762585",
+          "name": "grad",
+          "fullName": "Gradiated/grad",
           "owner": {
-            "username": "sous-labs",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/355131544?v=4",
-            "githubUrl": "https://github.com/sous-labs"
+            "username": "Gradiated",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/310135902?v=4",
+            "githubUrl": "https://github.com/Gradiated"
           },
-          "description": "A training engine for your local model, using your idle compute",
-          "pitch": "A training engine for your local model, using your idle compute",
-          "repoUrl": "https://github.com/sous-labs/songe",
-          "homepageUrl": "https://souslabs.ai/songe",
+          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "pitch": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "repoUrl": "https://github.com/Gradiated/grad",
+          "homepageUrl": "https://gradiated.com/docs/training",
           "primaryLanguage": "Python",
-          "stars": 1353,
-          "forks": 114,
-          "openIssues": 55,
-          "licenseName": "Apache License 2.0",
+          "stars": 1510,
+          "forks": 88,
+          "openIssues": 36,
+          "licenseName": "MIT License",
           "tags": [
-            "coding-agents",
-            "distillation",
+            "ai",
             "fine-tuning",
             "llm",
-            "local-llm"
+            "lora",
+            "machine-learning"
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
           "curatorScore": 154,
-          "createdAt": "2026-11-20T11:01:20Z",
-          "pushedAt": "2026-12-18T22:33:05Z"
+          "createdAt": "2026-11-26T23:13:51Z",
+          "pushedAt": "2026-12-20T03:05:56Z"
         },
         {
           "id": "1473781940",
@@ -264,37 +265,6 @@
           "curatorScore": 154,
           "createdAt": "2026-11-26T23:46:06Z",
           "pushedAt": "2026-12-18T18:45:38Z"
-        },
-        {
-          "id": "1473762585",
-          "name": "grad",
-          "fullName": "Gradiated/grad",
-          "owner": {
-            "username": "Gradiated",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/310135902?v=4",
-            "githubUrl": "https://github.com/Gradiated"
-          },
-          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-          "pitch": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-          "repoUrl": "https://github.com/Gradiated/grad",
-          "homepageUrl": "https://gradiated.com/docs/training",
-          "primaryLanguage": "Python",
-          "stars": 1494,
-          "forks": 84,
-          "openIssues": 33,
-          "licenseName": "MIT License",
-          "tags": [
-            "ai",
-            "fine-tuning",
-            "llm",
-            "lora",
-            "machine-learning"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 153,
-          "createdAt": "2026-11-26T23:13:51Z",
-          "pushedAt": "2026-12-19T01:59:01Z"
         }
       ]
     },
@@ -303,30 +273,6 @@
       "title": "DevTools & Systems",
       "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
       "repos": [
-        {
-          "id": "1465547415",
-          "name": "riemann-hypothesis",
-          "fullName": "leanprover-community/riemann-hypothesis",
-          "owner": {
-            "username": "leanprover-community",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/41703605?v=4",
-            "githubUrl": "https://github.com/leanprover-community"
-          },
-          "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
-          "pitch": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
-          "repoUrl": "https://github.com/leanprover-community/riemann-hypothesis",
-          "primaryLanguage": "Lean",
-          "stars": 1797,
-          "forks": 609,
-          "openIssues": 1250,
-          "licenseName": "Apache License 2.0",
-          "tags": [],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 148,
-          "createdAt": "2026-11-20T14:47:49Z",
-          "pushedAt": "2026-12-18T12:29:28Z"
-        },
         {
           "id": "1468767195",
           "name": "XSEmu",
@@ -341,8 +287,8 @@
           "repoUrl": "https://github.com/zortos293/XSEmu",
           "primaryLanguage": "Rust",
           "stars": 1694,
-          "forks": 134,
-          "openIssues": 76,
+          "forks": 136,
+          "openIssues": 79,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "compatibility-layer",
@@ -355,7 +301,7 @@
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-18T09:42:08Z"
+          "pushedAt": "2026-12-19T07:48:59Z"
         },
         {
           "id": "1473511530",
@@ -371,16 +317,45 @@
           "repoUrl": "https://github.com/kukuvm/kuku-remote",
           "homepageUrl": "https://remote.kukuvm.com",
           "primaryLanguage": "Rust",
-          "stars": 1047,
-          "forks": 124,
+          "stars": 1212,
+          "forks": 147,
           "openIssues": 6,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 142,
+          "curatorScore": 145,
           "createdAt": "2026-11-26T18:04:34Z",
-          "pushedAt": "2026-12-18T17:05:07Z"
+          "pushedAt": "2026-12-19T20:34:54Z"
+        },
+        {
+          "id": "1472914762",
+          "name": "Cabbird",
+          "fullName": "CabbirdAP/Cabbird",
+          "owner": {
+            "username": "CabbirdAP",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/361463358?v=4",
+            "githubUrl": "https://github.com/CabbirdAP"
+          },
+          "description": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+          "pitch": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+          "repoUrl": "https://github.com/CabbirdAP/Cabbird",
+          "homepageUrl": "https://cabbird.com",
+          "primaryLanguage": "C++",
+          "stars": 1125,
+          "forks": 166,
+          "openIssues": 119,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "azur-promilia",
+            "azurpromilia",
+            "unity"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 141,
+          "createdAt": "2026-11-26T09:03:30Z",
+          "pushedAt": "2026-12-19T16:42:44Z"
         }
       ]
     },
@@ -403,7 +378,7 @@
           "repoUrl": "https://github.com/chanke17/KuroCat",
           "homepageUrl": "https://kurocat.cc/",
           "primaryLanguage": "C++",
-          "stars": 1187,
+          "stars": 1188,
           "forks": 139,
           "openIssues": 13,
           "licenseName": "MIT License",
@@ -421,6 +396,37 @@
           "pushedAt": "2026-12-19T02:24:42Z"
         },
         {
+          "id": "1473835621",
+          "name": "vilauncher",
+          "fullName": "dazacode/vilauncher",
+          "owner": {
+            "username": "dazacode",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
+            "githubUrl": "https://github.com/dazacode"
+          },
+          "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "pitch": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "repoUrl": "https://github.com/dazacode/vilauncher",
+          "homepageUrl": "https://fluxer.gg/U4KIVqnB",
+          "primaryLanguage": "Rust",
+          "stars": 1148,
+          "forks": 114,
+          "openIssues": 5,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "game-tools",
+            "gta",
+            "launcher",
+            "rockstar",
+            "rockstar-games"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 152,
+          "createdAt": "2026-11-27T01:11:31Z",
+          "pushedAt": "2026-12-19T07:05:25Z"
+        },
+        {
           "id": "1493270971",
           "name": "Opusetta",
           "fullName": "ShintoKosei/Opusetta",
@@ -434,9 +440,9 @@
           "repoUrl": "https://github.com/ShintoKosei/Opusetta",
           "homepageUrl": "https://github.com/Xposed-Modules-Repo/io.github.shintokosei.opusetta",
           "primaryLanguage": "Kotlin",
-          "stars": 1073,
-          "forks": 96,
-          "openIssues": 0,
+          "stars": 1087,
+          "forks": 98,
+          "openIssues": 2,
           "licenseName": "GNU General Public License v3.0",
           "tags": [
             "android",
@@ -452,35 +458,35 @@
           "pushedAt": "2026-12-17T04:07:16Z"
         },
         {
-          "id": "1477542128",
-          "name": "img-auto-parallax",
-          "fullName": "made-in-common/img-auto-parallax",
+          "id": "1469678325",
+          "name": "ohmwork",
+          "fullName": "linjiejim/ohmwork",
           "owner": {
-            "username": "made-in-common",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/359246012?v=4",
-            "githubUrl": "https://github.com/made-in-common"
+            "username": "linjiejim",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/18286145?v=4",
+            "githubUrl": "https://github.com/linjiejim"
           },
-          "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-          "pitch": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-          "repoUrl": "https://github.com/made-in-common/img-auto-parallax",
-          "homepageUrl": "https://img-auto-parallax.vercel.app",
+          "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+          "pitch": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+          "repoUrl": "https://github.com/linjiejim/ohmwork",
+          "homepageUrl": "https://ohmwork.linjiejim.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1163,
-          "forks": 55,
-          "openIssues": 0,
+          "stars": 1753,
+          "forks": 171,
+          "openIssues": 4,
           "licenseName": "MIT License",
           "tags": [
-            "depth-estimation",
-            "photo-gallery",
-            "vgpu",
-            "webcomponents",
-            "webgl"
+            "education",
+            "electronics",
+            "learning",
+            "mdx",
+            "react"
           ],
           "category": "web_fullstack",
-          "categoryLabel": "Web & Fullstack",
-          "curatorScore": 148,
-          "createdAt": "2026-11-30T07:59:14Z",
-          "pushedAt": "2026-12-17T05:13:25Z"
+          "categoryLabel": "Featured",
+          "curatorScore": 150,
+          "createdAt": "2026-11-24T05:08:10Z",
+          "pushedAt": "2026-12-20T02:02:55Z"
         }
       ]
     },

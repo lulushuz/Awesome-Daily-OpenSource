@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-20",
+  "year": "2026",
+  "month": "12",
+  "monthName": "December",
+  "timestamp": "2026-12-20T03:13:01.441Z",
+  "totalCount": 15,
+  "categories": [
+    {
+      "id": "top_pick",
+      "title": "Top Picks",
+      "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
+      "repos": [
+        {
+          "id": "1479797392",
+          "name": "keystone",
+          "fullName": "seeARMS/keystone",
+          "owner": {
+            "username": "seeARMS",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/3957773?v=4",
+            "githubUrl": "https://github.com/seeARMS"
+          },
+          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+          "pitch": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+          "repoUrl": "https://github.com/seeARMS/keystone",
+          "homepageUrl": "https://keystone.armstr.ng",
+          "primaryLanguage": "Python",
+          "stars": 1616,
+          "forks": 182,
+          "openIssues": 62,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-key",
+            "ai-port",
+            "computer-vision",
+            "face-recognition",
+            "home-assistant"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 159,
+          "createdAt": "2026-12-01T19:40:17Z",
+          "pushedAt": "2026-12-18T18:50:36Z"
+        },
+        {
+          "id": "1486826869",
+          "name": "PixelPerch",
+          "fullName": "Rover1218/PixelPerch",
+          "owner": {
+            "username": "Rover1218",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/86872566?v=4",
+            "githubUrl": "https://github.com/Rover1218"
+          },
+          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "pitch": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "repoUrl": "https://github.com/Rover1218/PixelPerch",
+          "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
+          "primaryLanguage": "Rust",
+          "stars": 1667,
+          "forks": 151,
+          "openIssues": 15,
+          "licenseName": "MIT License",
+          "tags": [
+            "customization",
+            "desktop-app",
+            "direct2d",
+            "dock",
+            "dynamic-island"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 158,
+          "createdAt": "2026-12-07T09:36:26Z",
+          "pushedAt": "2026-12-19T15:23:28Z"
+        },
+        {
+          "id": "1493860624",
+          "name": "Plumb",
+          "fullName": "Exploit-Garbage/Plumb",
+          "owner": {
+            "username": "Exploit-Garbage",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/298631731?v=4",
+            "githubUrl": "https://github.com/Exploit-Garbage"
+          },
+          "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+          "pitch": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+          "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
+          "homepageUrl": "https://0day-rubbish.com/blog",
+          "primaryLanguage": "Python",
+          "stars": 871,
+          "forks": 292,
+          "openIssues": 2,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "0day",
+            "ai-penetration-testing",
+            "ai-security",
+            "appsec",
+            "autonomous-agents"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 156,
+          "createdAt": "2026-12-12T12:06:44Z",
+          "pushedAt": "2026-12-17T16:19:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1485352195",
+          "name": "ontology-anything",
+          "fullName": "gogoymh/ontology-anything",
+          "owner": {
+            "username": "gogoymh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
+            "githubUrl": "https://github.com/gogoymh"
+          },
+          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "repoUrl": "https://github.com/gogoymh/ontology-anything",
+          "homepageUrl": "https://goyodrive.com/",
+          "primaryLanguage": "Rust",
+          "stars": 1353,
+          "forks": 151,
+          "openIssues": 10,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "entity-extraction",
+            "grpc",
+            "information-extraction",
+            "json-ld"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 156,
+          "createdAt": "2026-12-06T03:33:08Z",
+          "pushedAt": "2026-12-20T01:27:15Z"
+        },
+        {
+          "id": "1502548912",
+          "name": "bob",
+          "fullName": "Bndrwe/bob",
+          "owner": {
+            "username": "Bndrwe",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/208378793?v=4",
+            "githubUrl": "https://github.com/Bndrwe"
+          },
+          "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+          "pitch": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+          "repoUrl": "https://github.com/Bndrwe/bob",
+          "homepageUrl": "https://github.com/bndrwe/bob/releases/latest",
+          "primaryLanguage": "Python",
+          "stars": 1339,
+          "forks": 123,
+          "openIssues": 6,
+          "licenseName": "MIT License",
+          "tags": [
+            "3d",
+            "agents",
+            "ai-agents",
+            "cad",
+            "llm-tools"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 155,
+          "createdAt": "2026-12-18T20:56:48Z",
+          "pushedAt": "2026-12-20T02:33:11Z"
+        },
+        {
+          "id": "1483717271",
+          "name": "nanolize",
+          "fullName": "NVlabs/nanolize",
+          "owner": {
+            "username": "NVlabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
+            "githubUrl": "https://github.com/NVlabs"
+          },
+          "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+          "pitch": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+          "repoUrl": "https://github.com/NVlabs/nanolize",
+          "homepageUrl": "https://nvlabs.github.io/nanolize/",
+          "primaryLanguage": "Python",
+          "stars": 1520,
+          "forks": 91,
+          "openIssues": 29,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 154,
+          "createdAt": "2026-12-04T16:03:58Z",
+          "pushedAt": "2026-12-19T10:39:24Z"
+        },
+        {
+          "id": "1473762585",
+          "name": "grad",
+          "fullName": "Gradiated/grad",
+          "owner": {
+            "username": "Gradiated",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/310135902?v=4",
+            "githubUrl": "https://github.com/Gradiated"
+          },
+          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "pitch": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "repoUrl": "https://github.com/Gradiated/grad",
+          "homepageUrl": "https://gradiated.com/docs/training",
+          "primaryLanguage": "Python",
+          "stars": 1510,
+          "forks": 88,
+          "openIssues": 36,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai",
+            "fine-tuning",
+            "llm",
+            "lora",
+            "machine-learning"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 154,
+          "createdAt": "2026-11-26T23:13:51Z",
+          "pushedAt": "2026-12-20T03:05:56Z"
+        },
+        {
+          "id": "1473781940",
+          "name": "clara",
+          "fullName": "sherwinvishesh/clara",
+          "owner": {
+            "username": "sherwinvishesh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/60791187?v=4",
+            "githubUrl": "https://github.com/sherwinvishesh"
+          },
+          "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "pitch": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+          "repoUrl": "https://github.com/sherwinvishesh/clara",
+          "homepageUrl": "https://sherwinvishesh.github.io/clara/",
+          "primaryLanguage": "TypeScript",
+          "stars": 1067,
+          "forks": 165,
+          "openIssues": 5,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "agile",
+            "ai-agents",
+            "claude-code",
+            "cli",
+            "codex"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 154,
+          "createdAt": "2026-11-26T23:46:06Z",
+          "pushedAt": "2026-12-18T18:45:38Z"
+        }
+      ]
+    },
+    {
+      "id": "devtools_cli",
+      "title": "DevTools & Systems",
+      "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
+      "repos": [
+        {
+          "id": "1468767195",
+          "name": "XSEmu",
+          "fullName": "zortos293/XSEmu",
+          "owner": {
+            "username": "zortos293",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/65777760?v=4",
+            "githubUrl": "https://github.com/zortos293"
+          },
+          "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+          "repoUrl": "https://github.com/zortos293/XSEmu",
+          "primaryLanguage": "Rust",
+          "stars": 1694,
+          "forks": 136,
+          "openIssues": 79,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "compatibility-layer",
+            "d3d12",
+            "dxil",
+            "emulator",
+            "gdk"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 148,
+          "createdAt": "2026-11-23T12:57:17Z",
+          "pushedAt": "2026-12-19T07:48:59Z"
+        },
+        {
+          "id": "1473511530",
+          "name": "kuku-remote",
+          "fullName": "kukuvm/kuku-remote",
+          "owner": {
+            "username": "kukuvm",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/361665995?v=4",
+            "githubUrl": "https://github.com/kukuvm"
+          },
+          "description": "KuKu Remote — Open code. Your nodes. Smooth control.",
+          "pitch": "KuKu Remote — Open code. Your nodes. Smooth control.",
+          "repoUrl": "https://github.com/kukuvm/kuku-remote",
+          "homepageUrl": "https://remote.kukuvm.com",
+          "primaryLanguage": "Rust",
+          "stars": 1212,
+          "forks": 147,
+          "openIssues": 6,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 145,
+          "createdAt": "2026-11-26T18:04:34Z",
+          "pushedAt": "2026-12-19T20:34:54Z"
+        },
+        {
+          "id": "1472914762",
+          "name": "Cabbird",
+          "fullName": "CabbirdAP/Cabbird",
+          "owner": {
+            "username": "CabbirdAP",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/361463358?v=4",
+            "githubUrl": "https://github.com/CabbirdAP"
+          },
+          "description": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+          "pitch": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+          "repoUrl": "https://github.com/CabbirdAP/Cabbird",
+          "homepageUrl": "https://cabbird.com",
+          "primaryLanguage": "C++",
+          "stars": 1125,
+          "forks": 166,
+          "openIssues": 119,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "azur-promilia",
+            "azurpromilia",
+            "unity"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 141,
+          "createdAt": "2026-11-26T09:03:30Z",
+          "pushedAt": "2026-12-19T16:42:44Z"
+        }
+      ]
+    },
+    {
+      "id": "web_fullstack",
+      "title": "Web & Fullstack",
+      "description": "Modern UI components, web frameworks, and backend services.",
+      "repos": [
+        {
+          "id": "1468140561",
+          "name": "KuroCat",
+          "fullName": "chanke17/KuroCat",
+          "owner": {
+            "username": "chanke17",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
+            "githubUrl": "https://github.com/chanke17"
+          },
+          "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
+          "pitch": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
+          "repoUrl": "https://github.com/chanke17/KuroCat",
+          "homepageUrl": "https://kurocat.cc/",
+          "primaryLanguage": "C++",
+          "stars": 1188,
+          "forks": 139,
+          "openIssues": 13,
+          "licenseName": "MIT License",
+          "tags": [
+            "bongo-cat",
+            "bongo-cat-alternative",
+            "cpp",
+            "desktop-companion",
+            "desktop-pet"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 154,
+          "createdAt": "2026-11-23T01:06:18Z",
+          "pushedAt": "2026-12-19T02:24:42Z"
+        },
+        {
+          "id": "1473835621",
+          "name": "vilauncher",
+          "fullName": "dazacode/vilauncher",
+          "owner": {
+            "username": "dazacode",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
+            "githubUrl": "https://github.com/dazacode"
+          },
+          "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "pitch": "VILauncher: install, update and play community game projects. You bring your own game build.",
+          "repoUrl": "https://github.com/dazacode/vilauncher",
+          "homepageUrl": "https://fluxer.gg/U4KIVqnB",
+          "primaryLanguage": "Rust",
+          "stars": 1148,
+          "forks": 114,
+          "openIssues": 5,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "game-tools",
+            "gta",
+            "launcher",
+            "rockstar",
+            "rockstar-games"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 152,
+          "createdAt": "2026-11-27T01:11:31Z",
+          "pushedAt": "2026-12-19T07:05:25Z"
+        },
+        {
+          "id": "1493270971",
+          "name": "Opusetta",
+          "fullName": "ShintoKosei/Opusetta",
+          "owner": {
+            "username": "ShintoKosei",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/67397639?v=4",
+            "githubUrl": "https://github.com/ShintoKosei"
+          },
+          "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+          "pitch": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+          "repoUrl": "https://github.com/ShintoKosei/Opusetta",
+          "homepageUrl": "https://github.com/Xposed-Modules-Repo/io.github.shintokosei.opusetta",
+          "primaryLanguage": "Kotlin",
+          "stars": 1087,
+          "forks": 98,
+          "openIssues": 2,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "android",
+            "claude",
+            "jetpack-compose",
+            "kotlin",
+            "libxposed"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 151,
+          "createdAt": "2026-12-11T22:53:47Z",
+          "pushedAt": "2026-12-17T04:07:16Z"
+        },
+        {
+          "id": "1469678325",
+          "name": "ohmwork",
+          "fullName": "linjiejim/ohmwork",
+          "owner": {
+            "username": "linjiejim",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/18286145?v=4",
+            "githubUrl": "https://github.com/linjiejim"
+          },
+          "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+          "pitch": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+          "repoUrl": "https://github.com/linjiejim/ohmwork",
+          "homepageUrl": "https://ohmwork.linjiejim.com",
+          "primaryLanguage": "TypeScript",
+          "stars": 1753,
+          "forks": 171,
+          "openIssues": 4,
+          "licenseName": "MIT License",
+          "tags": [
+            "education",
+            "electronics",
+            "learning",
+            "mdx",
+            "react"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Featured",
+          "curatorScore": 150,
+          "createdAt": "2026-11-24T05:08:10Z",
+          "pushedAt": "2026-12-20T02:02:55Z"
+        }
+      ]
+    },
+    {
+      "id": "hidden_gem",
+      "title": "Hidden Gems",
+      "description": "Early-stage repos (< 250 stars) with exceptional engineering and novelty.",
+      "repos": []
+    }
+  ]
+}
