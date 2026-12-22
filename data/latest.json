@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-21T03:35:15.501Z",
+  "timestamp": "2026-12-22T05:08:22.810Z",
   "totalCount": 15,
   "categories": [
     {
@@ -11,6 +11,68 @@
       "title": "Top Picks",
       "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
       "repos": [
+        {
+          "id": "1486826869",
+          "name": "PixelPerch",
+          "fullName": "Rover1218/PixelPerch",
+          "owner": {
+            "username": "Rover1218",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/86872566?v=4",
+            "githubUrl": "https://github.com/Rover1218"
+          },
+          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "pitch": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+          "repoUrl": "https://github.com/Rover1218/PixelPerch",
+          "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
+          "primaryLanguage": "Rust",
+          "stars": 1908,
+          "forks": 174,
+          "openIssues": 12,
+          "licenseName": "MIT License",
+          "tags": [
+            "arm64",
+            "customization",
+            "desktop-app",
+            "direct2d",
+            "dock"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 161,
+          "createdAt": "2026-12-07T09:36:26Z",
+          "pushedAt": "2026-12-22T04:47:27Z"
+        },
+        {
+          "id": "1485352195",
+          "name": "ontology-anything",
+          "fullName": "gogoymh/ontology-anything",
+          "owner": {
+            "username": "gogoymh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
+            "githubUrl": "https://github.com/gogoymh"
+          },
+          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "repoUrl": "https://github.com/gogoymh/ontology-anything",
+          "homepageUrl": "https://goyodrive.com/",
+          "primaryLanguage": "Rust",
+          "stars": 1757,
+          "forks": 195,
+          "openIssues": 5,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "entity-extraction",
+            "grpc",
+            "information-extraction",
+            "json-ld"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 161,
+          "createdAt": "2026-12-06T03:33:08Z",
+          "pushedAt": "2026-12-22T02:02:57Z"
+        },
         {
           "id": "1483794163",
           "name": "formal-papers",
@@ -25,8 +87,8 @@
           "repoUrl": "https://github.com/google-deepmind/formal-papers",
           "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
           "primaryLanguage": "Lean",
-          "stars": 1677,
-          "forks": 204,
+          "stars": 1685,
+          "forks": 205,
           "openIssues": 28,
           "licenseName": "Apache License 2.0",
           "tags": [
@@ -40,69 +102,7 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 160,
           "createdAt": "2026-12-04T17:14:54Z",
-          "pushedAt": "2026-12-20T22:54:14Z"
-        },
-        {
-          "id": "1489138749",
-          "name": "tern",
-          "fullName": "stencil-hq/tern",
-          "owner": {
-            "username": "stencil-hq",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/290938359?v=4",
-            "githubUrl": "https://github.com/stencil-hq"
-          },
-          "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-          "pitch": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-          "repoUrl": "https://github.com/stencil-hq/tern",
-          "homepageUrl": "https://stencil.so/tern",
-          "primaryLanguage": "Rust",
-          "stars": 1772,
-          "forks": 156,
-          "openIssues": 90,
-          "licenseName": "MIT License",
-          "tags": [
-            "ai-agents",
-            "cross-platform",
-            "developer-tools",
-            "gpu-rendering",
-            "remote-terminal"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 159,
-          "createdAt": "2026-12-08T23:15:03Z",
-          "pushedAt": "2026-12-21T03:24:14Z"
-        },
-        {
-          "id": "1486826869",
-          "name": "PixelPerch",
-          "fullName": "Rover1218/PixelPerch",
-          "owner": {
-            "username": "Rover1218",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/86872566?v=4",
-            "githubUrl": "https://github.com/Rover1218"
-          },
-          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-          "pitch": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-          "repoUrl": "https://github.com/Rover1218/PixelPerch",
-          "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
-          "primaryLanguage": "Rust",
-          "stars": 1752,
-          "forks": 160,
-          "openIssues": 21,
-          "licenseName": "MIT License",
-          "tags": [
-            "customization",
-            "desktop-app",
-            "direct2d",
-            "dock",
-            "dynamic-island"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 159,
-          "createdAt": "2026-12-07T09:36:26Z",
-          "pushedAt": "2026-12-19T15:23:28Z"
+          "pushedAt": "2026-12-21T22:18:33Z"
         }
       ]
     },
@@ -125,9 +125,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1630,
-          "forks": 185,
-          "openIssues": 68,
+          "stars": 1641,
+          "forks": 187,
+          "openIssues": 70,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -140,38 +140,7 @@
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 159,
           "createdAt": "2026-12-01T19:40:17Z",
-          "pushedAt": "2026-12-21T02:57:04Z"
-        },
-        {
-          "id": "1485352195",
-          "name": "ontology-anything",
-          "fullName": "gogoymh/ontology-anything",
-          "owner": {
-            "username": "gogoymh",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
-            "githubUrl": "https://github.com/gogoymh"
-          },
-          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-          "repoUrl": "https://github.com/gogoymh/ontology-anything",
-          "homepageUrl": "https://goyodrive.com/",
-          "primaryLanguage": "Rust",
-          "stars": 1614,
-          "forks": 172,
-          "openIssues": 10,
-          "licenseName": "Apache License 2.0",
-          "tags": [
-            "ai-agents",
-            "entity-extraction",
-            "grpc",
-            "information-extraction",
-            "json-ld"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 159,
-          "createdAt": "2026-12-06T03:33:08Z",
-          "pushedAt": "2026-12-21T03:12:37Z"
+          "pushedAt": "2026-12-21T20:30:38Z"
         },
         {
           "id": "1493860624",
@@ -187,8 +156,8 @@
           "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
           "homepageUrl": "https://0day-rubbish.com/blog",
           "primaryLanguage": "Python",
-          "stars": 882,
-          "forks": 295,
+          "stars": 892,
+          "forks": 299,
           "openIssues": 0,
           "licenseName": "Apache License 2.0",
           "tags": [
@@ -218,8 +187,8 @@
           "repoUrl": "https://github.com/NVlabs/nanolize",
           "homepageUrl": "https://nvlabs.github.io/nanolize/",
           "primaryLanguage": "Python",
-          "stars": 1558,
-          "forks": 98,
+          "stars": 1591,
+          "forks": 100,
           "openIssues": 30,
           "licenseName": "Apache License 2.0",
           "tags": [
@@ -230,10 +199,10 @@
             "llm"
           ],
           "category": "ai_ml",
-          "categoryLabel": "Featured",
+          "categoryLabel": "AI & Machine Learning",
           "curatorScore": 155,
           "createdAt": "2026-12-04T16:03:58Z",
-          "pushedAt": "2026-12-20T04:50:53Z"
+          "pushedAt": "2026-12-22T03:53:42Z"
         },
         {
           "id": "1473762585",
@@ -249,9 +218,9 @@
           "repoUrl": "https://github.com/Gradiated/grad",
           "homepageUrl": "https://gradiated.com/docs/training",
           "primaryLanguage": "Python",
-          "stars": 1541,
-          "forks": 91,
-          "openIssues": 39,
+          "stars": 1578,
+          "forks": 97,
+          "openIssues": 37,
           "licenseName": "MIT License",
           "tags": [
             "ai",
@@ -262,40 +231,71 @@
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
-          "curatorScore": 154,
+          "curatorScore": 155,
           "createdAt": "2026-11-26T23:13:51Z",
-          "pushedAt": "2026-12-21T00:54:36Z"
+          "pushedAt": "2026-12-22T03:51:12Z"
         },
         {
-          "id": "1500150563",
-          "name": "divemakeup",
-          "fullName": "web-casa/divemakeup",
+          "id": "1498891528",
+          "name": "MacOverseas",
+          "fullName": "yushu-ing/MacOverseas",
           "owner": {
-            "username": "web-casa",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/263680607?v=4",
-            "githubUrl": "https://github.com/web-casa"
+            "username": "yushu-ing",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/362967112?v=4",
+            "githubUrl": "https://github.com/yushu-ing"
           },
-          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-          "pitch": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-          "repoUrl": "https://github.com/web-casa/divemakeup",
-          "homepageUrl": "https://dive.makeup",
-          "primaryLanguage": "Go",
-          "stars": 1200,
-          "forks": 83,
-          "openIssues": 3,
-          "licenseName": "Apache License 2.0",
+          "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+          "pitch": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+          "repoUrl": "https://github.com/yushu-ing/MacOverseas",
+          "homepageUrl": "https://yushu-ing.github.io/MacOverseas/",
+          "primaryLanguage": "Swift",
+          "stars": 1305,
+          "forks": 101,
+          "openIssues": 4,
+          "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "ai-agent",
-            "byok",
-            "computer-use",
-            "computer-use-agent",
-            "desktop-agent"
+            "appkit",
+            "apple-intelligence",
+            "apple-maps",
+            "apple-news",
+            "apple-silicon"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 153,
+          "createdAt": "2026-12-16T07:40:07Z",
+          "pushedAt": "2026-12-22T02:42:46Z"
+        },
+        {
+          "id": "1496357476",
+          "name": "rustyard",
+          "fullName": "rustyardorg/rustyard",
+          "owner": {
+            "username": "rustyardorg",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/368971516?v=4",
+            "githubUrl": "https://github.com/rustyardorg"
+          },
+          "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+          "pitch": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+          "repoUrl": "https://github.com/rustyardorg/rustyard",
+          "homepageUrl": "https://rustyard.store/",
+          "primaryLanguage": "Rust",
+          "stars": 1104,
+          "forks": 93,
+          "openIssues": 19,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agents",
+            "app-store",
+            "cli",
+            "cross-platform",
+            "desktop-app"
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
           "curatorScore": 151,
-          "createdAt": "2026-12-17T04:27:51Z",
-          "pushedAt": "2026-12-21T02:34:49Z"
+          "createdAt": "2026-12-14T13:17:13Z",
+          "pushedAt": "2026-12-22T02:45:16Z"
         }
       ]
     },
@@ -317,7 +317,7 @@
           "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
           "repoUrl": "https://github.com/zortos293/XSEmu",
           "primaryLanguage": "Rust",
-          "stars": 1692,
+          "stars": 1693,
           "forks": 136,
           "openIssues": 79,
           "licenseName": "GNU General Public License v3.0",
@@ -332,7 +332,7 @@
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 148,
           "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-20T06:46:01Z"
+          "pushedAt": "2026-12-22T04:28:55Z"
         },
         {
           "id": "1473511530",
@@ -348,16 +348,16 @@
           "repoUrl": "https://github.com/kukuvm/kuku-remote",
           "homepageUrl": "https://remote.kukuvm.com",
           "primaryLanguage": "Rust",
-          "stars": 1319,
-          "forks": 160,
-          "openIssues": 2,
+          "stars": 1516,
+          "forks": 181,
+          "openIssues": 9,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 146,
+          "curatorScore": 148,
           "createdAt": "2026-11-26T18:04:34Z",
-          "pushedAt": "2026-12-20T21:29:27Z"
+          "pushedAt": "2026-12-22T04:30:37Z"
         },
         {
           "id": "1472914762",
@@ -373,9 +373,9 @@
           "repoUrl": "https://github.com/CabbirdAP/Cabbird",
           "homepageUrl": "https://cabbird.com",
           "primaryLanguage": "C++",
-          "stars": 1171,
-          "forks": 169,
-          "openIssues": 125,
+          "stars": 1206,
+          "forks": 175,
+          "openIssues": 136,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [
             "azur-promilia",
@@ -384,9 +384,9 @@
           ],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 141,
+          "curatorScore": 142,
           "createdAt": "2026-11-26T09:03:30Z",
-          "pushedAt": "2026-12-20T12:08:29Z"
+          "pushedAt": "2026-12-21T16:45:27Z"
         }
       ]
     },
@@ -395,37 +395,6 @@
       "title": "Web & Fullstack",
       "description": "Modern UI components, web frameworks, and backend services.",
       "repos": [
-        {
-          "id": "1468140561",
-          "name": "KuroCat",
-          "fullName": "chanke17/KuroCat",
-          "owner": {
-            "username": "chanke17",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
-            "githubUrl": "https://github.com/chanke17"
-          },
-          "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
-          "pitch": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
-          "repoUrl": "https://github.com/chanke17/KuroCat",
-          "homepageUrl": "https://kurocat.cc/",
-          "primaryLanguage": "C++",
-          "stars": 1190,
-          "forks": 139,
-          "openIssues": 12,
-          "licenseName": "MIT License",
-          "tags": [
-            "bongo-cat",
-            "bongo-cat-alternative",
-            "cpp",
-            "desktop-companion",
-            "desktop-pet"
-          ],
-          "category": "web_fullstack",
-          "categoryLabel": "Web & Fullstack",
-          "curatorScore": 154,
-          "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-20T16:28:18Z"
-        },
         {
           "id": "1503565304",
           "name": "opentick",
@@ -440,9 +409,9 @@
           "repoUrl": "https://github.com/RitOnchain/opentick",
           "homepageUrl": "https://x.com/RitOnchain",
           "primaryLanguage": "HTML",
-          "stars": 1046,
-          "forks": 152,
-          "openIssues": 1,
+          "stars": 1272,
+          "forks": 180,
+          "openIssues": 6,
           "licenseName": "MIT License",
           "tags": [
             "anthropic",
@@ -452,9 +421,40 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 151,
+          "curatorScore": 154,
           "createdAt": "2026-12-19T18:23:00Z",
           "pushedAt": "2026-12-20T10:27:21Z"
+        },
+        {
+          "id": "1468140561",
+          "name": "KuroCat",
+          "fullName": "chanke17/KuroCat",
+          "owner": {
+            "username": "chanke17",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
+            "githubUrl": "https://github.com/chanke17"
+          },
+          "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
+          "pitch": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
+          "repoUrl": "https://github.com/chanke17/KuroCat",
+          "homepageUrl": "https://kurocat.cc/",
+          "primaryLanguage": "C++",
+          "stars": 1194,
+          "forks": 140,
+          "openIssues": 11,
+          "licenseName": "MIT License",
+          "tags": [
+            "bongo-cat",
+            "bongo-cat-alternative",
+            "cpp",
+            "desktop-companion",
+            "desktop-pet"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 154,
+          "createdAt": "2026-11-23T01:06:18Z",
+          "pushedAt": "2026-12-21T07:19:43Z"
         },
         {
           "id": "1469678325",
@@ -470,7 +470,7 @@
           "repoUrl": "https://github.com/linjiejim/ohmwork",
           "homepageUrl": "https://ohmwork.linjiejim.com",
           "primaryLanguage": "TypeScript",
-          "stars": 1761,
+          "stars": 1769,
           "forks": 171,
           "openIssues": 0,
           "licenseName": "MIT License",
