@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "year": "2026",
   "month": "12",
   "monthName": "December",
-  "timestamp": "2026-12-22T05:08:22.810Z",
+  "timestamp": "2026-12-23T04:25:32.148Z",
   "totalCount": 15,
   "categories": [
     {
@@ -11,37 +11,6 @@
       "title": "Top Picks",
       "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
       "repos": [
-        {
-          "id": "1486826869",
-          "name": "PixelPerch",
-          "fullName": "Rover1218/PixelPerch",
-          "owner": {
-            "username": "Rover1218",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/86872566?v=4",
-            "githubUrl": "https://github.com/Rover1218"
-          },
-          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-          "pitch": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-          "repoUrl": "https://github.com/Rover1218/PixelPerch",
-          "homepageUrl": "https://apps.microsoft.com/detail/9P2959VB9726",
-          "primaryLanguage": "Rust",
-          "stars": 1908,
-          "forks": 174,
-          "openIssues": 12,
-          "licenseName": "MIT License",
-          "tags": [
-            "arm64",
-            "customization",
-            "desktop-app",
-            "direct2d",
-            "dock"
-          ],
-          "category": "top_pick",
-          "categoryLabel": "Top Picks",
-          "curatorScore": 161,
-          "createdAt": "2026-12-07T09:36:26Z",
-          "pushedAt": "2026-12-22T04:47:27Z"
-        },
         {
           "id": "1485352195",
           "name": "ontology-anything",
@@ -56,8 +25,8 @@
           "repoUrl": "https://github.com/gogoymh/ontology-anything",
           "homepageUrl": "https://goyodrive.com/",
           "primaryLanguage": "Rust",
-          "stars": 1757,
-          "forks": 195,
+          "stars": 1805,
+          "forks": 203,
           "openIssues": 5,
           "licenseName": "Apache License 2.0",
           "tags": [
@@ -71,7 +40,7 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 161,
           "createdAt": "2026-12-06T03:33:08Z",
-          "pushedAt": "2026-12-22T02:02:57Z"
+          "pushedAt": "2026-12-22T14:39:09Z"
         },
         {
           "id": "1483794163",
@@ -87,9 +56,9 @@
           "repoUrl": "https://github.com/google-deepmind/formal-papers",
           "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
           "primaryLanguage": "Lean",
-          "stars": 1685,
-          "forks": 205,
-          "openIssues": 28,
+          "stars": 1691,
+          "forks": 206,
+          "openIssues": 30,
           "licenseName": "Apache License 2.0",
           "tags": [
             "autoformalization",
@@ -102,15 +71,8 @@
           "categoryLabel": "Top Picks",
           "curatorScore": 160,
           "createdAt": "2026-12-04T17:14:54Z",
-          "pushedAt": "2026-12-21T22:18:33Z"
-        }
-      ]
-    },
-    {
-      "id": "ai_ml",
-      "title": "AI & Machine Learning",
-      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
-      "repos": [
+          "pushedAt": "2026-12-22T20:40:33Z"
+        },
         {
           "id": "1479797392",
           "name": "keystone",
@@ -125,9 +87,9 @@
           "repoUrl": "https://github.com/seeARMS/keystone",
           "homepageUrl": "https://keystone.armstr.ng",
           "primaryLanguage": "Python",
-          "stars": 1641,
-          "forks": 187,
-          "openIssues": 70,
+          "stars": 1648,
+          "forks": 189,
+          "openIssues": 74,
           "licenseName": "Apache License 2.0",
           "tags": [
             "ai-key",
@@ -136,11 +98,80 @@
             "face-recognition",
             "home-assistant"
           ],
-          "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 159,
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 160,
           "createdAt": "2026-12-01T19:40:17Z",
           "pushedAt": "2026-12-21T20:30:38Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1483717271",
+          "name": "nanolize",
+          "fullName": "NVlabs/nanolize",
+          "owner": {
+            "username": "NVlabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
+            "githubUrl": "https://github.com/NVlabs"
+          },
+          "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+          "pitch": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+          "repoUrl": "https://github.com/NVlabs/nanolize",
+          "homepageUrl": "https://nvlabs.github.io/nanolize/",
+          "primaryLanguage": "Python",
+          "stars": 1833,
+          "forks": 122,
+          "openIssues": 30,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "llm"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 158,
+          "createdAt": "2026-12-04T16:03:58Z",
+          "pushedAt": "2026-12-22T15:26:15Z"
+        },
+        {
+          "id": "1469563197",
+          "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
+          "fullName": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "owner": {
+            "username": "brainintelli",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/360476253?v=4",
+            "githubUrl": "https://github.com/brainintelli"
+          },
+          "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+          "pitch": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+          "repoUrl": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+          "homepageUrl": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
+          "primaryLanguage": "Python",
+          "stars": 1315,
+          "forks": 174,
+          "openIssues": 2,
+          "licenseName": "MIT License",
+          "tags": [
+            "biorxiv",
+            "biosignals",
+            "electrophysiology",
+            "godot",
+            "language-models"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 157,
+          "createdAt": "2026-11-24T02:39:01Z",
+          "pushedAt": "2026-12-22T11:53:05Z"
         },
         {
           "id": "1493860624",
@@ -156,8 +187,8 @@
           "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
           "homepageUrl": "https://0day-rubbish.com/blog",
           "primaryLanguage": "Python",
-          "stars": 892,
-          "forks": 299,
+          "stars": 897,
+          "forks": 301,
           "openIssues": 0,
           "licenseName": "Apache License 2.0",
           "tags": [
@@ -171,38 +202,38 @@
           "categoryLabel": "AI & Machine Learning",
           "curatorScore": 156,
           "createdAt": "2026-12-12T12:06:44Z",
-          "pushedAt": "2026-12-20T12:31:54Z"
+          "pushedAt": "2026-12-23T03:25:18Z"
         },
         {
-          "id": "1483717271",
-          "name": "nanolize",
-          "fullName": "NVlabs/nanolize",
+          "id": "1496533865",
+          "name": "a7s-builder",
+          "fullName": "A7s-AI/a7s-builder",
           "owner": {
-            "username": "NVlabs",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
-            "githubUrl": "https://github.com/NVlabs"
+            "username": "A7s-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/366924830?v=4",
+            "githubUrl": "https://github.com/A7s-AI"
           },
-          "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-          "pitch": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-          "repoUrl": "https://github.com/NVlabs/nanolize",
-          "homepageUrl": "https://nvlabs.github.io/nanolize/",
-          "primaryLanguage": "Python",
-          "stars": 1591,
-          "forks": 100,
-          "openIssues": 30,
-          "licenseName": "Apache License 2.0",
+          "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+          "pitch": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+          "repoUrl": "https://github.com/A7s-AI/a7s-builder",
+          "homepageUrl": "https://builder.a7s.ai",
+          "primaryLanguage": "TypeScript",
+          "stars": 817,
+          "forks": 366,
+          "openIssues": 5,
+          "licenseName": "MIT License",
           "tags": [
             "ai-agents",
             "claude-code",
-            "codex",
-            "coding-agents",
-            "llm"
+            "cloudflare-d1",
+            "cloudflare-workers",
+            "codex"
           ],
           "category": "ai_ml",
-          "categoryLabel": "AI & Machine Learning",
-          "curatorScore": 155,
-          "createdAt": "2026-12-04T16:03:58Z",
-          "pushedAt": "2026-12-22T03:53:42Z"
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-12-14T15:33:41Z",
+          "pushedAt": "2026-12-22T22:12:37Z"
         },
         {
           "id": "1473762585",
@@ -218,9 +249,9 @@
           "repoUrl": "https://github.com/Gradiated/grad",
           "homepageUrl": "https://gradiated.com/docs/training",
           "primaryLanguage": "Python",
-          "stars": 1578,
-          "forks": 97,
-          "openIssues": 37,
+          "stars": 1633,
+          "forks": 99,
+          "openIssues": 30,
           "licenseName": "MIT License",
           "tags": [
             "ai",
@@ -233,69 +264,38 @@
           "categoryLabel": "Featured",
           "curatorScore": 155,
           "createdAt": "2026-11-26T23:13:51Z",
-          "pushedAt": "2026-12-22T03:51:12Z"
+          "pushedAt": "2026-12-23T04:16:28Z"
         },
         {
-          "id": "1498891528",
-          "name": "MacOverseas",
-          "fullName": "yushu-ing/MacOverseas",
+          "id": "1500150563",
+          "name": "divemakeup",
+          "fullName": "web-casa/divemakeup",
           "owner": {
-            "username": "yushu-ing",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/362967112?v=4",
-            "githubUrl": "https://github.com/yushu-ing"
+            "username": "web-casa",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/263680607?v=4",
+            "githubUrl": "https://github.com/web-casa"
           },
-          "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
-          "pitch": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
-          "repoUrl": "https://github.com/yushu-ing/MacOverseas",
-          "homepageUrl": "https://yushu-ing.github.io/MacOverseas/",
-          "primaryLanguage": "Swift",
-          "stars": 1305,
-          "forks": 101,
-          "openIssues": 4,
-          "licenseName": "GNU General Public License v3.0",
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+          "pitch": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+          "repoUrl": "https://github.com/web-casa/divemakeup",
+          "homepageUrl": "https://dive.makeup",
+          "primaryLanguage": "Go",
+          "stars": 1352,
+          "forks": 96,
+          "openIssues": 3,
+          "licenseName": "Apache License 2.0",
           "tags": [
-            "appkit",
-            "apple-intelligence",
-            "apple-maps",
-            "apple-news",
-            "apple-silicon"
+            "ai-agent",
+            "byok",
+            "computer-use",
+            "computer-use-agent",
+            "desktop-agent"
           ],
           "category": "ai_ml",
           "categoryLabel": "Featured",
           "curatorScore": 153,
-          "createdAt": "2026-12-16T07:40:07Z",
-          "pushedAt": "2026-12-22T02:42:46Z"
-        },
-        {
-          "id": "1496357476",
-          "name": "rustyard",
-          "fullName": "rustyardorg/rustyard",
-          "owner": {
-            "username": "rustyardorg",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/368971516?v=4",
-            "githubUrl": "https://github.com/rustyardorg"
-          },
-          "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-          "pitch": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-          "repoUrl": "https://github.com/rustyardorg/rustyard",
-          "homepageUrl": "https://rustyard.store/",
-          "primaryLanguage": "Rust",
-          "stars": 1104,
-          "forks": 93,
-          "openIssues": 19,
-          "licenseName": "MIT License",
-          "tags": [
-            "ai-agents",
-            "app-store",
-            "cli",
-            "cross-platform",
-            "desktop-app"
-          ],
-          "category": "ai_ml",
-          "categoryLabel": "Featured",
-          "curatorScore": 151,
-          "createdAt": "2026-12-14T13:17:13Z",
-          "pushedAt": "2026-12-22T02:45:16Z"
+          "createdAt": "2026-12-17T04:27:51Z",
+          "pushedAt": "2026-12-23T02:35:13Z"
         }
       ]
     },
@@ -304,36 +304,6 @@
       "title": "DevTools & Systems",
       "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
       "repos": [
-        {
-          "id": "1468767195",
-          "name": "XSEmu",
-          "fullName": "zortos293/XSEmu",
-          "owner": {
-            "username": "zortos293",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/65777760?v=4",
-            "githubUrl": "https://github.com/zortos293"
-          },
-          "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-          "pitch": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-          "repoUrl": "https://github.com/zortos293/XSEmu",
-          "primaryLanguage": "Rust",
-          "stars": 1693,
-          "forks": 136,
-          "openIssues": 79,
-          "licenseName": "GNU General Public License v3.0",
-          "tags": [
-            "compatibility-layer",
-            "d3d12",
-            "dxil",
-            "emulator",
-            "gdk"
-          ],
-          "category": "devtools_cli",
-          "categoryLabel": "DevTools & Systems",
-          "curatorScore": 148,
-          "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-22T04:28:55Z"
-        },
         {
           "id": "1473511530",
           "name": "kuku-remote",
@@ -348,16 +318,16 @@
           "repoUrl": "https://github.com/kukuvm/kuku-remote",
           "homepageUrl": "https://remote.kukuvm.com",
           "primaryLanguage": "Rust",
-          "stars": 1516,
-          "forks": 181,
-          "openIssues": 9,
+          "stars": 1609,
+          "forks": 188,
+          "openIssues": 2,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [],
           "category": "devtools_cli",
           "categoryLabel": "DevTools & Systems",
-          "curatorScore": 148,
+          "curatorScore": 149,
           "createdAt": "2026-11-26T18:04:34Z",
-          "pushedAt": "2026-12-22T04:30:37Z"
+          "pushedAt": "2026-12-23T02:47:19Z"
         },
         {
           "id": "1472914762",
@@ -373,9 +343,9 @@
           "repoUrl": "https://github.com/CabbirdAP/Cabbird",
           "homepageUrl": "https://cabbird.com",
           "primaryLanguage": "C++",
-          "stars": 1206,
-          "forks": 175,
-          "openIssues": 136,
+          "stars": 1229,
+          "forks": 176,
+          "openIssues": 139,
           "licenseName": "GNU Affero General Public License v3.0",
           "tags": [
             "azur-promilia",
@@ -386,7 +356,31 @@
           "categoryLabel": "DevTools & Systems",
           "curatorScore": 142,
           "createdAt": "2026-11-26T09:03:30Z",
-          "pushedAt": "2026-12-21T16:45:27Z"
+          "pushedAt": "2026-12-23T02:51:29Z"
+        },
+        {
+          "id": "1493835409",
+          "name": "Facet",
+          "fullName": "huami1314/Facet",
+          "owner": {
+            "username": "huami1314",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/99124359?v=4",
+            "githubUrl": "https://github.com/huami1314"
+          },
+          "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+          "pitch": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+          "repoUrl": "https://github.com/huami1314/Facet",
+          "primaryLanguage": "Swift",
+          "stars": 1809,
+          "forks": 124,
+          "openIssues": 70,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 138,
+          "createdAt": "2026-12-12T11:38:12Z",
+          "pushedAt": "2026-12-21T18:01:16Z"
         }
       ]
     },
@@ -409,8 +403,8 @@
           "repoUrl": "https://github.com/RitOnchain/opentick",
           "homepageUrl": "https://x.com/RitOnchain",
           "primaryLanguage": "HTML",
-          "stars": 1272,
-          "forks": 180,
+          "stars": 1364,
+          "forks": 188,
           "openIssues": 6,
           "licenseName": "MIT License",
           "tags": [
@@ -421,71 +415,70 @@
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 154,
+          "curatorScore": 156,
           "createdAt": "2026-12-19T18:23:00Z",
           "pushedAt": "2026-12-20T10:27:21Z"
         },
         {
-          "id": "1468140561",
-          "name": "KuroCat",
-          "fullName": "chanke17/KuroCat",
+          "id": "1473835621",
+          "name": "vilauncher",
+          "fullName": "dazacode/vilauncher",
           "owner": {
-            "username": "chanke17",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/153577001?v=4",
-            "githubUrl": "https://github.com/chanke17"
+            "username": "dazacode",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/94872614?v=4",
+            "githubUrl": "https://github.com/dazacode"
           },
-          "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
-          "pitch": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊",
-          "repoUrl": "https://github.com/chanke17/KuroCat",
-          "homepageUrl": "https://kurocat.cc/",
-          "primaryLanguage": "C++",
-          "stars": 1194,
-          "forks": 140,
-          "openIssues": 11,
-          "licenseName": "MIT License",
+          "description": "GTA VI multiplayer and mod launcher: one server browser for VI-MP, FasterMP, AmericasM and more, Join with your build, host your own server, and GTA 6 mods through the Keystone mod loader, per build and per mod. Free, open source, Windows, macOS, Linux. Bring your own game.",
+          "pitch": "GTA VI multiplayer and mod launcher: one server browser for VI-MP, FasterMP, AmericasM and more, Join with your build, host your own server, and GTA 6 mods through the Keystone mod loader, per build and per mod. Free, open source, Windows, macOS, Linux. Bring your own game.",
+          "repoUrl": "https://github.com/dazacode/vilauncher",
+          "homepageUrl": "https://fluxer.gg/U4KIVqnB",
+          "primaryLanguage": "Rust",
+          "stars": 1161,
+          "forks": 114,
+          "openIssues": 14,
+          "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "bongo-cat",
-            "bongo-cat-alternative",
-            "cpp",
-            "desktop-companion",
-            "desktop-pet"
+            "gta",
+            "gta-6",
+            "gta-vi",
+            "gta6",
+            "gta6-modding"
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 154,
-          "createdAt": "2026-11-23T01:06:18Z",
-          "pushedAt": "2026-12-21T07:19:43Z"
+          "curatorScore": 143,
+          "createdAt": "2026-11-27T01:11:31Z",
+          "pushedAt": "2026-12-21T02:11:26Z"
         },
         {
-          "id": "1469678325",
-          "name": "ohmwork",
-          "fullName": "linjiejim/ohmwork",
+          "id": "1495221850",
+          "name": "frame-rust",
+          "fullName": "aliumutidiz/frame-rust",
           "owner": {
-            "username": "linjiejim",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/18286145?v=4",
-            "githubUrl": "https://github.com/linjiejim"
+            "username": "aliumutidiz",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/68105991?v=4",
+            "githubUrl": "https://github.com/aliumutidiz"
           },
-          "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-          "pitch": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-          "repoUrl": "https://github.com/linjiejim/ohmwork",
-          "homepageUrl": "https://ohmwork.linjiejim.com",
-          "primaryLanguage": "TypeScript",
-          "stars": 1769,
-          "forks": 171,
-          "openIssues": 0,
-          "licenseName": "MIT License",
+          "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+          "pitch": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+          "repoUrl": "https://github.com/aliumutidiz/frame-rust",
+          "primaryLanguage": "Rust",
+          "stars": 1483,
+          "forks": 65,
+          "openIssues": 24,
+          "licenseName": "GNU General Public License v3.0",
           "tags": [
-            "education",
-            "electronics",
-            "learning",
-            "mdx",
-            "react"
+            "animated-wallpaper",
+            "cubism",
+            "desktop-app",
+            "desktop-wallpaper",
+            "directx12"
           ],
           "category": "web_fullstack",
           "categoryLabel": "Web & Fullstack",
-          "curatorScore": 150,
-          "createdAt": "2026-11-24T05:08:10Z",
-          "pushedAt": "2026-12-20T06:56:17Z"
+          "curatorScore": 142,
+          "createdAt": "2026-12-13T16:05:35Z",
+          "pushedAt": "2026-12-22T18:02:43Z"
         }
       ]
     },
