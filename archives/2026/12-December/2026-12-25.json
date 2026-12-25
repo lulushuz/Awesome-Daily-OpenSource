@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-25",
+  "year": "2026",
+  "month": "12",
+  "monthName": "December",
+  "timestamp": "2026-12-25T04:11:58.478Z",
+  "totalCount": 15,
+  "categories": [
+    {
+      "id": "top_pick",
+      "title": "Top Picks",
+      "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
+      "repos": [
+        {
+          "id": "1485352195",
+          "name": "ontology-anything",
+          "fullName": "gogoymh/ontology-anything",
+          "owner": {
+            "username": "gogoymh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
+            "githubUrl": "https://github.com/gogoymh"
+          },
+          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "repoUrl": "https://github.com/gogoymh/ontology-anything",
+          "homepageUrl": "https://goyodrive.com/",
+          "primaryLanguage": "Rust",
+          "stars": 1878,
+          "forks": 207,
+          "openIssues": 5,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "entity-extraction",
+            "grpc",
+            "information-extraction",
+            "json-ld"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 162,
+          "createdAt": "2026-12-06T03:33:08Z",
+          "pushedAt": "2026-12-25T01:20:06Z"
+        },
+        {
+          "id": "1483794163",
+          "name": "formal-papers",
+          "fullName": "google-deepmind/formal-papers",
+          "owner": {
+            "username": "google-deepmind",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
+            "githubUrl": "https://github.com/google-deepmind"
+          },
+          "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+          "pitch": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+          "repoUrl": "https://github.com/google-deepmind/formal-papers",
+          "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
+          "primaryLanguage": "Lean",
+          "stars": 1704,
+          "forks": 211,
+          "openIssues": 43,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "autoformalization",
+            "formal-verification",
+            "lean4",
+            "mathematics",
+            "mathlib"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 161,
+          "createdAt": "2026-12-04T17:14:54Z",
+          "pushedAt": "2026-12-24T13:44:37Z"
+        },
+        {
+          "id": "1479797392",
+          "name": "keystone",
+          "fullName": "seeARMS/keystone",
+          "owner": {
+            "username": "seeARMS",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/3957773?v=4",
+            "githubUrl": "https://github.com/seeARMS"
+          },
+          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+          "pitch": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+          "repoUrl": "https://github.com/seeARMS/keystone",
+          "homepageUrl": "https://keystone.armstr.ng",
+          "primaryLanguage": "Python",
+          "stars": 1722,
+          "forks": 196,
+          "openIssues": 74,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-key",
+            "ai-port",
+            "computer-vision",
+            "face-recognition",
+            "home-assistant"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 160,
+          "createdAt": "2026-12-01T19:40:17Z",
+          "pushedAt": "2026-12-24T13:02:08Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1473001050",
+          "name": "cheip-os",
+          "fullName": "cheipstudio-cmyk/cheip-os",
+          "owner": {
+            "username": "cheipstudio-cmyk",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/247434404?v=4",
+            "githubUrl": "https://github.com/cheipstudio-cmyk"
+          },
+          "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
+          "pitch": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
+          "repoUrl": "https://github.com/cheipstudio-cmyk/cheip-os",
+          "homepageUrl": "https://cheipstudio-cmyk.github.io/cheip-os/",
+          "primaryLanguage": "Rust",
+          "stars": 1468,
+          "forks": 178,
+          "openIssues": 245,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "e-waste",
+            "lumia",
+            "mainline-linux",
+            "mobile-linux",
+            "operating-system"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 158,
+          "createdAt": "2026-11-26T10:23:35Z",
+          "pushedAt": "2026-12-24T20:23:42Z"
+        },
+        {
+          "id": "1493860624",
+          "name": "Plumb",
+          "fullName": "Exploit-Garbage/Plumb",
+          "owner": {
+            "username": "Exploit-Garbage",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/298631731?v=4",
+            "githubUrl": "https://github.com/Exploit-Garbage"
+          },
+          "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+          "pitch": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+          "repoUrl": "https://github.com/Exploit-Garbage/Plumb",
+          "homepageUrl": "https://0day-rubbish.com/blog",
+          "primaryLanguage": "Python",
+          "stars": 933,
+          "forks": 310,
+          "openIssues": 0,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "0day",
+            "ai-penetration-testing",
+            "ai-security",
+            "appsec",
+            "autonomous-agents"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 157,
+          "createdAt": "2026-12-12T12:06:44Z",
+          "pushedAt": "2026-12-25T03:33:27Z"
+        },
+        {
+          "id": "1496533865",
+          "name": "a7s-builder",
+          "fullName": "A7s-AI/a7s-builder",
+          "owner": {
+            "username": "A7s-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/366924830?v=4",
+            "githubUrl": "https://github.com/A7s-AI"
+          },
+          "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+          "pitch": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+          "repoUrl": "https://github.com/A7s-AI/a7s-builder",
+          "homepageUrl": "https://builder.a7s.ai",
+          "primaryLanguage": "TypeScript",
+          "stars": 871,
+          "forks": 384,
+          "openIssues": 5,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agents",
+            "claude-code",
+            "cloudflare-d1",
+            "cloudflare-workers",
+            "codex"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 157,
+          "createdAt": "2026-12-14T15:33:41Z",
+          "pushedAt": "2026-12-24T13:35:35Z"
+        },
+        {
+          "id": "1496357476",
+          "name": "rustyard",
+          "fullName": "rustyardorg/rustyard",
+          "owner": {
+            "username": "rustyardorg",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/368971516?v=4",
+            "githubUrl": "https://github.com/rustyardorg"
+          },
+          "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+          "pitch": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+          "repoUrl": "https://github.com/rustyardorg/rustyard",
+          "homepageUrl": "https://rustyard.store/",
+          "primaryLanguage": "Rust",
+          "stars": 1553,
+          "forks": 143,
+          "openIssues": 33,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agents",
+            "app-store",
+            "cli",
+            "cross-platform",
+            "desktop-app"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 157,
+          "createdAt": "2026-12-14T13:17:13Z",
+          "pushedAt": "2026-12-25T01:41:40Z"
+        },
+        {
+          "id": "1473762585",
+          "name": "grad",
+          "fullName": "Gradiated/grad",
+          "owner": {
+            "username": "Gradiated",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/310135902?v=4",
+            "githubUrl": "https://github.com/Gradiated"
+          },
+          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "pitch": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "repoUrl": "https://github.com/Gradiated/grad",
+          "homepageUrl": "https://gradiated.com/docs/training",
+          "primaryLanguage": "Python",
+          "stars": 1681,
+          "forks": 102,
+          "openIssues": 31,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai",
+            "fine-tuning",
+            "llm",
+            "lora",
+            "machine-learning"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-11-26T23:13:51Z",
+          "pushedAt": "2026-12-24T22:30:44Z"
+        },
+        {
+          "id": "1476825662",
+          "name": "hyperbox",
+          "fullName": "daedlock/hyperbox",
+          "owner": {
+            "username": "daedlock",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/842346?v=4",
+            "githubUrl": "https://github.com/daedlock"
+          },
+          "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+          "pitch": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+          "repoUrl": "https://github.com/daedlock/hyperbox",
+          "homepageUrl": "https://hyperbox.email",
+          "primaryLanguage": "Rust",
+          "stars": 1690,
+          "forks": 88,
+          "openIssues": 51,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "calendar",
+            "desktop-app",
+            "email",
+            "email-client",
+            "gpl3"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 155,
+          "createdAt": "2026-11-29T16:27:56Z",
+          "pushedAt": "2026-12-24T23:43:00Z"
+        }
+      ]
+    },
+    {
+      "id": "devtools_cli",
+      "title": "DevTools & Systems",
+      "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
+      "repos": [
+        {
+          "id": "1473511530",
+          "name": "kuku-remote",
+          "fullName": "kukuvm/kuku-remote",
+          "owner": {
+            "username": "kukuvm",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/361665995?v=4",
+            "githubUrl": "https://github.com/kukuvm"
+          },
+          "description": "KuKu Remote — Open code. Your nodes. Smooth control.",
+          "pitch": "KuKu Remote — Open code. Your nodes. Smooth control.",
+          "repoUrl": "https://github.com/kukuvm/kuku-remote",
+          "homepageUrl": "https://remote.kukuvm.com",
+          "primaryLanguage": "Rust",
+          "stars": 1793,
+          "forks": 214,
+          "openIssues": 3,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 151,
+          "createdAt": "2026-11-26T18:04:34Z",
+          "pushedAt": "2026-12-24T17:04:00Z"
+        },
+        {
+          "id": "1486609802",
+          "name": "getfoss",
+          "fullName": "Setups-Works/getfoss",
+          "owner": {
+            "username": "Setups-Works",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/324016129?v=4",
+            "githubUrl": "https://github.com/Setups-Works"
+          },
+          "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "pitch": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "repoUrl": "https://github.com/Setups-Works/getfoss",
+          "homepageUrl": "https://getfoss.space",
+          "primaryLanguage": "TypeScript",
+          "stars": 1119,
+          "forks": 65,
+          "openIssues": 19,
+          "licenseName": "MIT License",
+          "tags": [
+            "app-store",
+            "foss",
+            "github-api",
+            "nextjs",
+            "open-source"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 149,
+          "createdAt": "2026-12-07T05:56:17Z",
+          "pushedAt": "2026-12-24T12:55:04Z"
+        },
+        {
+          "id": "1498668388",
+          "name": "pectin",
+          "fullName": "Cosmo/pectin",
+          "owner": {
+            "username": "Cosmo",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/6125?v=4",
+            "githubUrl": "https://github.com/Cosmo"
+          },
+          "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+          "pitch": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+          "repoUrl": "https://github.com/Cosmo/pectin",
+          "primaryLanguage": "C",
+          "stars": 1737,
+          "forks": 107,
+          "openIssues": 10,
+          "licenseName": "MIT License",
+          "tags": [
+            "diy-electronics",
+            "macos",
+            "raspberry-pi",
+            "tinkering"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 145,
+          "createdAt": "2026-12-16T03:30:17Z",
+          "pushedAt": "2026-12-25T01:30:08Z"
+        }
+      ]
+    },
+    {
+      "id": "web_fullstack",
+      "title": "Web & Fullstack",
+      "description": "Modern UI components, web frameworks, and backend services.",
+      "repos": [
+        {
+          "id": "1495221850",
+          "name": "frame-rust",
+          "fullName": "aliumutidiz/frame-rust",
+          "owner": {
+            "username": "aliumutidiz",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/68105991?v=4",
+            "githubUrl": "https://github.com/aliumutidiz"
+          },
+          "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+          "pitch": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+          "repoUrl": "https://github.com/aliumutidiz/frame-rust",
+          "primaryLanguage": "Rust",
+          "stars": 1750,
+          "forks": 80,
+          "openIssues": 22,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "animated-wallpaper",
+            "cubism",
+            "desktop-app",
+            "desktop-wallpaper",
+            "directx12"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 145,
+          "createdAt": "2026-12-13T16:05:35Z",
+          "pushedAt": "2026-12-24T12:33:09Z"
+        },
+        {
+          "id": "1504098154",
+          "name": "Rustyrar",
+          "fullName": "Sujalx77/Rustyrar",
+          "owner": {
+            "username": "Sujalx77",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/345153715?v=4",
+            "githubUrl": "https://github.com/Sujalx77"
+          },
+          "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+          "pitch": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+          "repoUrl": "https://github.com/Sujalx77/Rustyrar",
+          "homepageUrl": "https://sujalx77.github.io/Rustyrar/",
+          "primaryLanguage": "Rust",
+          "stars": 833,
+          "forks": 57,
+          "openIssues": 16,
+          "licenseName": "MIT License",
+          "tags": [
+            "7zip",
+            "desktop-app",
+            "desktop-tools",
+            "gpui",
+            "rar-files"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 144,
+          "createdAt": "2026-12-20T07:32:49Z",
+          "pushedAt": "2026-12-24T11:49:34Z"
+        },
+        {
+          "id": "1502681567",
+          "name": "phonelink",
+          "fullName": "shellus/phonelink",
+          "owner": {
+            "username": "shellus",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/3044880?v=4",
+            "githubUrl": "https://github.com/shellus"
+          },
+          "description": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
+          "pitch": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
+          "repoUrl": "https://github.com/shellus/phonelink",
+          "primaryLanguage": "Java",
+          "stars": 794,
+          "forks": 144,
+          "openIssues": 6,
+          "licenseName": "MIT License",
+          "tags": [
+            "android",
+            "esim",
+            "pwa",
+            "self-hosted",
+            "sms"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 140,
+          "createdAt": "2026-12-18T23:54:43Z",
+          "pushedAt": "2026-12-23T08:25:31Z"
+        }
+      ]
+    },
+    {
+      "id": "hidden_gem",
+      "title": "Hidden Gems",
+      "description": "Early-stage repos (< 250 stars) with exceptional engineering and novelty.",
+      "repos": []
+    }
+  ]
+}
