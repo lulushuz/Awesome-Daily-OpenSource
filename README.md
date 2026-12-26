@@ -14,64 +14,64 @@
 
 ---
 
-## Today's Top 15 Repositories (2026-12-25)
+## Today's Top 15 Repositories (2026-12-26)
 
 ### Top Picks
 *The fastest-accelerating, highest-impact open-source tools of the day.*
 
 - [**gogoymh/ontology-anything**](https://github.com/gogoymh/ontology-anything) — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
-  `Rust` · `1.9k stars` · `207 forks` · `Apache 2.0` · *#ai-agents #entity-extraction #grpc*
+  `Rust` · `1.9k stars` · `212 forks` · `Apache 2.0` · *#ai-agents #entity-extraction #grpc*
 
 - [**google-deepmind/formal-papers**](https://github.com/google-deepmind/formal-papers) — Open collection of machine-checked mathematical and computer science formalizations in Lean 4
-  `Lean` · `1.7k stars` · `211 forks` · `Apache 2.0` · *#autoformalization #formal-verification #lean4*
+  `Lean` · `1.7k stars` · `213 forks` · `Apache 2.0` · *#autoformalization #formal-verification #lean4*
 
 - [**seeARMS/keystone**](https://github.com/seeARMS/keystone) — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.
-  `Python` · `1.7k stars` · `196 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
+  `Python` · `1.7k stars` · `198 forks` · `Apache 2.0` · *#ai-key #ai-port #computer-vision*
 
 ### AI & Machine Learning
 *Local models, RAG engines, agent frameworks, and LLM utilities.*
 
-- [**cheipstudio-cmyk/cheip-os**](https://github.com/cheipstudio-cmyk/cheip-os) — Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.
-  `Rust` · `1.5k stars` · `178 forks` · `GNU General Public v3.0` · *#e-waste #lumia #mainline-linux*
-
-- [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
-  `Python` · `933 stars` · `310 forks` · `Apache 2.0` · *#0day #ai-penetration-testing #ai-security*
+- [**rustyardorg/rustyard**](https://github.com/rustyardorg/rustyard) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
+  `Rust` · `1.7k stars` · `158 forks` · `MIT` · *#ai-agents #app-store #cli*
 
 - [**A7s-AI/a7s-builder**](https://github.com/A7s-AI/a7s-builder) — Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)
-  `TypeScript` · `871 stars` · `384 forks` · `MIT` · *#ai-agents #claude-code #cloudflare-d1*
+  `TypeScript` · `882 stars` · `388 forks` · `MIT` · *#ai-agents #claude-code #cloudflare-d1*
 
-- [**rustyardorg/rustyard**](https://github.com/rustyardorg/rustyard) — Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
-  `Rust` · `1.6k stars` · `143 forks` · `MIT` · *#ai-agents #app-store #cli*
+- [**pepedd864/open-remote**](https://github.com/pepedd864/open-remote) — OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.
+  `Dart` · `1.2k stars` · `190 forks` · `GNU General Public v3.0` · *#android #cross-platform #flutter*
 
-- [**Gradiated/grad**](https://github.com/Gradiated/grad) — Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
-  `Python` · `1.7k stars` · `102 forks` · `MIT` · *#ai #fine-tuning #llm*
+- [**web-casa/divemakeup**](https://github.com/web-casa/divemakeup) — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
+  `Go` · `1.5k stars` · `107 forks` · `Apache 2.0` · *#ai-agent #byok #computer-use*
 
-- [**daedlock/hyperbox**](https://github.com/daedlock/hyperbox) — Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.
-  `Rust` · `1.7k stars` · `88 forks` · `GNU General Public v3.0` · *#calendar #desktop-app #email*
+- [**qybaihe/skyphone**](https://github.com/qybaihe/skyphone) — Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.
+  `Rust` · `1.2k stars` · `176 forks` · `MIT` · *#adb #ai-agent #android*
+
+- [**ACDevkit/Kerosene**](https://github.com/ACDevkit/Kerosene) — Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook
+  `C++` · `1k stars` · `138 forks` · `MIT` · *#asi #cpp #gta-vi*
 
 ### DevTools & Systems
 *Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.*
 
-- [**kukuvm/kuku-remote**](https://github.com/kukuvm/kuku-remote) — KuKu Remote — Open code. Your nodes. Smooth control.
-  `Rust` · `1.8k stars` · `214 forks` · `GNU Affero General Public v3.0`
+- [**nitheeshdr/getfoss**](https://github.com/nitheeshdr/getfoss) — GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API
+  `TypeScript` · `1.2k stars` · `68 forks` · `MIT` · *#app-store #foss #github-api*
 
-- [**Setups-Works/getfoss**](https://github.com/Setups-Works/getfoss) — GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API
-  `TypeScript` · `1.1k stars` · `65 forks` · `MIT` · *#app-store #foss #github-api*
+- [**huladabang/luci-theme-maofan**](https://github.com/huladabang/luci-theme-maofan) — MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘
+  `ucode` · `1k stars` · `126 forks` · `Apache 2.0`
 
-- [**Cosmo/pectin**](https://github.com/Cosmo/pectin) — Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.
-  `C` · `1.7k stars` · `107 forks` · `MIT` · *#diy-electronics #macos #raspberry-pi*
+- [**papapitufo/atlas**](https://github.com/papapitufo/atlas) — Claude Code plugin: see a codebase as nested boxes, and what changed
+  `JavaScript` · `997 stars` · `77 forks` · `MIT` · *#architecture #claude-code #claude-code-plugin*
 
 ### Web & Fullstack
 *Modern UI components, web frameworks, and backend services.*
 
-- [**aliumutidiz/frame-rust**](https://github.com/aliumutidiz/frame-rust) — Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.
-  `Rust` · `1.8k stars` · `80 forks` · `GNU General Public v3.0` · *#animated-wallpaper #cubism #desktop-app*
-
 - [**Sujalx77/Rustyrar**](https://github.com/Sujalx77/Rustyrar) — Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2
-  `Rust` · `833 stars` · `57 forks` · `MIT` · *#7zip #desktop-app #desktop-tools*
+  `Rust` · `934 stars` · `66 forks` · `MIT` · *#7zip #desktop-app #desktop-tools*
+
+- [**aliumutidiz/frame-rust**](https://github.com/aliumutidiz/frame-rust) — Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.
+  `Rust` · `1.9k stars` · `87 forks` · `GNU General Public v3.0` · *#animated-wallpaper #cubism #desktop-app*
 
 - [**shellus/phonelink**](https://github.com/shellus/phonelink) — 把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.
-  `Java` · `794 stars` · `144 forks` · `MIT` · *#android #esim #pwa*
+  `Java` · `812 stars` · `149 forks` · `MIT` · *#android #esim #pwa*
 
 ---
 
@@ -81,7 +81,7 @@ All past selections are permanently preserved under [`archives/`](archives/):
 
 | Year / Month | Reports | Latest Days |
 |:---|:---:|:---|
-| **2026 / 12-December** | 25 | [`2026-12-25`](archives/2026/12-December/2026-12-25.md), [`2026-12-24`](archives/2026/12-December/2026-12-24.md), [`2026-12-23`](archives/2026/12-December/2026-12-23.md), [`2026-12-22`](archives/2026/12-December/2026-12-22.md), [`2026-12-21`](archives/2026/12-December/2026-12-21.md) |
+| **2026 / 12-December** | 26 | [`2026-12-26`](archives/2026/12-December/2026-12-26.md), [`2026-12-25`](archives/2026/12-December/2026-12-25.md), [`2026-12-24`](archives/2026/12-December/2026-12-24.md), [`2026-12-23`](archives/2026/12-December/2026-12-23.md), [`2026-12-22`](archives/2026/12-December/2026-12-22.md) |
 | **2026 / 11-November** | 26 | [`2026-11-30`](archives/2026/11-November/2026-11-30.md), [`2026-11-29`](archives/2026/11-November/2026-11-29.md), [`2026-11-28`](archives/2026/11-November/2026-11-28.md), [`2026-11-27`](archives/2026/11-November/2026-11-27.md), [`2026-11-26`](archives/2026/11-November/2026-11-26.md) |
 
 ## Evaluation Criteria
