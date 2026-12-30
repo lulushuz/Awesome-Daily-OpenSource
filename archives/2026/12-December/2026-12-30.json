@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-30",
+  "year": "2026",
+  "month": "12",
+  "monthName": "December",
+  "timestamp": "2026-12-30T04:34:45.628Z",
+  "totalCount": 15,
+  "categories": [
+    {
+      "id": "top_pick",
+      "title": "Top Picks",
+      "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
+      "repos": [
+        {
+          "id": "1503702522",
+          "name": "pretrain-index",
+          "fullName": "Sudhendra/pretrain-index",
+          "owner": {
+            "username": "Sudhendra",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/14111214?v=4",
+            "githubUrl": "https://github.com/Sudhendra"
+          },
+          "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+          "pitch": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+          "repoUrl": "https://github.com/Sudhendra/pretrain-index",
+          "homepageUrl": "https://pretrainindex.org",
+          "primaryLanguage": "TypeScript",
+          "stars": 1840,
+          "forks": 481,
+          "openIssues": 2,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agents",
+            "cloudflare-pages",
+            "foundation-models",
+            "knowledge-base",
+            "llm"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 167,
+          "createdAt": "2026-12-19T21:14:14Z",
+          "pushedAt": "2026-12-28T17:55:13Z"
+        },
+        {
+          "id": "1485352195",
+          "name": "ontology-anything",
+          "fullName": "gogoymh/ontology-anything",
+          "owner": {
+            "username": "gogoymh",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42461677?v=4",
+            "githubUrl": "https://github.com/gogoymh"
+          },
+          "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "pitch": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+          "repoUrl": "https://github.com/gogoymh/ontology-anything",
+          "homepageUrl": "https://goyodrive.com/",
+          "primaryLanguage": "Rust",
+          "stars": 1971,
+          "forks": 220,
+          "openIssues": 5,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agents",
+            "entity-extraction",
+            "grpc",
+            "information-extraction",
+            "json-ld"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 163,
+          "createdAt": "2026-12-06T03:33:08Z",
+          "pushedAt": "2026-12-28T13:01:30Z"
+        },
+        {
+          "id": "1479797392",
+          "name": "keystone",
+          "fullName": "seeARMS/keystone",
+          "owner": {
+            "username": "seeARMS",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/3957773?v=4",
+            "githubUrl": "https://github.com/seeARMS"
+          },
+          "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+          "pitch": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+          "repoUrl": "https://github.com/seeARMS/keystone",
+          "homepageUrl": "https://keystone.armstr.ng",
+          "primaryLanguage": "Python",
+          "stars": 1766,
+          "forks": 202,
+          "openIssues": 74,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-key",
+            "ai-port",
+            "computer-vision",
+            "face-recognition",
+            "home-assistant"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 161,
+          "createdAt": "2026-12-01T19:40:17Z",
+          "pushedAt": "2026-12-29T21:26:38Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1479978148",
+          "name": "open-remote",
+          "fullName": "pepedd864/open-remote",
+          "owner": {
+            "username": "pepedd864",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/63275695?v=4",
+            "githubUrl": "https://github.com/pepedd864"
+          },
+          "description": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+          "pitch": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+          "repoUrl": "https://github.com/pepedd864/open-remote",
+          "homepageUrl": "https://github.com/pepedd864/open-remote-releases/releases/latest",
+          "primaryLanguage": "Dart",
+          "stars": 1486,
+          "forks": 230,
+          "openIssues": 55,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "android",
+            "cross-platform",
+            "flutter",
+            "golang",
+            "ios"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 160,
+          "createdAt": "2026-12-01T23:00:46Z",
+          "pushedAt": "2026-12-29T16:05:14Z"
+        },
+        {
+          "id": "1505398900",
+          "name": "t3os",
+          "fullName": "pingdotgg/t3os",
+          "owner": {
+            "username": "pingdotgg",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
+            "githubUrl": "https://github.com/pingdotgg"
+          },
+          "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+          "pitch": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+          "repoUrl": "https://github.com/pingdotgg/t3os",
+          "homepageUrl": "https://t3os.dev",
+          "primaryLanguage": "Python",
+          "stars": 1857,
+          "forks": 143,
+          "openIssues": 48,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agents",
+            "autoinstall",
+            "claude-code",
+            "codex",
+            "computer-use"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 159,
+          "createdAt": "2026-12-21T09:14:37Z",
+          "pushedAt": "2026-12-30T01:34:58Z"
+        },
+        {
+          "id": "1504593201",
+          "name": "skyphone",
+          "fullName": "qybaihe/skyphone",
+          "owner": {
+            "username": "qybaihe",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/137127051?v=4",
+            "githubUrl": "https://github.com/qybaihe"
+          },
+          "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+          "pitch": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+          "repoUrl": "https://github.com/qybaihe/skyphone",
+          "homepageUrl": "https://skyphone.dev",
+          "primaryLanguage": "Rust",
+          "stars": 1357,
+          "forks": 200,
+          "openIssues": 7,
+          "licenseName": "MIT License",
+          "tags": [
+            "adb",
+            "ai-agent",
+            "android",
+            "chatgpt",
+            "cli"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 158,
+          "createdAt": "2026-12-20T16:38:28Z",
+          "pushedAt": "2026-12-29T08:28:45Z"
+        },
+        {
+          "id": "1492355998",
+          "name": "claymation",
+          "fullName": "fournarin/claymation",
+          "owner": {
+            "username": "fournarin",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/163346583?v=4",
+            "githubUrl": "https://github.com/fournarin"
+          },
+          "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+          "pitch": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+          "repoUrl": "https://github.com/fournarin/claymation",
+          "homepageUrl": "https://fournarin.github.io/claymation/",
+          "primaryLanguage": "JavaScript",
+          "stars": 1933,
+          "forks": 119,
+          "openIssues": 17,
+          "licenseName": "MIT License",
+          "tags": [
+            "agent-skills",
+            "claude-code",
+            "claude-skills",
+            "claymation",
+            "codex"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 158,
+          "createdAt": "2026-12-11T07:48:09Z",
+          "pushedAt": "2026-12-30T01:58:09Z"
+        },
+        {
+          "id": "1500150563",
+          "name": "divemakeup",
+          "fullName": "web-casa/divemakeup",
+          "owner": {
+            "username": "web-casa",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/263680607?v=4",
+            "githubUrl": "https://github.com/web-casa"
+          },
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+          "pitch": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+          "repoUrl": "https://github.com/web-casa/divemakeup",
+          "homepageUrl": "https://dive.makeup",
+          "primaryLanguage": "Go",
+          "stars": 1593,
+          "forks": 122,
+          "openIssues": 3,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agent",
+            "byok",
+            "computer-use",
+            "computer-use-agent",
+            "desktop-agent"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-12-17T04:27:51Z",
+          "pushedAt": "2026-12-29T17:16:02Z"
+        },
+        {
+          "id": "1489181077",
+          "name": "maiyulao-cad",
+          "fullName": "daugf2527/maiyulao-cad",
+          "owner": {
+            "username": "daugf2527",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/206500558?v=4",
+            "githubUrl": "https://github.com/daugf2527"
+          },
+          "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+          "pitch": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+          "repoUrl": "https://github.com/daugf2527/maiyulao-cad",
+          "homepageUrl": "https://maiyulaocad.com",
+          "primaryLanguage": "Rust",
+          "stars": 1177,
+          "forks": 177,
+          "openIssues": 132,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "ai-agents",
+            "autocad-alternative",
+            "bom",
+            "cad",
+            "cad-automation"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-12-09T00:13:59Z",
+          "pushedAt": "2026-12-30T04:34:26Z"
+        }
+      ]
+    },
+    {
+      "id": "devtools_cli",
+      "title": "DevTools & Systems",
+      "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
+      "repos": [
+        {
+          "id": "1483794163",
+          "name": "formal-papers",
+          "fullName": "google-deepmind/formal-papers",
+          "owner": {
+            "username": "google-deepmind",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
+            "githubUrl": "https://github.com/google-deepmind"
+          },
+          "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+          "pitch": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+          "repoUrl": "https://github.com/google-deepmind/formal-papers",
+          "homepageUrl": "https://google-deepmind.github.io/formal-papers/",
+          "primaryLanguage": "Lean",
+          "stars": 1735,
+          "forks": 220,
+          "openIssues": 158,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "autoformalization",
+            "formal-verification",
+            "lean4",
+            "mathematics",
+            "mathlib"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 161,
+          "createdAt": "2026-12-04T17:14:54Z",
+          "pushedAt": "2026-12-28T21:24:33Z"
+        },
+        {
+          "id": "1490382567",
+          "name": "paperbat",
+          "fullName": "TargetZero1/paperbat",
+          "owner": {
+            "username": "TargetZero1",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/76101883?v=4",
+            "githubUrl": "https://github.com/TargetZero1"
+          },
+          "description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+          "pitch": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+          "repoUrl": "https://github.com/TargetZero1/paperbat",
+          "homepageUrl": "https://github.com/TargetZero1/paperbat/releases/latest",
+          "primaryLanguage": "Rust",
+          "stars": 1431,
+          "forks": 103,
+          "openIssues": 10,
+          "licenseName": "MIT License",
+          "tags": [
+            "adobe-acrobat",
+            "adobe-acrobat-alternative",
+            "cli",
+            "cross-platform",
+            "desktop-app"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 154,
+          "createdAt": "2026-12-09T19:52:19Z",
+          "pushedAt": "2026-12-30T02:36:12Z"
+        },
+        {
+          "id": "1486609802",
+          "name": "getfoss",
+          "fullName": "nitheeshdr/getfoss",
+          "owner": {
+            "username": "nitheeshdr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/55043344?v=4",
+            "githubUrl": "https://github.com/nitheeshdr"
+          },
+          "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "pitch": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "repoUrl": "https://github.com/nitheeshdr/getfoss",
+          "homepageUrl": "https://getfoss.space",
+          "primaryLanguage": "TypeScript",
+          "stars": 1292,
+          "forks": 76,
+          "openIssues": 25,
+          "licenseName": "MIT License",
+          "tags": [
+            "app-store",
+            "foss",
+            "github-api",
+            "nextjs",
+            "open-source"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 151,
+          "createdAt": "2026-12-07T05:56:17Z",
+          "pushedAt": "2026-12-29T11:22:27Z"
+        }
+      ]
+    },
+    {
+      "id": "web_fullstack",
+      "title": "Web & Fullstack",
+      "description": "Modern UI components, web frameworks, and backend services.",
+      "repos": [
+        {
+          "id": "1508306439",
+          "name": "homelab-os",
+          "fullName": "imetn/homelab-os",
+          "owner": {
+            "username": "imetn",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/23192538?v=4",
+            "githubUrl": "https://github.com/imetn"
+          },
+          "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+          "pitch": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+          "repoUrl": "https://github.com/imetn/homelab-os",
+          "homepageUrl": "https://homelab-os.yizhe.me",
+          "primaryLanguage": "Go",
+          "stars": 1205,
+          "forks": 125,
+          "openIssues": 4,
+          "licenseName": "MIT License",
+          "tags": [
+            "homelab",
+            "mihomo",
+            "openwrt",
+            "router",
+            "self-hosted"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 154,
+          "createdAt": "2026-12-23T07:48:23Z",
+          "pushedAt": "2026-12-29T18:04:53Z"
+        },
+        {
+          "id": "1508604490",
+          "name": "talktofit-3d-exercises",
+          "fullName": "cihataykas/talktofit-3d-exercises",
+          "owner": {
+            "username": "cihataykas",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/5991381?v=4",
+            "githubUrl": "https://github.com/cihataykas"
+          },
+          "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+          "pitch": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+          "repoUrl": "https://github.com/cihataykas/talktofit-3d-exercises",
+          "homepageUrl": "https://cihataykas.github.io/talktofit-3d-exercises/",
+          "primaryLanguage": "Python",
+          "stars": 1621,
+          "forks": 289,
+          "openIssues": 13,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 152,
+          "createdAt": "2026-12-23T12:08:43Z",
+          "pushedAt": "2026-12-29T22:49:06Z"
+        },
+        {
+          "id": "1504098154",
+          "name": "Rustyrar",
+          "fullName": "Sujalx77/Rustyrar",
+          "owner": {
+            "username": "Sujalx77",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/345153715?v=4",
+            "githubUrl": "https://github.com/Sujalx77"
+          },
+          "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+          "pitch": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+          "repoUrl": "https://github.com/Sujalx77/Rustyrar",
+          "homepageUrl": "https://sujalx77.github.io/Rustyrar/",
+          "primaryLanguage": "Rust",
+          "stars": 1219,
+          "forks": 89,
+          "openIssues": 1,
+          "licenseName": "MIT License",
+          "tags": [
+            "7zip",
+            "desktop-app",
+            "desktop-tools",
+            "gpui",
+            "rar-files"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 151,
+          "createdAt": "2026-12-20T07:32:49Z",
+          "pushedAt": "2026-12-29T10:39:55Z"
+        }
+      ]
+    },
+    {
+      "id": "hidden_gem",
+      "title": "Hidden Gems",
+      "description": "Early-stage repos (< 250 stars) with exceptional engineering and novelty.",
+      "repos": []
+    }
+  ]
+}
