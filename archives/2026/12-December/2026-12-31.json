@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-31",
+  "year": "2026",
+  "month": "12",
+  "monthName": "December",
+  "timestamp": "2026-12-31T04:41:46.238Z",
+  "totalCount": 15,
+  "categories": [
+    {
+      "id": "top_pick",
+      "title": "Top Picks",
+      "description": "The fastest-accelerating, highest-impact open-source tools of the day.",
+      "repos": [
+        {
+          "id": "1505398900",
+          "name": "t3os",
+          "fullName": "pingdotgg/t3os",
+          "owner": {
+            "username": "pingdotgg",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
+            "githubUrl": "https://github.com/pingdotgg"
+          },
+          "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+          "pitch": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+          "repoUrl": "https://github.com/pingdotgg/t3os",
+          "homepageUrl": "https://t3os.dev",
+          "primaryLanguage": "Python",
+          "stars": 1965,
+          "forks": 153,
+          "openIssues": 62,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agents",
+            "autoinstall",
+            "claude-code",
+            "codex",
+            "computer-use"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 160,
+          "createdAt": "2026-12-21T09:14:37Z",
+          "pushedAt": "2026-12-31T00:55:19Z"
+        },
+        {
+          "id": "1504593201",
+          "name": "skyphone",
+          "fullName": "qybaihe/skyphone",
+          "owner": {
+            "username": "qybaihe",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/137127051?v=4",
+            "githubUrl": "https://github.com/qybaihe"
+          },
+          "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+          "pitch": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+          "repoUrl": "https://github.com/qybaihe/skyphone",
+          "homepageUrl": "https://skyphone.dev",
+          "primaryLanguage": "Rust",
+          "stars": 1382,
+          "forks": 203,
+          "openIssues": 7,
+          "licenseName": "MIT License",
+          "tags": [
+            "adb",
+            "ai-agent",
+            "android",
+            "chatgpt",
+            "cli"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 158,
+          "createdAt": "2026-12-20T16:38:28Z",
+          "pushedAt": "2026-12-29T08:28:45Z"
+        },
+        {
+          "id": "1510296720",
+          "name": "OpenFactory",
+          "fullName": "AgentlyLabs/OpenFactory",
+          "owner": {
+            "username": "AgentlyLabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/244372327?v=4",
+            "githubUrl": "https://github.com/AgentlyLabs"
+          },
+          "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+          "pitch": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+          "repoUrl": "https://github.com/AgentlyLabs/OpenFactory",
+          "homepageUrl": "https://openfactory.agently.dev",
+          "primaryLanguage": "JavaScript",
+          "stars": 1374,
+          "forks": 187,
+          "openIssues": 1,
+          "licenseName": "MIT License",
+          "tags": [
+            "agents-md",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "software-factory"
+          ],
+          "category": "top_pick",
+          "categoryLabel": "Top Picks",
+          "curatorScore": 158,
+          "createdAt": "2026-12-24T15:28:49Z",
+          "pushedAt": "2026-12-31T02:48:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ai_ml",
+      "title": "AI & Machine Learning",
+      "description": "Local models, RAG engines, agent frameworks, and LLM utilities.",
+      "repos": [
+        {
+          "id": "1482564197",
+          "name": "kelvin",
+          "fullName": "hridaya423/kelvin",
+          "owner": {
+            "username": "hridaya423",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66767013?v=4",
+            "githubUrl": "https://github.com/hridaya423"
+          },
+          "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+          "pitch": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+          "repoUrl": "https://github.com/hridaya423/kelvin",
+          "homepageUrl": "https://trykelvin.app/",
+          "primaryLanguage": "Rust",
+          "stars": 1572,
+          "forks": 161,
+          "openIssues": 7,
+          "licenseName": "GNU General Public License v3.0",
+          "tags": [
+            "ai-agents",
+            "autorouter",
+            "claude-code",
+            "eda",
+            "electronics"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 158,
+          "createdAt": "2026-12-03T19:02:01Z",
+          "pushedAt": "2026-12-30T23:20:57Z"
+        },
+        {
+          "id": "1500150563",
+          "name": "divemakeup",
+          "fullName": "web-casa/divemakeup",
+          "owner": {
+            "username": "web-casa",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/263680607?v=4",
+            "githubUrl": "https://github.com/web-casa"
+          },
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+          "pitch": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+          "repoUrl": "https://github.com/web-casa/divemakeup",
+          "homepageUrl": "https://dive.makeup",
+          "primaryLanguage": "Go",
+          "stars": 1608,
+          "forks": 124,
+          "openIssues": 3,
+          "licenseName": "Apache License 2.0",
+          "tags": [
+            "ai-agent",
+            "byok",
+            "computer-use",
+            "computer-use-agent",
+            "desktop-agent"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 157,
+          "createdAt": "2026-12-17T04:27:51Z",
+          "pushedAt": "2026-12-31T04:19:44Z"
+        },
+        {
+          "id": "1497642890",
+          "name": "LocalMaxxer",
+          "fullName": "LocalMaxxer/LocalMaxxer",
+          "owner": {
+            "username": "LocalMaxxer",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/369355853?v=4",
+            "githubUrl": "https://github.com/LocalMaxxer"
+          },
+          "description": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+          "pitch": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+          "repoUrl": "https://github.com/LocalMaxxer/LocalMaxxer",
+          "homepageUrl": "https://LocalMaxxer.org",
+          "primaryLanguage": "Rust",
+          "stars": 1386,
+          "forks": 168,
+          "openIssues": 93,
+          "licenseName": "MIT License",
+          "tags": [
+            "ai-agent",
+            "local-ai",
+            "local-llm",
+            "mixture-of-experts",
+            "moe"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "AI & Machine Learning",
+          "curatorScore": 157,
+          "createdAt": "2026-12-15T10:48:42Z",
+          "pushedAt": "2026-12-30T21:44:32Z"
+        },
+        {
+          "id": "1514255713",
+          "name": "nobody",
+          "fullName": "EddizEge/nobody",
+          "owner": {
+            "username": "EddizEge",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/300900304?v=4",
+            "githubUrl": "https://github.com/EddizEge"
+          },
+          "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+          "pitch": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+          "repoUrl": "https://github.com/EddizEge/nobody",
+          "homepageUrl": "https://lab.edizegemercan.com/posts/nobody/",
+          "primaryLanguage": "TypeScript",
+          "stars": 1161,
+          "forks": 190,
+          "openIssues": 0,
+          "licenseName": "MIT License",
+          "tags": [
+            "claude",
+            "creative-coding",
+            "digital-human",
+            "hair-rendering",
+            "physics-simulation"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-12-27T20:51:38Z",
+          "pushedAt": "2026-12-28T08:20:02Z"
+        },
+        {
+          "id": "1489181077",
+          "name": "maiyulao-cad",
+          "fullName": "daugf2527/maiyulao-cad",
+          "owner": {
+            "username": "daugf2527",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/206500558?v=4",
+            "githubUrl": "https://github.com/daugf2527"
+          },
+          "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+          "pitch": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+          "repoUrl": "https://github.com/daugf2527/maiyulao-cad",
+          "homepageUrl": "https://maiyulaocad.com",
+          "primaryLanguage": "Rust",
+          "stars": 1209,
+          "forks": 184,
+          "openIssues": 223,
+          "licenseName": "GNU Affero General Public License v3.0",
+          "tags": [
+            "ai-agents",
+            "autocad-alternative",
+            "bom",
+            "cad",
+            "cad-automation"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-12-09T00:13:59Z",
+          "pushedAt": "2026-12-31T04:39:48Z"
+        },
+        {
+          "id": "1490733056",
+          "name": "droidpod",
+          "fullName": "HyunSeob/droidpod",
+          "owner": {
+            "username": "HyunSeob",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/6940487?v=4",
+            "githubUrl": "https://github.com/HyunSeob"
+          },
+          "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+          "pitch": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+          "repoUrl": "https://github.com/HyunSeob/droidpod",
+          "homepageUrl": "https://hyunseob.github.io/droidpod/",
+          "primaryLanguage": "Java",
+          "stars": 1192,
+          "forks": 181,
+          "openIssues": 10,
+          "licenseName": "MIT License",
+          "tags": [
+            "accessibility",
+            "ai-agent",
+            "ai-agents",
+            "android",
+            "android-automation"
+          ],
+          "category": "ai_ml",
+          "categoryLabel": "Featured",
+          "curatorScore": 156,
+          "createdAt": "2026-12-10T03:10:12Z",
+          "pushedAt": "2026-12-31T01:49:14Z"
+        }
+      ]
+    },
+    {
+      "id": "devtools_cli",
+      "title": "DevTools & Systems",
+      "description": "Lightweight CLI, compilers, databases, and infra in Rust, Go, Zig & C.",
+      "repos": [
+        {
+          "id": "1490382567",
+          "name": "paperbat",
+          "fullName": "TargetZero1/paperbat",
+          "owner": {
+            "username": "TargetZero1",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/76101883?v=4",
+            "githubUrl": "https://github.com/TargetZero1"
+          },
+          "description": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
+          "pitch": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
+          "repoUrl": "https://github.com/TargetZero1/paperbat",
+          "homepageUrl": "https://github.com/TargetZero1/paperbat/releases/latest",
+          "primaryLanguage": "Rust",
+          "stars": 1498,
+          "forks": 109,
+          "openIssues": 21,
+          "licenseName": "MIT License",
+          "tags": [
+            "adobe-acrobat",
+            "adobe-acrobat-alternative",
+            "cli",
+            "cross-platform",
+            "desktop-app"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 155,
+          "createdAt": "2026-12-09T19:52:19Z",
+          "pushedAt": "2026-12-31T03:43:51Z"
+        },
+        {
+          "id": "1486609802",
+          "name": "getfoss",
+          "fullName": "nitheeshdr/getfoss",
+          "owner": {
+            "username": "nitheeshdr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/55043344?v=4",
+            "githubUrl": "https://github.com/nitheeshdr"
+          },
+          "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "pitch": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "repoUrl": "https://github.com/nitheeshdr/getfoss",
+          "homepageUrl": "https://getfoss.space",
+          "primaryLanguage": "TypeScript",
+          "stars": 1312,
+          "forks": 76,
+          "openIssues": 25,
+          "licenseName": "MIT License",
+          "tags": [
+            "app-store",
+            "foss",
+            "github-api",
+            "nextjs",
+            "open-source"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 151,
+          "createdAt": "2026-12-07T05:56:17Z",
+          "pushedAt": "2026-12-30T11:00:36Z"
+        },
+        {
+          "id": "1509498801",
+          "name": "deskglaze",
+          "fullName": "perfree/deskglaze",
+          "owner": {
+            "username": "perfree",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/34746579?v=4",
+            "githubUrl": "https://github.com/perfree"
+          },
+          "description": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
+          "pitch": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
+          "repoUrl": "https://github.com/perfree/deskglaze",
+          "homepageUrl": "https://deskglaze.perfree.org.cn",
+          "primaryLanguage": "Rust",
+          "stars": 1029,
+          "forks": 94,
+          "openIssues": 4,
+          "licenseName": "MIT License",
+          "tags": [
+            "app-launcher",
+            "desktop-customization",
+            "desktop-widgets",
+            "dock",
+            "dynamic-island"
+          ],
+          "category": "devtools_cli",
+          "categoryLabel": "DevTools & Systems",
+          "curatorScore": 150,
+          "createdAt": "2026-12-24T02:22:39Z",
+          "pushedAt": "2026-12-31T04:32:52Z"
+        }
+      ]
+    },
+    {
+      "id": "web_fullstack",
+      "title": "Web & Fullstack",
+      "description": "Modern UI components, web frameworks, and backend services.",
+      "repos": [
+        {
+          "id": "1508306439",
+          "name": "homelab-os",
+          "fullName": "imetn/homelab-os",
+          "owner": {
+            "username": "imetn",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/23192538?v=4",
+            "githubUrl": "https://github.com/imetn"
+          },
+          "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+          "pitch": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+          "repoUrl": "https://github.com/imetn/homelab-os",
+          "homepageUrl": "https://homelab-os.yizhe.me",
+          "primaryLanguage": "Go",
+          "stars": 1233,
+          "forks": 131,
+          "openIssues": 4,
+          "licenseName": "MIT License",
+          "tags": [
+            "homelab",
+            "mihomo",
+            "openwrt",
+            "router",
+            "self-hosted"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 154,
+          "createdAt": "2026-12-23T07:48:23Z",
+          "pushedAt": "2026-12-30T07:23:01Z"
+        },
+        {
+          "id": "1508604490",
+          "name": "talktofit-3d-exercises",
+          "fullName": "cihataykas/talktofit-3d-exercises",
+          "owner": {
+            "username": "cihataykas",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/5991381?v=4",
+            "githubUrl": "https://github.com/cihataykas"
+          },
+          "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+          "pitch": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+          "repoUrl": "https://github.com/cihataykas/talktofit-3d-exercises",
+          "homepageUrl": "https://cihataykas.github.io/talktofit-3d-exercises/",
+          "primaryLanguage": "Python",
+          "stars": 1727,
+          "forks": 317,
+          "openIssues": 21,
+          "licenseName": "MIT License",
+          "tags": [],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 153,
+          "createdAt": "2026-12-23T12:08:43Z",
+          "pushedAt": "2026-12-29T22:49:06Z"
+        },
+        {
+          "id": "1504098154",
+          "name": "Rustyrar",
+          "fullName": "Sujalx77/Rustyrar",
+          "owner": {
+            "username": "Sujalx77",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/345153715?v=4",
+            "githubUrl": "https://github.com/Sujalx77"
+          },
+          "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+          "pitch": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+          "repoUrl": "https://github.com/Sujalx77/Rustyrar",
+          "homepageUrl": "https://sujalx77.github.io/Rustyrar/",
+          "primaryLanguage": "Rust",
+          "stars": 1242,
+          "forks": 90,
+          "openIssues": 2,
+          "licenseName": "MIT License",
+          "tags": [
+            "7zip",
+            "desktop-app",
+            "desktop-tools",
+            "gpui",
+            "rar-files"
+          ],
+          "category": "web_fullstack",
+          "categoryLabel": "Web & Fullstack",
+          "curatorScore": 152,
+          "createdAt": "2026-12-20T07:32:49Z",
+          "pushedAt": "2026-12-30T21:11:24Z"
+        }
+      ]
+    },
+    {
+      "id": "hidden_gem",
+      "title": "Hidden Gems",
+      "description": "Early-stage repos (< 250 stars) with exceptional engineering and novelty.",
+      "repos": []
+    }
+  ]
+}
